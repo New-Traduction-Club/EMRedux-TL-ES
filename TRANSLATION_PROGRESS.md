@@ -1,5 +1,5 @@
 # Progreso de traducción
 
-**5767 de 11021 líneas traducidas**
+**6505 de 11021 líneas traducidas**
 
-**Progreso:** 52.33%
+**Progreso:** 59.02%

@@ -4,41 +4,41 @@ translate spanish strings:
 
     # game/gallery.rpy:185
     old "Page 1"
-    new ""
+    new "Página 1"
 
     # game/gallery.rpy:192
     old "|"
-    new ""
+    new "|"
 
     # game/gallery.rpy:220
     old "In Slideshow"
-    new ""
+    new "Presentación en curso"
 
     # game/gallery.rpy:234
     old "Image [index] of [count] locked."
-    new ""
+    new "Imagen [index] de [count] bloqueada."
 
     # game/gallery.rpy:271
     old "{previous} Previous"
-    new ""
+    new "{previous} Anterior"
 
     # game/gallery.rpy:272
     old "{next} Next"
-    new ""
+    new "{next} Siguiente"
 
     # game/gallery.rpy:273
     old "{slideshow} Slideshow"
-    new ""
+    new "{slideshow} Presentación"
 
     # game/gallery.rpy:274
     old "{return} Return"
-    new ""
+    new "{return} Volver"
 
     # game/gallery.rpy:289
     old "3.0"
-    new ""
+    new "3.0"
 
     # game/gallery.rpy:291
     old "8.0"
-    new ""
+    new "8.0"
 

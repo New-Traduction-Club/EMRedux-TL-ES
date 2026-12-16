@@ -222,7 +222,7 @@
 
     # renpy/common/00director.rpy:712
     old "The interactive director is not enabled here."
-    new "The interactive director is not enabled here."
+    new "El director interactivo no está activado aquí."
 
     # renpy/common/00director.rpy:1512
     old "⬆"
@@ -234,31 +234,31 @@
 
     # renpy/common/00director.rpy:1592
     old "(statement)"
-    new "(statement)"
+    new "(sentencia)"
 
     # renpy/common/00director.rpy:1593
     old "(tag)"
-    new "(tag)"
+    new "(etiqueta)"
 
     # renpy/common/00director.rpy:1594
     old "(attributes)"
-    new "(attributes)"
+    new "(atributos)"
 
     # renpy/common/00director.rpy:1595
     old "(transform)"
-    new "(transform)"
+    new "(transformación)"
 
     # renpy/common/00director.rpy:1620
     old "(transition)"
-    new "(transition)"
+    new "(transición)"
 
     # renpy/common/00director.rpy:1632
     old "(channel)"
-    new "(channel)"
+    new "(canal)"
 
     # renpy/common/00director.rpy:1633
     old "(filename)"
-    new "(filename)"
+    new "(nombre de archivo)"
 
     # renpy/common/00director.rpy:1662
     old "Change"
@@ -274,63 +274,63 @@
 
     # renpy/common/00director.rpy:1705
     old "Statement:"
-    new "Statement:"
+    new "Sentencia:"
 
     # renpy/common/00director.rpy:1726
     old "Tag:"
-    new "Tag:"
+    new "Etiqueta:"
 
     # renpy/common/00director.rpy:1742
     old "Attributes:"
-    new "Attributes:"
+    new "Atributos:"
 
     # renpy/common/00director.rpy:1753
     old "Click to toggle attribute, right click to toggle negative attribute."
-    new "Click to toggle attribute, right click to toggle negative attribute."
+    new "Haz clic para activar o desactivar el atributo; clic derecho para activar o desactivar el atributo negativo."
 
     # renpy/common/00director.rpy:1765
     old "Transforms:"
-    new "Transforms:"
+    new "Transformaciones:"
 
     # renpy/common/00director.rpy:1776
     old "Click to set transform, right click to add to transform list."
-    new "Click to set transform, right click to add to transform list."
+    new "Haz clic para establecer la transformación; clic derecho para añadirla a la lista de transformaciones."
 
     # renpy/common/00director.rpy:1777
     old "Customize director.transforms to add more transforms."
-    new "Customize director.transforms to add more transforms."
+    new "Personaliza director.transforms para añadir más transformaciones."
 
     # renpy/common/00director.rpy:1789
     old "Behind:"
-    new "Behind:"
+    new "Detrás:"
 
     # renpy/common/00director.rpy:1800
     old "Click to set, right click to add to behind list."
-    new "Click to set, right click to add to behind list."
+    new "Haz clic para establecer; clic derecho para añadir a la lista de 'detrás'."
 
     # renpy/common/00director.rpy:1812
     old "Transition:"
-    new "Transition:"
+    new "Transición:"
 
     # renpy/common/00director.rpy:1822
     old "Click to set."
-    new "Click to set."
+    new "Haz clic para establecer."
 
     # renpy/common/00director.rpy:1823
     old "Customize director.transitions to add more transitions."
-    new "Customize director.transitions to add more transitions."
+    new "Personaliza director.transitions para añadir más transiciones."
 
     # renpy/common/00director.rpy:1835
     old "Channel:"
-    new "Channel:"
+    new "Canal:"
 
     # renpy/common/00director.rpy:1846
     old "Customize director.audio_channels to add more channels."
-    new "Customize director.audio_channels to add more channels."
+    new "Personaliza director.audio_channels para añadir más canales."
 
     # renpy/common/00director.rpy:1858
     old "Audio Filename:"
-    new "Audio Filename:"
+    new "Nombre del archivo de audio:"
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
@@ -402,35 +402,35 @@
 
     # renpy/common/00translation.rpy:63
     old "Translation identifier: [identifier]"
-    new "Translation identifier: [identifier]"
+    new "Identificador de traducción: [identifier]"
 
     # renpy/common/00translation.rpy:84
     old " translates [tl.filename]:[tl.linenumber]"
-    new " translates [tl.filename]:[tl.linenumber]"
+    new " traduce [tl.filename]:[tl.linenumber]"
 
     # renpy/common/00translation.rpy:101
     old "\n{color=#fff}Copied to clipboard.{/color}"
-    new "\n{color=#fff}Copied to clipboard.{/color}"
+    new "\n{color=#fff}Copiado al portapapeles.{/color}"
 
     # renpy/common/00iap.rpy:231
     old "Contacting App Store\nPlease Wait..."
-    new "Contacting App Store\nPlease Wait..."
+    new "Contactando con la App Store\nEspera..."
 
     # renpy/common/00gallery.rpy:663
     old "prev"
-    new "prev"
+    new "anterior"
 
     # renpy/common/00gallery.rpy:664
     old "next"
-    new "next"
+    new "siguiente"
 
     # renpy/common/00gallery.rpy:665
     old "slideshow"
-    new "slideshow"
+    new "presentación"
 
     # renpy/common/00gallery.rpy:666
     old "return"
-    new "return"
+    new "volver"
 
     # renpy/common/_errorhandling.rpym:674
     old "Open"

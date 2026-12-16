@@ -4,41 +4,41 @@ translate spanish strings:
 
     # game/audio_player.rpy:571
     old "Tracks"
-    new ""
+    new "Pistas"
 
     # game/audio_player.rpy:575
     old "Playlist"
-    new ""
+    new "Lista de reproducción"
 
     # game/audio_player.rpy:589
     old "{music_note} Tracks"
-    new ""
+    new "{music_note} Pistas"
 
     # game/audio_player.rpy:594
     old "{list} Playlist"
-    new ""
+    new "{list} Lista de reproducción"
 
     # game/audio_player.rpy:739
     old "[name]"
-    new ""
+    new "[name]"
 
     # game/audio_player.rpy:762
     old "{trash} Clear Playlist"
-    new ""
+    new "{trash} Vaciar lista de reproducción"
 
     # game/audio_player.rpy:779
     old "Empty."
-    new ""
+    new "Vacía."
 
     # game/audio_player.rpy:347
     old "%s has been added to the playlist."
-    new ""
+    new "%s se ha añadido a la lista de reproducción."
 
     # game/audio_player.rpy:741
     old "Right Click: Add to Playlist"
-    new ""
+    new "Clic derecho: añadir a la lista de reproducción"
 
     # game/audio_player.rpy:745
     old "[[ LOCKED ]"
-    new ""
+    new "[[ BLOQUEADO ]"
 

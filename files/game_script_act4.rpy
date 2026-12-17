@@ -604,13 +604,13 @@ translate spanish game_script_act4_a6d5384f:
 translate spanish game_script_act4_51f5cf8d:
 
     # "{i}So...{/i}"
-    "{i}Bueno...{/i}"
+    "Bueno..."
 
 # game/game_script_act4.rpy:175
 translate spanish game_script_act4_97237a58:
 
     # "{i}End of the line.{/i}"
-    "{i}Se acabó el camino.{/i}"
+    "Se acabó el camino."
 
 # game/game_script_act4.rpy:177
 translate spanish game_script_act4_63deea70:

@@ -914,7 +914,7 @@ translate spanish temp_label_7aec9b34:
 translate spanish temp_label_2f47f783:
 
     # n "...and it’s all thanks to the only person in my life that I thought gave a {i}single{/i} shit about me!"
-    n "¡y todo gracias a la única persona que creía que sí le importaba, joder!"
+    n "¡y todo gracias a la única persona a la que creía importarle de verdad, joder!"
 
 # game/game_script_act3.rpy:5392
 translate spanish temp_label_ce8ebb90:
@@ -1742,7 +1742,7 @@ translate spanish temp_label_dfef403f:
 translate spanish temp_label_bfecb381:
 
     # m "I...still want to know if she's okay."
-    m "pero... sigo queriendo saber si está bien."
+    m "sigo queriendo saber si está bien."
 
 # game/game_script_act3.rpy:5705
 translate spanish temp_label_e7a8e3f9:

@@ -632,7 +632,7 @@ translate spanish game_script_b4_d5527784:
 translate spanish game_script_b4_d7b920e4:
 
     # m "Can you blame me? Ahaha..."
-    m "¿Me lo reprochas? Ja, ja..."
+    m "No me culpes, ¿eh? Ja, ja..."
 
 # game/game_script_b4.rpy:866
 translate spanish game_script_b4_bd95f8b2:

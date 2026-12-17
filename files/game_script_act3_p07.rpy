@@ -914,7 +914,7 @@ translate spanish temp_label_7aec9b34:
 translate spanish temp_label_2f47f783:
 
     # n "...and it’s all thanks to the only person in my life that I thought gave a {i}single{/i} shit about me!"
-    n "¡y todo gracias a la única persona que creía que yo le importaba una puta mierda!"
+    n "¡y todo gracias a la única persona que creía que sí le importaba, joder!"
 
 # game/game_script_act3.rpy:5392
 translate spanish temp_label_ce8ebb90:

@@ -1814,7 +1814,7 @@ translate spanish game_script_act3_8831a381:
 translate spanish game_script_act3_12e10206:
 
     # mc "...not important right now."
-    mc "Ahora mismo no es importante."
+    mc "ahora mismo no es importante."
 
 # game/game_script_act3.rpy:3140
 translate spanish game_script_act3_491e2105:

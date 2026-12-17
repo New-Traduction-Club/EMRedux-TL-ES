@@ -1694,7 +1694,7 @@ translate spanish test_c9866552:
 translate spanish test_985742d2:
 
     # s mg "From what you said, he knows where I live, too."
-    s mg "Según lo que has dicho, también sabe dónde vivo yo."
+    s mg "según lo que has dicho, también sabe dónde vivo yo."
 
 # game/game_script_b3.rpy:1327
 translate spanish test_ecb6c74c:

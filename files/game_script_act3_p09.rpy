@@ -1022,7 +1022,7 @@ translate spanish temp_label_459d47d8:
 translate spanish temp_label_3b80498d:
 
     # n e4a b1e "Ghh!"
-    n e4a b1e "¡Ghh!"
+    n e4a b1e "¡Agh!"
 
 # game/game_script_act3.rpy:7021
 translate spanish temp_label_d88f2815:

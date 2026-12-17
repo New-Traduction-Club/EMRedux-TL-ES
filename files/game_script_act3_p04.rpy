@@ -20,7 +20,7 @@ translate spanish game_script_act3_6ec794dd:
 translate spanish game_script_act3_81f1b3c6:
 
     # "But I still have something to confess."
-    "Pero todavía tengo algo que confesar."
+    "pero todavía tengo algo que confesar."
 
 # game/game_script_act3.rpy:2457
 translate spanish game_script_act3_4862ae1c:
@@ -56,7 +56,7 @@ translate spanish game_script_act3_688f52e6:
 translate spanish game_script_act3_16ea4cd1:
 
     # mc "But now it's like I can't go a second without imagining how everything will go wrong."
-    mc "Pero ahora no puedo pasar ni un segundo sin imaginarme todo lo que puede salir mal."
+    mc "pero ahora no puedo pasar ni un segundo sin imaginarme todo lo que puede salir mal."
 
 # game/game_script_act3.rpy:2472
 translate spanish game_script_act3_9a208ddd:
@@ -236,7 +236,7 @@ translate spanish game_script_act3_4b6a5fde:
 translate spanish game_script_act3_b2fd5399:
 
     # mc "We’ve only got...thirty-two days to go."
-    mc "Solo quedan... treinta y dos días."
+    mc "solo quedan... treinta y dos días."
 
 # game/game_script_act3.rpy:2528
 translate spanish game_script_act3_fc39726b:
@@ -302,7 +302,7 @@ translate spanish game_script_act3_148e9d1e:
 translate spanish game_script_act3_be243d32:
 
     # n "Yeah. I’d like that."
-    n "Sí. Me gustaría."
+    n "sí. Me gustaría."
 
 # game/game_script_act3.rpy:2547
 translate spanish game_script_act3_06398373_2:
@@ -422,7 +422,7 @@ translate spanish game_script_act3_3e8a7285:
 translate spanish game_script_act3_5997bf25:
 
     # "I try to push the whole horrible affair out of my mind."
-    "Intento sacarme todo esto de la cabeza."
+    "intento sacarme todo esto de la cabeza."
 
 # game/game_script_act3.rpy:2585
 translate spanish game_script_act3_149de90f:
@@ -1136,7 +1136,7 @@ translate spanish game_script_act3_a31af448:
 translate spanish game_script_act3_f73f70e9:
 
     # n e1a mh "She’s really worried about you."
-    n e1a mh "Está muy preocupada por ti."
+    n e1a mh "está muy preocupada por ti."
 
 # game/game_script_act3.rpy:2879
 translate spanish game_script_act3_5f7652fc:
@@ -1148,7 +1148,7 @@ translate spanish game_script_act3_5f7652fc:
 translate spanish game_script_act3_9ab19080:
 
     # n b1b e1a "I am too."
-    n b1b e1a "Yo también."
+    n b1b e1a "yo también."
 
 # game/game_script_act3.rpy:2882
 translate spanish game_script_act3_8c6bccb2:
@@ -1562,7 +1562,7 @@ translate spanish game_script_act3_5edf66e9:
 translate spanish game_script_act3_3d817514:
 
     # mc "But now that it’s mine too?"
-    mc "¿Y ahora que la mía también está en juego?"
+    mc "¿y ahora que la mía también está en juego?"
 
 # game/game_script_act3.rpy:3061
 translate spanish game_script_act3_aec89f3c:
@@ -1700,7 +1700,7 @@ translate spanish game_script_act3_d0a21a63:
 translate spanish game_script_act3_f5b9bd22:
 
     # n b1d e4a mg "But you really should’ve left well enough alone."
-    n b1d e4a mg "Pero de verdad deberías haberlo dejado como estaba."
+    n b1d e4a mg "pero de verdad deberías haberlo dejado como estaba."
 
 # game/game_script_act3.rpy:3105
 translate spanish game_script_act3_6ea0bba8:

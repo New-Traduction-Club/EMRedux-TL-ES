@@ -116,7 +116,7 @@ translate spanish game_script_b4_2b8a6016:
 translate spanish game_script_b4_bf275ae7:
 
     # s ce "I went into protection mode and never left."
-    s ce "Me puse a protegerlo y ya no salí de ahí."
+    s ce "me puse a protegerlo y ya no salí de ahí."
 
 # game/game_script_b4.rpy:691
 translate spanish game_script_b4_4d63ddd3:
@@ -410,7 +410,7 @@ translate spanish game_script_b4_cddfa38e:
 translate spanish game_script_b4_5bde09c6:
 
     # s "She told me that things are always bound to change over time."
-    s "Que las cosas siempre cambian con el tiempo."
+    s "que las cosas siempre cambian con el tiempo."
 
 # game/game_script_b4.rpy:792
 translate spanish game_script_b4_9a046062:
@@ -428,7 +428,7 @@ translate spanish game_script_b4_cbb946a8:
 translate spanish game_script_b4_b9629171:
 
     # s "You'll look back at this, maybe not happily, but..."
-    s "Algún día mirarás atrás y, aunque no sea con alegría,"
+    s "algún día mirarás atrás y, aunque no sea con alegría,"
 
 # game/game_script_b4.rpy:798
 translate spanish game_script_b4_94f7a13c:
@@ -788,7 +788,7 @@ translate spanish game_script_b4_440ff286:
 translate spanish game_script_b4_7a345203:
 
     # s "About as well as you can expect, I guess."
-    s "Dentro de lo que cabe, bien, supongo."
+    s "dentro de lo que cabe, bien, supongo."
 
 # game/game_script_b4.rpy:928
 translate spanish game_script_b4_c0031c18:
@@ -908,7 +908,7 @@ translate spanish game_script_b4_f42b7265:
 translate spanish game_script_b4_d1811fe3:
 
     # s "She was so supportive, and knew what to say, and was, uhh..."
-    s "Estuvo ahí para mí, siempre sabía qué decir y era, eh..."
+    s "estuvo ahí para mí, siempre sabía qué decir y era, eh..."
 
 # game/game_script_b4.rpy:974
 translate spanish game_script_b4_867b987c:
@@ -938,7 +938,7 @@ translate spanish game_script_b4_67487c89:
 translate spanish game_script_b4_dbf4b489:
 
     # s "She was a wreck."
-    s "Estaba hecha polvo."
+    s "estaba hecha polvo."
 
 # game/game_script_b4.rpy:986
 translate spanish game_script_b4_e634311c:
@@ -1118,13 +1118,13 @@ translate spanish game_script_b4_e31da9ad:
 translate spanish game_script_b4_fc4d7c9b:
 
     # s "O-or ever want me to come visit you..."
-    s "O-O si quieres que vaya yo a verte..."
+    s "o-o si quieres que vaya yo a verte..."
 
 # game/game_script_b4.rpy:1060
 translate spanish game_script_b4_d4fce0ea:
 
     # s "We...{w}could always do that if you want."
-    s "Podríamos...{w} vernos, si quieres."
+    s "podríamos...{w} vernos, si quieres."
 
 # game/game_script_b4.rpy:1062
 translate spanish game_script_b4_ce2d1b99:
@@ -1160,7 +1160,7 @@ translate spanish game_script_b4_5811bf1e:
 translate spanish game_script_b4_e5d0aa44:
 
     # m "I don't know how to respond to that."
-    m "No sé qué decirte."
+    m "no sé qué decirte."
 
 # game/game_script_b4.rpy:1072
 translate spanish game_script_b4_9498c721:
@@ -1172,7 +1172,7 @@ translate spanish game_script_b4_9498c721:
 translate spanish game_script_b4_f9b91030:
 
     # m "With how busy I might end up being, I don't want to make a promise I can't keep."
-    m "No sé lo ocupada que estaré y no quiero prometerte algo que luego no pueda cumplir."
+    m "no sé lo ocupada que estaré y no quiero prometerte algo que luego no pueda cumplir."
 
 # game/game_script_b4.rpy:1076
 translate spanish game_script_b4_64d91354:

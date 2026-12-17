@@ -74,7 +74,7 @@ translate spanish temp_label_3c91cfae:
 translate spanish temp_label_9301f525:
 
     # "Dustpan and brush."
-    "Un recogedor y un cepillo."
+    "un recogedor y un cepillo."
 
 # game/game_script_act3.rpy:5853
 translate spanish temp_label_39f46b35:
@@ -176,7 +176,7 @@ translate spanish temp_label_efccfaf5_3:
 translate spanish temp_label_23390470:
 
     # "I can't..."
-    "No puedo..."
+    "no puedo..."
 
 # game/game_script_act3.rpy:5876
 translate spanish temp_label_6a2742f0:
@@ -422,7 +422,7 @@ translate spanish temp_label_ae1ef5fa:
 translate spanish temp_label_d61c4e73:
 
     # "When the love of my life is right downstairs, ready to talk to me."
-    "Cuando el amor de mi vida está justo abajo, esperando para hablar conmigo."
+    "cuando el amor de mi vida está justo abajo, esperando para hablar conmigo."
 
 # game/game_script_act3.rpy:6015
 translate spanish temp_label_a49469d7:
@@ -860,7 +860,7 @@ translate spanish temp_label_8f55817d:
 translate spanish temp_label_dd2d1d4a:
 
     # phone "I become painfully aware of my tantrum."
-    phone "Me doy cuenta, avergonzado, de la rabieta que monté."
+    phone "me doy cuenta, avergonzado, de la rabieta que monté."
 
 # game/game_script_act3.rpy:6133
 translate spanish temp_label_ddabaa31:
@@ -944,7 +944,7 @@ translate spanish temp_label_38a17d12:
 translate spanish temp_label_07b94e75:
 
     # m_phone "I-I need to know you understand that."
-    m_phone "N-Necesito saber que lo entiendes."
+    m_phone "n-necesito saber que lo entiendes."
 
 # game/game_script_act3.rpy:6151
 translate spanish temp_label_2eab7ea5:
@@ -1172,7 +1172,7 @@ translate spanish temp_label_69c8f401:
 translate spanish temp_label_cc3f358a:
 
     # m_phone "I constantly feel like I've failed every single one of you."
-    m_phone "No dejo de sentir que os he fallado a todos."
+    m_phone "no dejo de sentir que os he fallado a todos."
 
 # game/game_script_act3.rpy:6217
 translate spanish temp_label_0e876089:
@@ -1256,25 +1256,25 @@ translate spanish temp_label_1f704f49:
 translate spanish temp_label_ee986b30:
 
     # m_phone "When three-fourths of my club decided to abandon our meetings without so much as a peep..."
-    m_phone "Cuando tres cuartas partes de mi club decidieron dejar de venir a las reuniones sin decir ni mu..."
+    m_phone "cuando tres cuartas partes de mi club decidieron dejar de venir a las reuniones sin decir ni mu..."
 
 # game/game_script_act3.rpy:6235
 translate spanish temp_label_cf78fff1:
 
     # m_phone "When Natsuki screams in my face about how I'm a bad friend..."
-    m_phone "Cuando Natsuki me grita a la cara que soy una mala amiga..."
+    m_phone "cuando Natsuki me grita a la cara que soy una mala amiga..."
 
 # game/game_script_act3.rpy:6236
 translate spanish temp_label_4be14327:
 
     # m_phone "When you blew up at me for asking about your well-being..."
-    m_phone "Cuando me gritaste por preguntarte si estabas bien..."
+    m_phone "cuando me gritaste por preguntarte si estabas bien..."
 
 # game/game_script_act3.rpy:6237
 translate spanish temp_label_63459a54:
 
     # m_phone "Hell, when you told me things about Natsuki I was {i}not{/i} supposed to know..."
-    m_phone "Y ya ni hablemos de cuando me contaste cosas de Natsuki que yo no tenía que saber..."
+    m_phone "y ya ni hablemos de cuando me contaste cosas de Natsuki que yo no tenía que saber..."
 
 # game/game_script_act3.rpy:6242
 translate spanish temp_label_d25b4648:
@@ -1352,7 +1352,7 @@ translate spanish temp_label_ad8454dd:
 translate spanish temp_label_c43c012e:
 
     # phone "I'm just not ready to handle this."
-    phone "No estoy preparado para esto, sin más."
+    phone "no estoy preparado para esto, sin más."
 
 # game/game_script_act3.rpy:6260
 translate spanish temp_label_5a397c90:

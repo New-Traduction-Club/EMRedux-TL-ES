@@ -296,7 +296,7 @@ translate spanish temp_label_cb2b45b7:
 translate spanish temp_label_371c68bb:
 
     # "I can finally sl--{nw}"
-    "Por fin podré dor...{nw}"
+    "por fin podré dor...{nw}"
 
 # game/game_script_act3.rpy:4305
 translate spanish temp_label_38cb8147:
@@ -482,7 +482,7 @@ translate spanish temp_label_566a411d:
 translate spanish temp_label_a89ed211:
 
     # m b2b e1c "Well, that I love you, and I don’t want us to drift apart like this."
-    m b2b e1c "Bueno, que te quiero y que no quiero que nos distanciemos así."
+    m b2b e1c "bueno, que te quiero y que no quiero que nos distanciemos así."
 
 # game/game_script_act3.rpy:4419
 translate spanish temp_label_b933016f:
@@ -1754,7 +1754,7 @@ translate spanish temp_label_f9f0cfc4:
 translate spanish temp_label_acacf4b2:
 
     # "The nauseating smell of gasoline."
-    "Un olor a gasolina que da náuseas."
+    "un olor a gasolina que da náuseas."
 
 # game/game_script_act3.rpy:4914
 translate spanish temp_label_84cd3e76:
@@ -1784,7 +1784,7 @@ translate spanish temp_label_cb64e404:
 translate spanish temp_label_a033fb57:
 
     # "Natsuki’s mug."
-    "La taza de Natsuki."
+    "la taza de Natsuki."
 
 # game/game_script_act3.rpy:4929
 translate spanish temp_label_dae88b88:

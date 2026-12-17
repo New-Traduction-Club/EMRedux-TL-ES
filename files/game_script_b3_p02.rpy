@@ -242,7 +242,7 @@ translate spanish game_script_b3_3c190671:
 translate spanish game_script_b3_cece7e50:
 
     # "It’s cute. Really him."
-    "Es mono. Muy suyo."
+    "es mono. Muy suyo."
 
 # game/game_script_b3.rpy:816
 translate spanish game_script_b3_8393938a:
@@ -584,7 +584,7 @@ translate spanish test_ed72d8ea:
 translate spanish test_a7cec404:
 
     # "The least I can do is open up to {i}someone{/i} before I disappear."
-    "Al menos puedo sincerarme con alguien antes de desaparecer."
+    "al menos puedo sincerarme con alguien antes de desaparecer."
 
 # game/game_script_b3.rpy:964
 translate spanish test_1083fe90:
@@ -728,7 +728,7 @@ translate spanish test_31f8e2be:
 translate spanish test_12a2ee0f:
 
     # n "And he told me he...{w=0.5}saw Dad."
-    n "Y me dijo que...{w=0.5} había visto a papá."
+    n "y me dijo que...{w=0.5} había visto a papá."
 
 # game/game_script_b3.rpy:1014
 translate spanish test_9f5b4219:
@@ -956,7 +956,7 @@ translate spanish test_90297b7d:
 translate spanish test_44ce0912:
 
     # s "But, y'know, maybe {i}not{/i} when you're trying to pee."
-    s "Pero, ya sabes, igual no cuando intentas hacer pis."
+    s "pero, ya sabes, igual no cuando intentas hacer pis."
 
 # game/game_script_b3.rpy:1092
 translate spanish test_5f11b07b:
@@ -1106,7 +1106,7 @@ translate spanish test_e1554201:
 translate spanish test_b301a83e:
 
     # extend "Okay."
-    extend " Vale."
+    extend " vale."
 
 # game/game_script_b3.rpy:1139
 translate spanish test_0dbaf013:
@@ -1130,7 +1130,7 @@ translate spanish test_a080e6a2:
 translate spanish test_c6bcdca1:
 
     # n "But he {i}cannot{/i} know, you understand?"
-    n "Pero no puede enterarse, ¿vale?"
+    n "pero no puede enterarse, ¿vale?"
 
 # game/game_script_b3.rpy:1147
 translate spanish test_294bca72:
@@ -1406,7 +1406,7 @@ translate spanish test_a0c1de88:
 translate spanish test_6188b59c:
 
     # n "I’m scared for him."
-    n "Tengo miedo por él."
+    n "tengo miedo por él."
 
 # game/game_script_b3.rpy:1235
 translate spanish test_01a8db0c:
@@ -1466,7 +1466,7 @@ translate spanish test_d31c8570:
 translate spanish test_8ed9ab47:
 
     # n "I’ll be safe enough."
-    n "Estaré bastante a salvo."
+    n "estaré bastante a salvo."
 
 # game/game_script_b3.rpy:1251
 translate spanish test_d16d0343:
@@ -1490,7 +1490,7 @@ translate spanish test_a9d70d19:
 translate spanish test_c42c8818:
 
     # n "Th-they’d side with me here."
-    n "S-Se pondrían de mi parte, seguro."
+    n "s-se pondrían de mi parte, seguro."
 
 # game/game_script_b3.rpy:1257
 translate spanish test_52820c5b:
@@ -1502,7 +1502,7 @@ translate spanish test_52820c5b:
 translate spanish test_c41cce61:
 
     # n "I’ll be gone if Dad ever does come knocking here."
-    n "Si papá viene a llamar a la puerta, yo ya no estaré."
+    n "si papá viene a llamar a la puerta, yo ya no estaré."
 
 # game/game_script_b3.rpy:1260
 translate spanish test_348e5f46:
@@ -1634,19 +1634,19 @@ translate spanish test_a3e77924:
 translate spanish test_372eb411:
 
     # "To take back the shit I said..."
-    "Ni retirar la mierda que le dije..."
+    "ni retirar la mierda que le dije..."
 
 # game/game_script_b3.rpy:1305
 translate spanish test_85bcd1e3:
 
     # "And [player]..."
-    "Y [player]..."
+    "y [player]..."
 
 # game/game_script_b3.rpy:1306
 translate spanish test_f0c79c75:
 
     # "But I have to do this."
-    "Pero tengo que hacerlo."
+    "pero tengo que hacerlo."
 
 # game/game_script_b3.rpy:1307
 translate spanish test_1e0eec2c:
@@ -1940,7 +1940,7 @@ translate spanish test_ecc12dda:
 translate spanish test_ff1d6c1f:
 
     # s "But we got there."
-    s "Pero llegamos."
+    s "pero llegamos."
 
 # game/game_script_b3.rpy:1416
 translate spanish test_eacd01cb:

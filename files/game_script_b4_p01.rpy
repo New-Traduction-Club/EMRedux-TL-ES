@@ -238,7 +238,7 @@ translate spanish game_script_b4_5fbb4cf1:
 translate spanish game_script_b4_7a1dbbb3:
 
     # "{i}No, let her tell you on her own.{/i}"
-    "No, deja que te lo cuente ella sola."
+    "no, deja que te lo cuente ella sola."
 
 # game/game_script_b4.rpy:87
 translate spanish game_script_b4_1625e9bf:
@@ -376,7 +376,7 @@ translate spanish game_script_b4_64f3ff7b:
 translate spanish game_script_b4_26661cc9:
 
     # s mh "I've been doing the mailing for him, too."
-    s mh "También las he estado enviando yo por él."
+    s mh "también las he estado enviando yo por él."
 
 # game/game_script_b4.rpy:133
 translate spanish game_script_b4_aad02dfb:
@@ -1012,7 +1012,7 @@ translate spanish game_script_b4_d6dce18e:
 translate spanish game_script_b4_6adfec60:
 
     # "A far cry from the aloof and scatter-brained Sayori I once knew."
-    "Nada que ver con la Sayori despreocupada y despistada que conocí en su día."
+    "nada que ver con la Sayori despreocupada y despistada que conocí en su día."
 
 # game/game_script_b4.rpy:305
 translate spanish game_script_b4_6a572c2a:
@@ -1030,7 +1030,7 @@ translate spanish game_script_b4_e722d2c2:
 translate spanish game_script_b4_4b489c3d:
 
     # "It looks like she came out of it the best out of all of us."
-    "Parece que, de todos nosotros, es la que mejor ha salido parada."
+    "parece que, de todos nosotros, es la que mejor ha salido parada."
 
 # game/game_script_b4.rpy:309
 translate spanish game_script_b4_910c99a9:
@@ -1060,7 +1060,7 @@ translate spanish game_script_b4_4584cea3:
 translate spanish game_script_b4_5992a3f2:
 
     # s "Let me knock first, okay?"
-    s "Déjame llamar a mí primero, ¿vale?"
+    s "déjame llamar a mí primero, ¿vale?"
 
 # game/game_script_b4.rpy:320
 translate spanish game_script_b4_71eafa08:
@@ -1522,7 +1522,7 @@ translate spanish game_script_b4_531050a1:
 translate spanish game_script_b4_ded39b44:
 
     # extend "I got it!"
-    extend "¡Me la han dado!"
+    extend "¡me la han dado!"
 
 # game/game_script_b4.rpy:483
 translate spanish game_script_b4_2a5e4cb2:
@@ -1558,7 +1558,7 @@ translate spanish game_script_b4_7e7f246d:
 translate spanish game_script_b4_82d16308:
 
     # m "Just means that I'll be living over there, though."
-    m "Pero eso significa que me iré a vivir allí."
+    m "pero eso significa que me iré a vivir allí."
 
 # game/game_script_b4.rpy:496
 translate spanish game_script_b4_f0130bc8:
@@ -1594,7 +1594,7 @@ translate spanish game_script_b4_f958ac04:
 translate spanish game_script_b4_36f55fb1:
 
     # "You'd think he was high."
-    "Cualquiera diría que está colocado."
+    "cualquiera diría que está colocado."
 
 # game/game_script_b4.rpy:507
 translate spanish game_script_b4_18d5f4e5:
@@ -1738,7 +1738,7 @@ translate spanish game_script_b4_43c294a0:
 translate spanish game_script_b4_b5e02214:
 
     # "I even wanted to be more than that."
-    "Incluso quería ser algo más que eso."
+    "incluso quería ser algo más que eso."
 
 # game/game_script_b4.rpy:577
 translate spanish game_script_b4_21ccb379:
@@ -1852,7 +1852,7 @@ translate spanish game_script_b4_243a6db7:
 translate spanish game_script_b4_5a385538:
 
     # s "All of it hit him really hard."
-    s "Todo esto le ha hecho mucho daño."
+    s "todo esto le ha hecho mucho daño."
 
 # game/game_script_b4.rpy:619
 translate spanish game_script_b4_ce257cc3:
@@ -1966,7 +1966,7 @@ translate spanish game_script_b4_a8f526d3:
 translate spanish game_script_b4_33e5170a:
 
     # s "I can't just leave him like this, Monika."
-    s "No puedo dejarlo así sin más, Monika."
+    s "no puedo dejarlo así sin más, Monika."
 
 # game/game_script_b4.rpy:656
 translate spanish game_script_b4_032c1c49:

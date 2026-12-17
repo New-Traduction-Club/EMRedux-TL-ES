@@ -1232,7 +1232,7 @@ translate spanish temp_label_4ec118ac:
 translate spanish temp_label_05a27bce:
 
     # n mh "{i}You{/i} did that."
-    n mh "Eso lo hiciste tú."
+    n mh "eso lo hiciste tú."
 
 # game/game_script_act3.rpy:7073
 translate spanish temp_label_d103027c:
@@ -1262,7 +1262,7 @@ translate spanish temp_label_2485f494_1:
 translate spanish temp_label_5ee751b8:
 
     # mc "I didn’t know that it..."
-    mc "No sabía que..."
+    mc "no sabía que..."
 
 # game/game_script_act3.rpy:7088
 translate spanish temp_label_2739a953:
@@ -1544,7 +1544,7 @@ translate spanish temp_label_bf0874e3_1:
 translate spanish temp_label_6e623b76:
 
     # "She needs to come to terms with the fact that, yes, the road ahead will be lengthy and arduous..."
-    "Tiene que asumir que el camino será largo y duro, sí..."
+    "tiene que asumir que el camino será largo y duro, sí..."
 
 # game/game_script_act3.rpy:7162
 translate spanish temp_label_af177f24:
@@ -1592,7 +1592,7 @@ translate spanish temp_label_42b896f8:
 translate spanish temp_label_944b5ddb:
 
     # "It’s...it’s a necessary evil."
-    "Es... es un mal necesario."
+    "es... es un mal necesario."
 
 # game/game_script_act3.rpy:7170
 translate spanish temp_label_1c6e7bca:
@@ -1670,19 +1670,19 @@ translate spanish temp_label_cb64e404_2:
 translate spanish temp_label_5c1e9349:
 
     # "Even if I get back, and she tears into me..."
-    "Aunque cuando vuelva me eche la bronca..."
+    "aunque cuando vuelva me eche la bronca..."
 
 # game/game_script_act3.rpy:7188
 translate spanish temp_label_7662fe0a:
 
     # "Runs away to her mum’s family..."
-    "Aunque huya a casa de la familia de su madre..."
+    "aunque huya a casa de la familia de su madre..."
 
 # game/game_script_act3.rpy:7189
 translate spanish temp_label_401fd3bc:
 
     # "{i}She will never have to worry about him again.{/i}"
-    "Ya nunca tendrá que preocuparse por él."
+    "ya nunca tendrá que preocuparse por él."
 
 # game/game_script_act3.rpy:7190
 translate spanish temp_label_c06a0f81:
@@ -1814,7 +1814,7 @@ translate spanish temp_label_33b737ca:
 translate spanish temp_label_cd5c521b:
 
     # "The shelf feels lonely without it."
-    "La balda parece sola sin la taza."
+    "la balda parece sola sin la taza."
 
 # game/game_script_act3.rpy:7233
 translate spanish temp_label_b5cf41e8:

@@ -154,7 +154,7 @@ translate spanish game_script_b3_6744fb99:
 translate spanish game_script_b3_59d8bd1b:
 
     # "To be sure though, I should probably ask."
-    "Aun así, para asegurarme, debería preguntárselo."
+    "aun así, para asegurarme, debería preguntárselo."
 
 # game/game_script_b3.rpy:89
 translate spanish game_script_b3_01837996:
@@ -262,7 +262,7 @@ translate spanish game_script_b3_fbed56c5:
 translate spanish game_script_b3_c4f56362:
 
     # n "If you say so."
-    n "Si tú lo dices..."
+    n "si tú lo dices..."
 
 # game/game_script_b3.rpy:114
 translate spanish game_script_b3_919929b7:
@@ -508,7 +508,7 @@ translate spanish game_script_b3_572648d5:
 translate spanish game_script_b3_76a31ef1:
 
     # n "In the dream?"
-    n "¿En el sueño?"
+    n "¿en el sueño?"
 
 # game/game_script_b3.rpy:206
 translate spanish game_script_b3_dfe12c6a:
@@ -1060,7 +1060,7 @@ translate spanish game_script_b3_195f691e:
 translate spanish game_script_b3_389c36d9:
 
     # "...and he'd be right."
-    "Y tendría razón."
+    "y tendría razón."
 
 # game/game_script_b3.rpy:402
 translate spanish game_script_b3_91ca9fc2:
@@ -1300,7 +1300,7 @@ translate spanish game_script_b3_a6184185:
 translate spanish game_script_b3_4e2afb2f:
 
     # "{i}...and the assholes lumped Mum and I in with him...{/i}"
-    "Y las muy cabronas nos metieron a mamá y a mí en el mismo saco que a él..."
+    "y las muy cabronas nos metieron a mamá y a mí en el mismo saco que a él..."
 
 # game/game_script_b3.rpy:483
 translate spanish game_script_b3_f7c373d6:
@@ -1570,7 +1570,7 @@ translate spanish game_script_b3_e91e16f0:
 translate spanish game_script_b3_357d2577:
 
     # "But, no [player]."
-    "Pero tampoco estaría [player]."
+    "pero tampoco estaría [player]."
 
 # game/game_script_b3.rpy:567
 translate spanish game_script_b3_7c4b4e92:
@@ -1840,7 +1840,7 @@ translate spanish game_script_b3_5fe8ac1c:
 translate spanish game_script_b3_254457ea:
 
     # "I’m...scared."
-    "Estoy... asustada."
+    "estoy... asustada."
 
 # game/game_script_b3.rpy:651
 translate spanish game_script_b3_28f86c16:
@@ -1954,7 +1954,7 @@ translate spanish game_script_b3_0d1f193c:
 translate spanish game_script_b3_97996fab:
 
     # "...right?"
-    "¿Verdad?"
+    "¿verdad?"
 
 # game/game_script_b3.rpy:694
 translate spanish game_script_b3_4b6a5fde:
@@ -1966,7 +1966,7 @@ translate spanish game_script_b3_4b6a5fde:
 translate spanish game_script_b3_b2fd5399:
 
     # mc "We’ve only got...thirty-two days to go."
-    mc "Solo quedan... treinta y dos días."
+    mc "solo quedan... treinta y dos días."
 
 # game/game_script_b3.rpy:699
 translate spanish game_script_b3_b1952efb:

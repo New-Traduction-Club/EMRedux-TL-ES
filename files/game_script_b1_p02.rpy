@@ -110,7 +110,7 @@ translate spanish game_script_b1_101a6f5d:
 translate spanish game_script_b1_913c4e8a:
 
     # "I can't take much more risk today."
-    "Hoy no puedo arriesgarme mucho más."
+    "hoy no puedo arriesgarme mucho más."
 
 # game/game_script_b1.rpy:715
 translate spanish game_script_b1_43c3f677:
@@ -320,7 +320,7 @@ translate spanish game_script_b1_180ebbc1:
 translate spanish game_script_b1_706274c9:
 
     # "This is so sudden."
-    "Esto me pilla de golpe."
+    "esto me pilla de golpe."
 
 # game/game_script_b1.rpy:797
 translate spanish game_script_b1_fdadfb91:
@@ -356,7 +356,7 @@ translate spanish game_script_b1_1d57f6db:
 translate spanish game_script_b1_f613b9a7:
 
     # s "...But right now, I just need to go home and scrub this all out."
-    s "Pero ahora mismo necesito irme a casa y sacarme todo esto de la cabeza."
+    s "pero ahora mismo necesito irme a casa y sacarme todo esto de la cabeza."
 
 # game/game_script_b1.rpy:810
 translate spanish game_script_b1_6663a140:
@@ -680,7 +680,7 @@ translate spanish game_script_b1_e27374e0:
 translate spanish game_script_b1_9797b453:
 
     # y "Y-you know..."
-    y "Y-Ya sabes..."
+    y "y-ya sabes..."
 
 # game/game_script_b1.rpy:914
 translate spanish game_script_b1_96b18b8a:
@@ -788,7 +788,7 @@ translate spanish game_script_b1_4f5236a9:
 translate spanish game_script_b1_08e8e176:
 
     # "I wonder if I'm inadvertently putting him on the spot by not being a conversationalist."
-    "Me pregunto si lo estoy poniendo en un compromiso sin querer, por lo mal que se me da conversar."
+    "me pregunto si lo estoy poniendo en un compromiso sin querer, por lo mal que se me da conversar."
 
 # game/game_script_b1.rpy:953
 translate spanish game_script_b1_21a31a17:
@@ -902,7 +902,7 @@ translate spanish game_script_b1_bd5f2a97:
 translate spanish game_script_b1_9dfb2316:
 
     # "I've wanted to discuss it more, with someone who knows her more than I..."
-    "Quería hablar más de esto con alguien que la conozca mejor que yo..."
+    "quería hablar más de esto con alguien que la conozca mejor que yo..."
 
 # game/game_script_b1.rpy:993
 translate spanish game_script_b1_fb106ab1:
@@ -1214,7 +1214,7 @@ translate spanish game_script_b1_03060c1b:
 translate spanish game_script_b1_178819b6:
 
     # mc "This is probably the most normal moment I've had."
-    mc "Probablemente es lo más normal que me ha pasado en toda la semana."
+    mc "probablemente es lo más normal que me ha pasado en toda la semana."
 
 # game/game_script_b1.rpy:1107
 translate spanish game_script_b1_00082275:
@@ -1526,7 +1526,7 @@ translate spanish game_script_b1_3572d586:
 translate spanish game_script_b1_e93eb027:
 
     # y "I was just glad she was okay."
-    y "Yo solo me alegré de verla bien."
+    y "yo solo me alegré de verla bien."
 
 # game/game_script_b1.rpy:1210
 translate spanish game_script_b1_9f6c1f03:
@@ -1724,7 +1724,7 @@ translate spanish game_script_b1_3a72aaee:
 translate spanish game_script_b1_89b2c67e:
 
     # mc "I'm not really in the mood right now."
-    mc "Ahora mismo no estoy para eso."
+    mc "ahora mismo no estoy para eso."
 
 # game/game_script_b1.rpy:1290
 translate spanish game_script_b1_356a77ba:
@@ -1742,7 +1742,7 @@ translate spanish game_script_b1_8a3c2f3f:
 translate spanish game_script_b1_67800bd6:
 
     # "I...{w}appreciate the suggestion."
-    "Yo...{w} agradezco la sugerencia."
+    "yo...{w} agradezco la sugerencia."
 
 # game/game_script_b1.rpy:1293
 translate spanish game_script_b1_f844b0d2:

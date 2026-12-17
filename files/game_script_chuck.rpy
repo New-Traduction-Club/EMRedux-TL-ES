@@ -340,7 +340,7 @@ translate spanish game_script_chuckending_c8e6ac30:
 translate spanish game_script_chuckending_85350173:
 
     # "There’s something about this room."
-    "Hay algo en esta habitación."
+    "hay algo en esta habitación."
 
 # game/game_script_chuck.rpy:103
 translate spanish game_script_chuckending_b9a0a7ee:
@@ -370,7 +370,7 @@ translate spanish game_script_chuckending_3d2b3689:
 translate spanish game_script_chuckending_64e94e9d:
 
     # "Just enough light peeks in so that I can see it."
-    "Entra luz suficiente para verlo."
+    "entra luz suficiente para verlo."
 
 # game/game_script_chuck.rpy:108
 translate spanish game_script_chuckending_f171c102:
@@ -484,7 +484,7 @@ translate spanish game_script_chuckending_6e102afc:
 translate spanish game_script_chuckending_a8466730:
 
     # "I pull it open."
-    "Lo abro de un tirón."
+    "lo abro de un tirón."
 
 # game/game_script_chuck.rpy:131
 translate spanish game_script_chuckending_9850f53c:
@@ -844,7 +844,7 @@ translate spanish game_script_chuckending_d69e090c:
 translate spanish game_script_chuckending_51e9847d:
 
     # s "I’m just worried."
-    s "Es que estoy preocupada."
+    s "es que estoy preocupada."
 
 # game/game_script_chuck.rpy:238
 translate spanish game_script_chuckending_32d6e260:
@@ -1084,7 +1084,7 @@ translate spanish game_script_chuckending_f8519328:
 translate spanish game_script_chuckending_18a84860:
 
     # s "We...we could move away, if you wanted."
-    s "Podríamos... irnos a vivir lejos, si quieres."
+    s "podríamos... irnos a vivir lejos, si quieres."
 
 # game/game_script_chuck.rpy:339
 translate spanish game_script_chuckending_8ca5e3f7:

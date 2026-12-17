@@ -134,7 +134,7 @@ translate spanish test_91c3d0e4:
 translate spanish test_b3258ede:
 
     # s "Hold out until tomorrow, okay?"
-    s "Aguanta hasta mañana, ¿vale?"
+    s "aguanta hasta mañana, ¿vale?"
 
 # game/game_script_b3.rpy:1480
 translate spanish test_28661a2c:
@@ -314,7 +314,7 @@ translate spanish test_72911b81:
 translate spanish test_ff796654:
 
     # "I owe it to him."
-    "Se lo debo."
+    "se lo debo."
 
 # game/game_script_b3.rpy:1556
 translate spanish test_e7cc692d:
@@ -566,7 +566,7 @@ translate spanish test_b68ddc27:
 translate spanish test_dcdd8941:
 
     # "I owe it to him to at least try."
-    "Al menos le debo intentarlo."
+    "al menos le debo intentarlo."
 
 # game/game_script_b3.rpy:1642
 translate spanish test_737e2250:
@@ -674,7 +674,7 @@ translate spanish test_cc761816:
 translate spanish test_edf440e0:
 
     # extend "okay, yeah."
-    extend " Vale, sí."
+    extend " vale, sí."
 
 # game/game_script_b3.rpy:1684
 translate spanish test_9b27b81a:
@@ -1118,7 +1118,7 @@ translate spanish test_a31af448:
 translate spanish test_712b7723:
 
     # n "She’s really worried about you."
-    n "Está muy preocupada por ti."
+    n "está muy preocupada por ti."
 
 # game/game_script_b3.rpy:1855
 translate spanish test_d52b3365:
@@ -1130,7 +1130,7 @@ translate spanish test_d52b3365:
 translate spanish test_36229eb8:
 
     # n "I am too."
-    n "Yo también."
+    n "yo también."
 
 # game/game_script_b3.rpy:1859
 translate spanish test_8c6bccb2:
@@ -1352,7 +1352,7 @@ translate spanish test_bf0874e3:
 translate spanish test_54962844:
 
     # "Maybe...I don’t {i}need{/i} to leave tonight..?"
-    "¿Y si... no necesito irme esta noche...?"
+    "¿y si... no necesito irme esta noche...?"
 
 # game/game_script_b3.rpy:1937
 translate spanish test_7e50aaf6:
@@ -1376,13 +1376,13 @@ translate spanish test_faa3b305:
 translate spanish test_79c13aab:
 
     # "But if I stay, just for one more day..."
-    "Pero si me quedo, solo un día más..."
+    "pero si me quedo, solo un día más..."
 
 # game/game_script_b3.rpy:1944
 translate spanish test_ed1ce457:
 
     # "I’ll have more time to plan, and to prepare."
-    "Tendré más tiempo para prepararlo todo."
+    "tendré más tiempo para prepararlo todo."
 
 # game/game_script_b3.rpy:1945
 translate spanish test_45154c43:
@@ -1406,7 +1406,7 @@ translate spanish test_802080e4:
 translate spanish test_fceb5ed4:
 
     # "I love him to death."
-    "Lo quiero con locura."
+    "lo quiero con locura."
 
 # game/game_script_b3.rpy:1950
 translate spanish test_cbc488eb:
@@ -1490,7 +1490,7 @@ translate spanish test_908c2305:
 translate spanish test_089c542c:
 
     # "But I need to go, before the sun comes up."
-    "Pero tengo que irme antes de que amanezca."
+    "pero tengo que irme antes de que amanezca."
 
 # game/game_script_b3.rpy:1991
 translate spanish test_a217975b:
@@ -1556,7 +1556,7 @@ translate spanish test_bd66e869:
 translate spanish test_29760bf8:
 
     # "Even my school uniform."
-    "Incluso mi uniforme del insti."
+    "incluso mi uniforme del insti."
 
 # game/game_script_b3.rpy:2007
 translate spanish test_90c339bc:
@@ -1568,7 +1568,7 @@ translate spanish test_90c339bc:
 translate spanish test_dec5f035:
 
     # "But I can’t leave a trace of evidence here."
-    "Pero no puedo dejar ni rastro aquí."
+    "pero no puedo dejar ni rastro aquí."
 
 # game/game_script_b3.rpy:2009
 translate spanish test_fec0c5b8:
@@ -1880,13 +1880,13 @@ translate spanish test_8a201c60:
 translate spanish test_9df6a6cf:
 
     # "Two step..."
-    "Dos pasos..."
+    "dos pasos..."
 
 # game/game_script_b3.rpy:2082
 translate spanish test_572475c4:
 
     # "Thr---{nw}"
-    "Tre...{nw}"
+    "tre...{nw}"
 
 # game/game_script_b3.rpy:2090
 translate spanish test_b8cc385d:

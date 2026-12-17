@@ -566,7 +566,7 @@ translate spanish game_script_b2_550df9b8:
 translate spanish game_script_b2_a42f634d:
 
     # s "I'm in love with [player]."
-    s "Estoy enamorada de [player]."
+    s "estoy enamorada de [player]."
 
 # game/game_script_b2.rpy:1500
 translate spanish game_script_b2_dfbc6a14:
@@ -632,7 +632,7 @@ translate spanish game_script_b2_bbb922a2:
 translate spanish game_script_b2_4107b8ca:
 
     # s "He didn't accept."
-    s "No sentía lo mismo."
+    s "no sentía lo mismo."
 
 # game/game_script_b2.rpy:1513
 translate spanish game_script_b2_6678f786:
@@ -692,7 +692,7 @@ translate spanish game_script_b2_9caaece7:
 translate spanish game_script_b2_c9119109:
 
     # s "It ripped me apart that night."
-    s "Aquella noche se me rompió algo por dentro."
+    s "aquella noche se me rompió algo por dentro."
 
 # game/game_script_b2.rpy:1526
 translate spanish game_script_b2_d3cc3472:
@@ -722,7 +722,7 @@ translate spanish game_script_b2_96883a50:
 translate spanish game_script_b2_4311e797:
 
     # s "It sounds so selfish. And it is."
-    s "Suena muy egoísta. Y lo es."
+    s "suena muy egoísta. Y lo es."
 
 # game/game_script_b2.rpy:1533
 translate spanish game_script_b2_34809d16:
@@ -746,7 +746,7 @@ translate spanish game_script_b2_e9bb0b82:
 translate spanish game_script_b2_f8deaac9:
 
     # s "I caused him pain myself."
-    s "Fui yo la que le hizo daño."
+    s "fui yo la que le hizo daño."
 
 # game/game_script_b2.rpy:1538
 translate spanish game_script_b2_e9703f21:
@@ -800,7 +800,7 @@ translate spanish game_script_b2_bfb6f9b7:
 translate spanish game_script_b2_857fcf24:
 
     # s "I really do love him more than anything."
-    s "De verdad lo quiero más que a nada."
+    s "de verdad lo quiero más que a nada."
 
 # game/game_script_b2.rpy:1549
 translate spanish game_script_b2_a6706acf:
@@ -824,7 +824,7 @@ translate spanish game_script_b2_ae8dbf4a:
 translate spanish game_script_b2_9fdbc4f7:
 
     # "I feel like I just confessed to him all over again."
-    "Siento como si acabara de decirle lo que siento otra vez."
+    "Siento como si acabara de declararme a [player] otra vez."
 
 # game/game_script_b2.rpy:1556
 translate spanish game_script_b2_96b7e51f:
@@ -914,7 +914,7 @@ translate spanish game_script_b2_def7a1ee:
 translate spanish game_script_b2_0960401b:
 
     # y ldown rdown e1d mg "I think it is perfectly natural to desire even a small taste of normalcy."
-    y ldown rdown e1d mg "Creo que es perfectamente natural desear aunque sea una pequeña dosis de normalidad."
+    y ldown rdown e1d mg "creo que es perfectamente natural desear aunque sea una pequeña dosis de normalidad."
 
 # game/game_script_b2.rpy:1574
 translate spanish game_script_b2_f8c95aa5:
@@ -1238,7 +1238,7 @@ translate spanish game_script_b2_a46bc7ff:
 translate spanish game_script_b2_84e7e934:
 
     # y b2b "{i}Temperamental.{/i}"
-    y b2b "Temperamental."
+    y b2b "temperamental."
 
 # game/game_script_b2.rpy:1651
 translate spanish game_script_b2_c50e2bd1:
@@ -1802,7 +1802,7 @@ translate spanish game_script_b2_054a54f9:
 translate spanish game_script_b2_83f77856:
 
     # "I'm still in a really sour mood."
-    "Sigo de muy mal humor."
+    "sigo de muy mal humor."
 
 # game/game_script_b2.rpy:1823
 translate spanish game_script_b2_df854c70:
@@ -1916,7 +1916,7 @@ translate spanish game_script_b2_9b1d69d3:
 translate spanish game_script_b2_efc6997a:
 
     # "I hear four short bangs on my door."
-    "Oigo cuatro golpes cortos en mi puerta."
+    "oigo cuatro golpes cortos en mi puerta."
 
 # game/game_script_b2.rpy:1860
 translate spanish game_script_b2_07ef66f9:

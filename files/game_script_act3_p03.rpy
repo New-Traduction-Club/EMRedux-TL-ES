@@ -926,7 +926,7 @@ translate spanish game_script_act3_55204440:
 translate spanish game_script_act3_c00c8aea:
 
     # mc "But {i}this{/i} one has remastered quality, and has that lead guy you were fawning over when we watched your cheesefest."
-    mc "Pero esta otra está remasterizada y sale ese actor por el que suspirabas cuando vimos tu película cursi."
+    mc "pero esta otra está remasterizada y sale ese actor por el que suspirabas cuando vimos tu película cursi."
 
 # game/game_script_act3.rpy:2003
 translate spanish game_script_act3_6495960a:
@@ -1178,7 +1178,7 @@ translate spanish game_script_act3_fbed56c5:
 translate spanish game_script_act3_2c4f496a:
 
     # n e1b mh "If you say so."
-    n e1b mh "Si tú lo dices..."
+    n e1b mh "si tú lo dices..."
 
 # game/game_script_act3.rpy:2160
 translate spanish game_script_act3_41fee5ff:
@@ -1358,7 +1358,7 @@ translate spanish game_script_act3_aa96c245:
 translate spanish game_script_act3_76a31ef1:
 
     # n "In the dream?"
-    n "¿En el sueño?"
+    n "¿en el sueño?"
 
 # game/game_script_act3.rpy:2227
 translate spanish game_script_act3_dfe12c6a:
@@ -1370,7 +1370,7 @@ translate spanish game_script_act3_dfe12c6a:
 translate spanish game_script_act3_7b3b34a9:
 
     # mc "I saw him w-when I was out with Sayori, on Monday."
-    mc "Lo vi c-cuando salí con Sayori, el lunes."
+    mc "lo vi c-cuando salí con Sayori, el lunes."
 
 # game/game_script_act3.rpy:2230
 translate spanish game_script_act3_dea14845:
@@ -1382,7 +1382,7 @@ translate spanish game_script_act3_dea14845:
 translate spanish game_script_act3_9624afbe:
 
     # mc "And he just...drove past us."
-    mc "Y pasó en coche por delante de nosotros, sin más."
+    mc "y pasó en coche por delante de nosotros, sin más."
 
 # game/game_script_act3.rpy:2234
 translate spanish game_script_act3_75ca06ab:
@@ -1784,7 +1784,7 @@ translate spanish game_script_act3_c8a37af1:
 translate spanish game_script_act3_4d8b0e9a:
 
     # mc "But it’s this or he finds us, right?"
-    mc "Pero es esto o que nos encuentre, ¿no?"
+    mc "pero es esto o que nos encuentre, ¿no?"
 
 # game/game_script_act3.rpy:2365
 translate spanish game_script_act3_129cd421:

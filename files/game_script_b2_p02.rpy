@@ -134,7 +134,7 @@ translate spanish game_script_b2_273504c3:
 translate spanish game_script_b2_ba1d39d4:
 
     # "Still."
-    "Aun así."
+    "aun así."
 
 # game/game_script_b2.rpy:711
 translate spanish game_script_b2_7d87b4df:
@@ -416,7 +416,7 @@ translate spanish game_script_b2_4105f2bd:
 translate spanish game_script_b2_fd379716:
 
     # "My body feels separated from my mind, as I find myself shifting around in my seat."
-    "Siento el cuerpo separado de la mente mientras me remuevo en el asiento."
+    "siento el cuerpo separado de la mente mientras me remuevo en el asiento."
 
 # game/game_script_b2.rpy:814
 translate spanish game_script_b2_0e471502:
@@ -440,7 +440,7 @@ translate spanish game_script_b2_c9ed1afb:
 translate spanish game_script_b2_bfd3cad8:
 
     # "White chocolate."
-    "Chocolate blanco."
+    "chocolate blanco."
 
 # game/game_script_b2.rpy:822
 translate spanish game_script_b2_9aee4c5f:
@@ -584,7 +584,7 @@ translate spanish game_script_b2_0c73539e:
 translate spanish game_script_b2_053ca607:
 
     # "...which reinforces my theory that all this was Monika's doing."
-    "Lo cual refuerza mi teoría de que todo esto ha sido obra de Monika."
+    "lo cual refuerza mi teoría de que todo esto ha sido obra de Monika."
 
 # game/game_script_b2.rpy:873
 translate spanish game_script_b2_cc9446ff:
@@ -656,7 +656,7 @@ translate spanish game_script_b2_0ef29b71:
 translate spanish game_script_b2_bcb4ddda:
 
     # "Not this."
-    "No esto."
+    "no esto."
 
 # game/game_script_b2.rpy:891
 translate spanish game_script_b2_a122da2f:
@@ -902,7 +902,7 @@ translate spanish game_script_b2_f5f3b77b:
 translate spanish game_script_b2_c6085030:
 
     # "I'm stumped."
-    "Estoy bloqueada."
+    "estoy bloqueada."
 
 # game/game_script_b2.rpy:991
 translate spanish game_script_b2_7a8d8466:
@@ -1250,7 +1250,7 @@ translate spanish game_script_b2_4105f2bd_1:
 translate spanish game_script_b2_eb370401:
 
     # "None of this is what I wanted for my first day back."
-    "Nada de esto es lo que quería para mi primer día de vuelta."
+    "nada de esto es lo que quería para mi primer día de vuelta."
 
 # game/game_script_b2.rpy:1110
 translate spanish game_script_b2_3f27fe6c:
@@ -1436,7 +1436,7 @@ translate spanish game_script_b2_0e8328c0:
 translate spanish game_script_b2_52599094:
 
     # "Even though I'm sure he knew about it."
-    "Aunque estoy segura de que lo sabía."
+    "aunque estoy segura de que lo sabía."
 
 # game/game_script_b2.rpy:1174
 translate spanish game_script_b2_b95907e8:
@@ -1742,7 +1742,7 @@ translate spanish game_script_b2_f8ac1185:
 translate spanish game_script_b2_b2f7bfdc:
 
     # s "It probably {i}is{/i} best if we leave the poems for tomorrow..."
-    s "Quizá sí sea mejor dejar los poemas para mañana..."
+    s "quizá sí sea mejor dejar los poemas para mañana..."
 
 # game/game_script_b2.rpy:1279
 translate spanish game_script_b2_29557403:
@@ -1922,7 +1922,7 @@ translate spanish game_script_b2_88ac35d2:
 translate spanish game_script_b2_63caddc7:
 
     # m e1a "All I wanted to do was..."
-    m e1a "Solo quería..."
+    m e1a "solo quería..."
 
 # game/game_script_b2.rpy:1327
 translate spanish game_script_b2_c91d9c3b:

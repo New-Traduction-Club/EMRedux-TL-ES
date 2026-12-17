@@ -68,7 +68,7 @@ translate spanish game_script_act3_bdebbbd0:
 translate spanish game_script_act3_fa0766d7:
 
     # "And no grocery money until the 15th..."
-    "Y sin dinero para la compra hasta el 15..."
+    "y sin dinero para la compra hasta el 15..."
 
 # game/game_script_act3.rpy:3224
 translate spanish game_script_act3_84f16542_2:
@@ -206,7 +206,7 @@ translate spanish game_script_act3_7e28e752:
 translate spanish game_script_act3_de314dcb:
 
     # mc "Trying to figure out transport."
-    mc "Intentando decidir cómo viajar."
+    mc "intentando decidir cómo viajar."
 
 # game/game_script_act3.rpy:3274
 translate spanish game_script_act3_424ca9cd:
@@ -800,7 +800,7 @@ translate spanish temp_label_4e509867:
 translate spanish temp_label_acceef71:
 
     # phone "...no, she’ll understand that the situation calls for it."
-    phone "No, entenderá que no me queda otra."
+    phone "no, entenderá que no me queda otra."
 
 # game/game_script_act3.rpy:3547
 translate spanish temp_label_91aecdba:
@@ -980,7 +980,7 @@ translate spanish temp_label_4a679d98:
 translate spanish temp_label_06e4a97d:
 
     # m_phone "This is, moreso."
-    m_phone "Esto es más importante."
+    m_phone "esto es más importante."
 
 # game/game_script_act3.rpy:3581
 translate spanish temp_label_a1b72a12:
@@ -1052,7 +1052,7 @@ translate spanish temp_label_1f57b2ca:
 translate spanish temp_label_80edbac9:
 
     # m_phone "Thanks. For helping me sort this whole mess out."
-    m_phone "Gracias por ayudarme a arreglar este lío."
+    m_phone "gracias por ayudarme a arreglar este lío."
 
 # game/game_script_act3.rpy:3596
 translate spanish temp_label_5d93c17a:
@@ -1178,7 +1178,7 @@ translate spanish temp_label_1bf1630b:
 translate spanish temp_label_4d23ce23:
 
     # n "Well, if I show up at Monika’s with a suitcase full of stuff, that’s gonna look a little weird."
-    n "Si aparezco en casa de Monika con una maleta, va a cantar mucho."
+    n "si aparezco en casa de Monika con una maleta, va a cantar mucho."
 
 # game/game_script_act3.rpy:3655
 translate spanish temp_label_87eec556:
@@ -1436,7 +1436,7 @@ translate spanish temp_label_36faf05e:
 translate spanish temp_label_0cb03867:
 
     # "...but on closer inspection, the ’mess’ is in fact a stack of board games."
-    "Pero al fijarme veo que el 'desorden' es una pila de juegos de mesa."
+    "pero al fijarme veo que el 'desorden' es una pila de juegos de mesa."
 
 # game/game_script_act3.rpy:3827
 translate spanish temp_label_ecf9c24b:
@@ -1496,7 +1496,7 @@ translate spanish temp_label_0be19078:
 translate spanish temp_label_eafeb429:
 
     # m "Clubroom activities..."
-    m "O las actividades del club..."
+    m "o las actividades del club..."
 
 # game/game_script_act3.rpy:3859
 translate spanish temp_label_45b76e76:
@@ -1634,7 +1634,7 @@ translate spanish temp_label_6b2039c0:
 translate spanish temp_label_b14692a4:
 
     # "Pizza."
-    "Pizza."
+    "pizza."
 
 # game/game_script_act3.rpy:3933
 translate spanish temp_label_ede85386:
@@ -1706,7 +1706,7 @@ translate spanish temp_label_c97fe112:
 translate spanish temp_label_d29501f6:
 
     # mc "Seeing how tonight’s going so far, I can’t be too sure."
-    mc "Tal y como va la noche, no estoy tan seguro."
+    mc "tal y como va la noche, no estoy tan seguro."
 
 # game/game_script_act3.rpy:3967
 translate spanish temp_label_8619f2c6:

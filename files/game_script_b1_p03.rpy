@@ -104,7 +104,7 @@ translate spanish game_script_b1_5a51ad87:
 translate spanish game_script_b1_a0491fd9:
 
     # "In a place where I feel safe."
-    "En un lugar donde me siento segura."
+    "en un lugar donde me siento segura."
 
 # game/game_script_b1.rpy:1405
 translate spanish game_script_b1_29badbf5:
@@ -602,7 +602,7 @@ translate spanish game_script_b1_48055760:
 translate spanish game_script_b1_72d8fcaa:
 
     # "{i}Like me{/i}."
-    "Como yo."
+    "como yo."
 
 # game/game_script_b1.rpy:1563
 translate spanish game_script_b1_b4d988dc:
@@ -698,13 +698,13 @@ translate spanish game_script_b1_70b8db6e:
 translate spanish game_script_b1_c46e6dbd:
 
     # y "That was different. She seemed...{w}{nw}{done}{i}to be a little sus.{/i}"
-    y "Eso fue distinto. Parecía...{w}{nw}{done} asustada."
+    y "eso fue distinto. Parecía...{w}{nw}{done} asustada."
 
 # game/game_script_b1.rpy:1587
 translate spanish game_script_b1_521ac714:
 
     # y "That was different. She seemed...{fast}{i}scared{/i}."
-    y "Eso fue distinto. Parecía...{fast} asustada."
+    y "eso fue distinto. Parecía...{fast} asustada."
 
 # game/game_script_b1.rpy:1588
 translate spanish game_script_b1_aa7371b8:
@@ -938,7 +938,7 @@ translate spanish game_script_b1_9ebee7dd:
 translate spanish game_script_b1_a6c14e52:
 
     # y "No, not at all."
-    y "No, en absoluto."
+    y "No te culpo en absoluto."
 
 # game/game_script_b1.rpy:1663
 translate spanish game_script_b1_d1d4f63d:
@@ -1280,13 +1280,13 @@ translate spanish game_script_b1_e57a8ed5:
 translate spanish game_script_b1_9de85d64:
 
     # y "I-if you ever want to talk..."
-    y "S-Si algún día quieres hablar..."
+    y "s-si algún día quieres hablar..."
 
 # game/game_script_b1.rpy:1745
 translate spanish game_script_b1_31240f41:
 
     # y "I-I'm..."
-    y "E-Estoy..."
+    y "e-estoy..."
 
 # game/game_script_b1.rpy:1748
 translate spanish game_script_b1_1fcb36b6:

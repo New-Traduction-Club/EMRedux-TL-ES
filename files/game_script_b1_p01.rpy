@@ -226,7 +226,7 @@ translate spanish game_script_b1_92b93356:
 translate spanish game_script_b1_10e0f3de:
 
     # s e1b "I need to tell people, sure, but..."
-    s e1b "Tengo que contárselo a la gente, claro, pero..."
+    s e1b "tengo que contárselo a la gente, claro, pero..."
 
 # game/game_script_b1.rpy:101
 translate spanish game_script_b1_18beba57:
@@ -322,7 +322,7 @@ translate spanish game_script_b1_9d47cc1e:
 translate spanish game_script_b1_a45e4d5e:
 
     # y "In...more ways than one."
-    y "En... más de un sentido."
+    y "en... más de un sentido."
 
 # game/game_script_b1.rpy:122
 translate spanish game_script_b1_b7e2f44c:
@@ -478,7 +478,7 @@ translate spanish game_script_b1_efe8570e:
 translate spanish game_script_b1_0ba210c3:
 
     # y "They're...not entirely for decoration."
-    y "No los tengo... solo de adorno."
+    y "no los tengo... solo de adorno."
 
 # game/game_script_b1.rpy:159
 translate spanish game_script_b1_00e9b904:
@@ -754,13 +754,13 @@ translate spanish game_script_b1_784e66f0:
 translate spanish game_script_b1_afaf284f:
 
     # s e1b mg "You're right that it's not gonna really be rainbows and puppies, but..."
-    s e1b mg "Tienes razón en que no va a ser todo de color de rosa, pero..."
+    s e1b mg "tienes razón en que no va a ser todo de color de rosa, pero..."
 
 # game/game_script_b1.rpy:230
 translate spanish game_script_b1_8356d72b:
 
     # s e1a "Lying isn't what I need right now anyway."
-    s e1a "De todas formas, ahora no necesito que me mientan."
+    s e1a "de todas formas, ahora no necesito que me mientan."
 
 # game/game_script_b1.rpy:231
 translate spanish game_script_b1_d8890028:
@@ -964,7 +964,7 @@ translate spanish game_script_b1_0c800105:
 translate spanish game_script_b1_12ee3230:
 
     # s e1b mh "They haven't ever seen this before and they're just...{w}assuming the worst."
-    s e1b mh "Nunca han visto algo así y están...{w} pensando lo peor."
+    s e1b mh "nunca han visto algo así y están...{w} pensando lo peor."
 
 # game/game_script_b1.rpy:292
 translate spanish game_script_b1_4265f8f2:
@@ -1120,7 +1120,7 @@ translate spanish game_script_b1_c27ef3b0:
 translate spanish game_script_b1_fd66eea6:
 
     # y "Y-you can always reach out to me if you need something."
-    y "P-Puedes escribirme cuando necesites algo."
+    y "p-puedes escribirme cuando necesites algo."
 
 # game/game_script_b1.rpy:333
 translate spanish game_script_b1_1bead66b:
@@ -1132,7 +1132,7 @@ translate spanish game_script_b1_1bead66b:
 translate spanish game_script_b1_c9c4f21c:
 
     # y "I am but a message away."
-    y "Estoy a un mensaje de distancia."
+    y "estoy a un mensaje de distancia."
 
 # game/game_script_b1.rpy:337
 translate spanish game_script_b1_3f589165:
@@ -1594,7 +1594,7 @@ translate spanish game_script_b1_eb7bd89f:
 translate spanish game_script_b1_37fa50eb:
 
     # s "I think it’d be easier to just address it now."
-    s "Creo que es mejor decirlo ya, directamente."
+    s "creo que es mejor decirlo ya, directamente."
 
 # game/game_script_b1.rpy:518
 translate spanish game_script_b1_948d71e7:

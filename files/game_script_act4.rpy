@@ -340,7 +340,7 @@ translate spanish game_script_act4_f932a00a:
 translate spanish game_script_act4_85350173:
 
     # "There’s something about this room."
-    "Hay algo en esta habitación."
+    "hay algo en esta habitación."
 
 # game/game_script_act4.rpy:112
 translate spanish game_script_act4_dd824fdb:
@@ -370,7 +370,7 @@ translate spanish game_script_act4_8b4844dd:
 translate spanish game_script_act4_64e94e9d:
 
     # "Just enough light peeks in so that I can see it."
-    "Entra justo la luz necesaria para verlo."
+    "entra justo la luz necesaria para verlo."
 
 # game/game_script_act4.rpy:117
 translate spanish game_script_act4_f171c102:
@@ -484,7 +484,7 @@ translate spanish game_script_act4_150426a2:
 translate spanish game_script_act4_a8466730:
 
     # "I pull it open."
-    "Tiro y lo abro."
+    "tiro y lo abro."
 
 # game/game_script_act4.rpy:140
 translate spanish game_script_act4_9850f53c:
@@ -838,7 +838,7 @@ translate spanish game_script_act4_4dc29229:
 translate spanish game_script_act4_51e9847d:
 
     # s "I’m just worried."
-    s "Es que estoy preocupada."
+    s "es que estoy preocupada."
 
 # game/game_script_act4.rpy:248
 translate spanish game_script_act4_32d6e260:
@@ -862,7 +862,7 @@ translate spanish game_script_act4_91c3d0e4:
 translate spanish game_script_act4_5e2e16e0:
 
     # s "You haven’t come up here since August."
-    s "No subías aquí desde agosto."
+    s "no subías aquí desde agosto."
 
 # game/game_script_act4.rpy:256
 translate spanish game_script_act4_f8ba29b0:
@@ -904,7 +904,7 @@ translate spanish game_script_act4_9938916a:
 translate spanish game_script_act4_970eee35:
 
     # mc "I dunno, I thought I’d come here...for old time’s sake."
-    mc "No sé, se me ocurrió venir... por nostalgia."
+    mc "no sé, se me ocurrió venir... por nostalgia."
 
 # game/game_script_act4.rpy:269
 translate spanish game_script_act4_79f11f4f:
@@ -1000,7 +1000,7 @@ translate spanish game_script_act4_62839129:
 translate spanish game_script_act4_3f8e5a7b:
 
     # s "It’s not my fault they moved on with their lives, [player]."
-    s "No es culpa mía que hayan seguido adelante con su vida, [player]."
+    s "no es culpa mía que hayan seguido adelante con su vida, [player]."
 
 # game/game_script_act4.rpy:308
 translate spanish game_script_act4_0019a5b9:
@@ -1024,7 +1024,7 @@ translate spanish game_script_act4_8dfeeadf:
 translate spanish game_script_act4_18a84860:
 
     # s "We...we could move away, if you wanted."
-    s "Podríamos... irnos lejos, si quisieras."
+    s "podríamos... irnos lejos, si quisieras."
 
 # game/game_script_act4.rpy:316
 translate spanish game_script_act4_8ca5e3f7:
@@ -1054,7 +1054,7 @@ translate spanish game_script_act4_b34ab636:
 translate spanish game_script_act4_76ad9db6:
 
     # s "Things don't {i}have{/i} to be this way, [player]."
-    s "Las cosas no tienen por qué ser así, [player]."
+    s "las cosas no tienen por qué ser así, [player]."
 
 # game/game_script_act4.rpy:325
 translate spanish game_script_act4_5a3eb5f8:
@@ -1102,7 +1102,7 @@ translate spanish game_script_act4_1d125623:
 translate spanish game_script_act4_aea71af7:
 
     # s "You're my best friend."
-    s "Eres mi mejor amigo."
+    s "eres mi mejor amigo."
 
 # game/game_script_act4.rpy:341
 translate spanish game_script_act4_b7939c0e:
@@ -1180,7 +1180,7 @@ translate spanish game_script_act4_c7d96eaf:
 translate spanish game_script_act4_f1111fb3:
 
     # mc "Everything that mattered."
-    mc "Todo lo que importaba."
+    mc "todo lo que importaba."
 
 # game/game_script_act4.rpy:365
 translate spanish game_script_act4_c10af46e:
@@ -1222,7 +1222,7 @@ translate spanish game_script_act4_92f115a4:
 translate spanish game_script_act4_85a5da4e:
 
     # mc "I did it anyway."
-    mc "Y lo hice igual."
+    mc "y lo hice igual."
 
 # game/game_script_act4.rpy:375
 translate spanish game_script_act4_63418530:
@@ -1234,7 +1234,7 @@ translate spanish game_script_act4_63418530:
 translate spanish game_script_act4_9fac4995:
 
     # mc "I had no choice."
-    mc "No tenía elección."
+    mc "no tenía elección."
 
 # game/game_script_act4.rpy:378
 translate spanish game_script_act4_93904c16:

@@ -112,7 +112,7 @@ translate spanish game_script_b2_2b694891:
 translate spanish game_script_b2_a57adb71:
 
     # "It just saps my energy away."
-    "Me dejan sin energía."
+    "me dejan sin energía."
 
 # game/game_script_b2.rpy:63
 translate spanish game_script_b2_ad6a86dc:
@@ -172,7 +172,7 @@ translate spanish game_script_b2_d881bdd7:
 translate spanish game_script_b2_88e9c9b7:
 
     # "I can't get Monika's reaction out of my head."
-    "No puedo quitarme de la cabeza la reacción de Monika."
+    "no puedo quitarme de la cabeza la reacción de Monika."
 
 # game/game_script_b2.rpy:75
 translate spanish game_script_b2_ae3ecaeb:
@@ -340,7 +340,7 @@ translate spanish game_script_b2_5b92eef3:
 translate spanish game_script_b2_3ea6550b:
 
     # "Maybe best to leave the two be."
-    "Igual es mejor dejarlos tranquilos a los dos."
+    "igual es mejor dejarlos tranquilos a los dos."
 
 # game/game_script_b2.rpy:116
 translate spanish game_script_b2_56a1ecef:
@@ -448,7 +448,7 @@ translate spanish game_script_b2_3068c810:
 translate spanish game_script_b2_9665fe77:
 
     # "I'm glad it's Natsuki."
-    "Me alegro de que sea Natsuki."
+    "me alegro de que sea Natsuki."
 
 # game/game_script_b2.rpy:144
 translate spanish game_script_b2_8175db88:
@@ -1132,7 +1132,7 @@ translate spanish game_script_b2_4cc5c323:
 translate spanish game_script_b2_a5c16633:
 
     # "{i}Vending machines{/i}."
-    "Máquinas expendedoras."
+    "máquinas expendedoras."
 
 # game/game_script_b2.rpy:368
 translate spanish game_script_b2_75f65402:
@@ -1264,7 +1264,7 @@ translate spanish game_script_b2_7b62cb8b:
 translate spanish game_script_b2_4ecaa647:
 
     # y e1d mb "Even I can’t deny that Natsuki's baking skills are...admittedly incomparable."
-    y e1d mb "Ni yo puedo negar que lo que hace Natsuki no tiene comparación."
+    y e1d mb "ni yo puedo negar que lo que hace Natsuki no tiene comparación."
 
 # game/game_script_b2.rpy:405
 translate spanish game_script_b2_9f9e7544:
@@ -1690,7 +1690,7 @@ translate spanish game_script_b2_8af8e5c5:
 translate spanish game_script_b2_9b8b878e:
 
     # "She's got that face when she's really annoyed but won't talk about it."
-    "Tiene esa cara de cuando está muy molesta pero no quiere hablar de ello."
+    "tiene esa cara de cuando está muy molesta pero no quiere hablar de ello."
 
 # game/game_script_b2.rpy:545
 translate spanish game_script_b2_8d8ff6fa:

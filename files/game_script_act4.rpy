@@ -274,7 +274,7 @@ translate spanish game_script_act4_bebf605d:
 translate spanish game_script_act4_26f1ea73:
 
     # "The smell of must and stale air hits me like a wave."
-    "El olor a humedad y a aire viciado me golpea como una ola."
+    "El olor a humedad y a aire estancado me golpea con fuerza."
 
 # game/game_script_act4.rpy:101
 translate spanish game_script_act4_70fcfdf0:

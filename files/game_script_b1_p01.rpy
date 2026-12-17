@@ -82,7 +82,7 @@ translate spanish game_script_b1_9d673ec0:
 translate spanish game_script_b1_b98d8276:
 
     # "Gh..."
-    "Gh..."
+    "Agh..."
 
 # game/game_script_b1.rpy:55
 translate spanish game_script_b1_d6836d11:

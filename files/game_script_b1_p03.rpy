@@ -668,13 +668,13 @@ translate spanish game_script_b1_eb384e97:
 translate spanish game_script_b1_7b0a03ee:
 
     # y "Mhm."
-    y "Mhm."
+    y "Sí."
 
 # game/game_script_b1.rpy:1580
 translate spanish game_script_b1_0965752c:
 
     # y "It did."
-    y "Sí, mucho."
+    y "Mucho."
 
 # game/game_script_b1.rpy:1581
 translate spanish game_script_b1_336cb7c0:

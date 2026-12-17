@@ -554,7 +554,7 @@ translate spanish temp_label_6a157040:
 translate spanish temp_label_20d1debe:
 
     # s b1b e1a mg "Mm...doesn’t look like an option."
-    s b1b e1a mg "Mm... no va a poder ser."
+    s b1b e1a mg "Mmm... no va a poder ser."
 
 # game/game_script_act3.rpy:3445
 translate spanish temp_label_986f09f1:

@@ -1286,7 +1286,7 @@ translate spanish game_script_act3_594140df:
 translate spanish game_script_act3_c57f7297:
 
     # extend "it’s finally occurred to you how insane my dad is?"
-    extend "¿Por fin te has dado cuenta de lo loco que está mi padre?"
+    extend "¿por fin te has dado cuenta de lo loco que está mi padre?"
 
 # game/game_script_act3.rpy:2200
 translate spanish game_script_act3_2d98c8af:

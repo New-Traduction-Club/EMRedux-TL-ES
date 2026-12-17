@@ -526,7 +526,7 @@ translate spanish game_script_b3_bcf6dd4d:
 translate spanish game_script_b3_e637645f:
 
     # mc "I saw him-"
-    mc "Lo vi..."
+    mc "lo vi..."
 
 # game/game_script_b3.rpy:214
 translate spanish game_script_b3_cca1adfc:

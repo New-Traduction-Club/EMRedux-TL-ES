@@ -856,7 +856,7 @@ translate spanish game_script_act4_5fefdf2e:
 translate spanish game_script_act4_91c3d0e4:
 
     # s "Just..."
-    s "Solo..."
+    s "Es solo que..."
 
 # game/game_script_act4.rpy:254
 translate spanish game_script_act4_5e2e16e0:
@@ -1222,7 +1222,7 @@ translate spanish game_script_act4_92f115a4:
 translate spanish game_script_act4_85a5da4e:
 
     # mc "I did it anyway."
-    mc "y lo hice igual."
+    mc "lo hice igual."
 
 # game/game_script_act4.rpy:375
 translate spanish game_script_act4_63418530:

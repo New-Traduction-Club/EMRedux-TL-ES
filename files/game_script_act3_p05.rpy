@@ -1910,7 +1910,7 @@ translate spanish temp_label_67f87870:
 translate spanish temp_label_64395f19:
 
     # extend "It’s not a problem!"
-    extend "¡No es ningún problema!"
+    extend " ¡No es ningún problema!"
 
 # game/game_script_act3.rpy:4107
 translate spanish temp_label_aaf41b2b:

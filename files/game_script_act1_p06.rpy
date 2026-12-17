@@ -542,7 +542,7 @@ translate spanish game_script_act1_d848961f:
 translate spanish game_script_act1_a372ba96:
 
     # y shy n5 m4 "I'm...always {size=-2}able {size=-2}to {size=-2}talk {size=-2}in {size=-2}the {size=-2}club...{/size}"
-    y shy n5 m4 "Me tendrás {size=-2} siempre disponible {size=-2}para {size=-2}hablar {size=-2}en {size=-2}el {size=-2}club...{/size}"
+    y shy n5 m4 "Me tendrás {size=-2}siempre disponible {size=-2}para {size=-2}hablar {size=-2}en {size=-2}el {size=-2}club...{/size}"
 
 # game/game_script_act1.rpy:3664
 translate spanish game_script_act1_f4707b24:

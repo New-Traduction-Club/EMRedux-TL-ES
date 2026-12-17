@@ -80,7 +80,7 @@ translate spanish game_script_act3_ce0f4f0d:
 translate spanish game_script_act3_31122aba:
 
     # extend " {i}clearly{/i} bothering you and if you won’t tell me, the least you can do is look after yourself."
-    extend "que es obvio que no te deja descansar y, si no me lo quieres decir, qué menos que te preocupes por tu salud."
+    extend "es obvio que no te deja descansar y, si no me lo quieres decir, qué menos que te preocupes por tu salud."
 
 # game/game_script_act3.rpy:850
 translate spanish game_script_act3_930a848b:

@@ -1214,7 +1214,7 @@ translate spanish game_script_act1_2fe1bf98_3:
 translate spanish game_script_act1_2279eb32:
 
     # n mc "I’d like that."
-    n mc "Por qué no."
+    n mc "¿Por qué no?"
 
 # game/game_script_act1.rpy:4539
 translate spanish game_script_act1_311d4e06:
@@ -1808,7 +1808,7 @@ translate spanish game_script_act1_38954e45:
 translate spanish game_script_act1_eb7a8b0e:
 
     # mc "{i}Hey!{/i} What happened to you being nice?"
-    mc "¿¡Qué!? ¿Dónde se ha ido ese supuesto buen comportamiento?"
+    mc "¡¿Qué?! ¿Dónde se ha ido ese supuesto buen comportamiento?"
 
 # game/game_script_act1.rpy:4735
 translate spanish game_script_act1_011d96ac:
@@ -1912,17 +1912,17 @@ translate spanish strings:
 
     # game/game_script_act1.rpy:18
     old "Monday\n{size=-6}25th September, 2017"
-    new "Lunes,\n{size=-6} 25 de septiembre de 2017."
+    new "Lunes,\n{size=-6}25 de septiembre de 2017."
 
     # game/game_script_act1.rpy:776
     old "Tuesday\n{size=-6}26th September, 2017"
-    new "Martes,\n{size=-6} 26 de septiembre de 2017."
+    new "Martes,\n{size=-6}26 de septiembre de 2017."
 
     # game/game_script_act1.rpy:1323
     old "Wednesday\n{size=-6}27th September, 2017"
-    new "Miércoles,\n{size=-6} 27 de septiembre de 2017."
+    new "Miércoles,\n{size=-6}27 de septiembre de 2017."
 
     # game/game_script_act1.rpy:2329
     old "Thursday\n{size=-6}28th September, 2017"
-    new "Jueves,\n{size=-6} 28 de septiembre de 2017."
+    new "Jueves,\n{size=-6}28 de septiembre de 2017."
 

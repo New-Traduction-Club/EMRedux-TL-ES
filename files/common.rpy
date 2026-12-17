@@ -2,59 +2,59 @@
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Monday"
-    new "{#weekday}Lunes"
+    new "{#weekday}lunes"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Tuesday"
-    new "{#weekday}Martes"
+    new "{#weekday}martes"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Wednesday"
-    new "{#weekday}Miércoles"
+    new "{#weekday}miércoles"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Thursday"
-    new "{#weekday}Jueves"
+    new "{#weekday}jueves"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Friday"
-    new "{#weekday}Viernes"
+    new "{#weekday}viernes"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Saturday"
-    new "{#weekday}Sábado"
+    new "{#weekday}sábado"
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Sunday"
-    new "{#weekday}Domingo"
+    new "{#weekday}domingo"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Mon"
-    new "{#weekday_short}Lun"
+    new "{#weekday_short}lun"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Tue"
-    new "{#weekday_short}Mar"
+    new "{#weekday_short}mar"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Wed"
-    new "{#weekday_short}Mié"
+    new "{#weekday_short}mié"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Thu"
-    new "{#weekday_short}Jue"
+    new "{#weekday_short}jue"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Fri"
-    new "{#weekday_short}Vie"
+    new "{#weekday_short}vie"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Sat"
-    new "{#weekday_short}Sáb"
+    new "{#weekday_short}sáb"
 
     # renpy/common/00action_file.rpy:37
     old "{#weekday_short}Sun"
-    new "{#weekday_short}Dom"
+    new "{#weekday_short}dom"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}January"
@@ -178,7 +178,7 @@
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
-    new "Nombre del archivo [text]"
+    new "Página [text]"
 
     # renpy/common/00action_file.rpy:675
     old "Page {}"
@@ -378,7 +378,7 @@
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir «sí» si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
+    new "Esta partida se creó en otro dispositivo. Los archivos de partida creados con mala intención pueden dañar tu ordenador. ¿Confías en el creador de esta partida y en todas las personas que hayan podido modificar el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."

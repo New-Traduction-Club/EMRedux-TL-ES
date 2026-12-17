@@ -1622,7 +1622,7 @@ translate spanish game_script_act1_1baf4645:
 translate spanish game_script_act1_ccb0238e:
 
     # m "...saved your life?"
-    m "Cómo que ha... salvado tu vida..."
+    m "¿Cómo que ha... salvado tu vida...?"
 
 # game/game_script_act1.rpy:2701
 translate spanish game_script_act1_e612037c:

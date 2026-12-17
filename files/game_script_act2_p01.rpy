@@ -1366,7 +1366,7 @@ translate spanish game_script_act2_ea23ff3d:
 translate spanish game_script_act2_dd148d71:
 
     # extend " I can't remember everything she said."
-    extend "Es que no me acuerdo de todo lo que contó."
+    extend " Es que no me acuerdo de todo lo que contó."
 
 # game/game_script_act2.rpy:464
 translate spanish game_script_act2_5046b7a4:

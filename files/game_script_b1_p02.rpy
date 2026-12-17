@@ -668,7 +668,7 @@ translate spanish game_script_b1_a746543e:
 translate spanish game_script_b1_1bda49c4:
 
     # y "If you would...l-like to walk home together?"
-    y "¿Si te g-gustaría que volviéramos juntos a casa?"
+    y "si te g-gustaría que volviéramos juntos a casa."
 
 # game/game_script_b1.rpy:910
 translate spanish game_script_b1_e27374e0:
@@ -1148,7 +1148,7 @@ translate spanish game_script_b1_110f2b8c:
 translate spanish game_script_b1_be02b154:
 
     # "[player] seems to be included amongst that group too, judging by the fact that I haven't clammed up by now."
-    "Parece que [player] también está incluido en ese grupo, a juzgar por que todavía no me he cerrado en banda."
+    "Parece que [player] también está incluido en ese grupo, a juzgar por el hecho de que todavía no me he cerrado en banda."
 
 # game/game_script_b1.rpy:1086
 translate spanish game_script_b1_5ab24883:

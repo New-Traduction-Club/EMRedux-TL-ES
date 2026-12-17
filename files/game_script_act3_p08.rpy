@@ -1268,7 +1268,7 @@ translate spanish temp_label_cf78fff1:
 translate spanish temp_label_4be14327:
 
     # m_phone "When you blew up at me for asking about your well-being..."
-    m_phone "Cuando explotaste conmigo por preguntarte cómo estaba..."
+    m_phone "Cuando explotaste conmigo por preguntarte cómo estabas..."
 
 # game/game_script_act3.rpy:6237
 translate spanish temp_label_63459a54:

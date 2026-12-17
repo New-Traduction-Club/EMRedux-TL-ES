@@ -458,7 +458,7 @@ translate spanish game_script_act2_a1be25e5:
 translate spanish game_script_act2_bb5112d4:
 
     # mc "You take those sunglasses - {w=0.3}yes, {i}those{/i} ones - just in case you need them."
-    mc "Te puedes llevar las gafas... y sí, te hablo de esas gafas, en caso de que necesites ponértelas."
+    mc "Te puedes llevar las gafas...{w=0.3} y sí, te hablo de esas gafas, en caso de que necesites ponértelas."
 
 # game/game_script_act2.rpy:3579
 translate spanish game_script_act2_c850d55b:
@@ -1604,7 +1604,7 @@ translate spanish game_script_act2_880d0cf0:
 translate spanish game_script_act2_3733a84e:
 
     # extend "caramel macchiato."
-    extend "un Caramel Macchiato."
+    extend "Caramel Macchiato."
 
 # game/game_script_act2.rpy:4042
 translate spanish game_script_act2_fe3df4aa:

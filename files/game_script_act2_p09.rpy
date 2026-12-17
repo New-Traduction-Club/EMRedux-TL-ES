@@ -1106,7 +1106,7 @@ translate spanish game_script_act2_dea39bdb:
 translate spanish game_script_act2_43298cfa:
 
     # "She’s going out of her way to try and fix things..."
-    "Ahí va ella a intentar solucionar las cosas..., "
+    "Ahí va ella a intentar solucionar las cosas...,"
 
 # game/game_script_act2.rpy:6303
 translate spanish game_script_act2_f8c6f652:

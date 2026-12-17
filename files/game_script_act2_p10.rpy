@@ -1670,7 +1670,7 @@ translate spanish game_script_act2_2a3b37c2:
 translate spanish game_script_act2_a198e209:
 
     # extend "I think you’re being more of a protector to her than a friend."
-    extend "creo que estás siendo más un guardaespaldas que un amiguete...,"
+    extend " creo que estás siendo más un guardaespaldas que un amiguete...,"
 
 # game/game_script_act2.rpy:7198
 translate spanish game_script_act2_231e9f73:
@@ -1820,7 +1820,7 @@ translate spanish game_script_act2_ec564a7e:
 translate spanish game_script_act2_c5237f41:
 
     # extend "last week...she’s started to worry about me a lot."
-    extend "de lo de la semana pasada, se ha estado preocupando por mí mucho más."
+    extend "lo de la semana pasada, se ha estado preocupando por mí mucho más."
 
 # game/game_script_act2.rpy:7262
 translate spanish game_script_act2_6b040d1d:

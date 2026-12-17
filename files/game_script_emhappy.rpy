@@ -58,7 +58,7 @@ translate spanish happyending_4ad680b1:
 translate spanish happyending_c3a70da3:
 
     # n_lucky "and how did you get here"
-    n_lucky "Cómo has llegado hasta aquí entonces."
+    n_lucky "¿Cómo has llegado hasta aquí entonces?"
 
 # game/game_script_emhappy.rpy:37
 translate spanish happyending_0aef0ff9:

@@ -219,7 +219,7 @@ translate spanish game_script_act2_f391f15c:
 
     # "I instinctively go to suck the blood drawn from my {i}horrific{/i} injury."
     "Por instinto, me meto el dedo en la boca para chupar la sangre que proviene de la horripilante herida que acabo de hacerme..."
-    
+
 # game/game_script_act2.rpy:2788
 translate spanish game_script_act2_885f29f8:
 
@@ -236,7 +236,7 @@ translate spanish game_script_act2_fdaec9fd:
 translate spanish game_script_act2_3ec73478:
 
     # mc "Why didn't you give me that before I started!?"
-    mc "¿¡Por qué no me lo has dado antes de empezar a coser!?"
+    mc "¡¿Por qué no me lo has dado antes de empezar a coser?!"
 
 # game/game_script_act2.rpy:2795
 translate spanish game_script_act2_d8c2e822:
@@ -368,7 +368,7 @@ translate spanish game_script_act2_5c10ab8c:
 translate spanish game_script_act2_dc07df45:
 
     # n "Dude, what the hell?!"
-    n "Tío, ¿¡qué coño te pasa!?"
+    n "Tío, ¡¿qué coño te pasa?!"
 
 # game/game_script_act2.rpy:2863
 translate spanish game_script_act2_ea01c16e:
@@ -1562,7 +1562,7 @@ translate spanish game_script_act2_94c1cb23:
 translate spanish game_script_act2_ff5fd67f:
 
     # extend "Dad’s out of the picture?"
-    extend "esté fuera de nuestro alcance?"
+    extend " esté fuera de nuestro alcance?"
 
 # game/game_script_act2.rpy:3248
 translate spanish game_script_act2_b2b9e19d:

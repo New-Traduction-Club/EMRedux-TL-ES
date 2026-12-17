@@ -904,7 +904,7 @@ translate spanish game_script_b2_aa42bdf5:
 translate spanish game_script_b2_b90cc73c:
 
     # y b1f e1a mb "What did you 'barely' have for lunch, a bag of sugar?"
-    y b1f e1a mb "¿Qué has comido 'apenas', una bolsa de azúcar?"
+    y b1f e1a mb "¿Qué es eso de 'apenas'? ¿Una bolsa de azúcar?"
 
 # game/game_script_b2.rpy:311
 translate spanish game_script_b2_947b3a73:
@@ -1372,7 +1372,7 @@ translate spanish game_script_b2_68799444:
 translate spanish game_script_b2_1d3eb177:
 
     # y e1d "In fact, it should be ready by now."
-    y e1d "De hecho, ya debería estar listo."
+    y e1d "De hecho, ya debería estar lista."
 
 # game/game_script_b2.rpy:435
 translate spanish game_script_b2_b62e3ea8:
@@ -1738,7 +1738,7 @@ translate spanish game_script_b2_e6d75dd0:
 translate spanish game_script_b2_7f45011a:
 
     # "Monika appears in the doorway almost instantly after his sentence, as if she was summoned."
-    "Monika aparece en la puerta casi al instante de que acabe su frase, como si la hubiesen invocado."
+    "Monika aparece en la puerta casi en cuanto acaba su frase, como si la hubiesen invocado."
 
 # game/game_script_b2.rpy:564
 translate spanish game_script_b2_df2399ee:

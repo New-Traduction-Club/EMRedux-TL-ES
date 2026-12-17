@@ -72,7 +72,7 @@ translate spanish strings:
 
     # game/screens.rpy:815
     old "About"
-    new "Sobre"
+    new "Acerca de"
 
     # game/screens.rpy:822
     old "Version [config.version!t]\n"
@@ -120,7 +120,7 @@ translate spanish strings:
 
     # game/screens.rpy:1056
     old "Rollback Side"
-    new "Revertir lado"
+    new "Lado de retroceso"
 
     # game/screens.rpy:1057
     old "Disable"

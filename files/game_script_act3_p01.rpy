@@ -532,7 +532,7 @@ translate spanish game_script_act3_dd5d3625:
 translate spanish game_script_act3_b933a458:
 
     # extend "if you felt that way about your own best friend, then..."
-    extend "que si eras incapaz de hacerlo con tu mejor amiga, entonces yo..."
+    extend "si eras incapaz de hacerlo con tu mejor amiga, entonces yo..."
 
 # game/game_script_act3.rpy:235
 translate spanish game_script_act3_1986f84e:
@@ -1180,7 +1180,7 @@ translate spanish game_script_act3_69c25b65_1:
 translate spanish game_script_act3_290548f7:
 
     # n "I mean, that {size=-3}would've been an {size=-3}end-of-days {size=-3}situation for me {size=-3}if I were {size=-3}still back home.{/size}"
-    n "En plan, estaría {size=-3}seguramente {size=-3}acabada {size=-3} si es que aún siguiese {size=-3}encerrada {size=-3}en esa casa.{/size}"
+    n "En plan, estaría {size=-3}seguramente {size=-3}acabada {size=-3}si es que aún siguiese {size=-3}encerrada {size=-3}en esa casa.{/size}"
 
 # game/game_script_act3.rpy:520
 translate spanish game_script_act3_50194c78:

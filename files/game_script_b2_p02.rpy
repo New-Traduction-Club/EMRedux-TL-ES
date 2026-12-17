@@ -860,7 +860,7 @@ translate spanish game_script_b2_033dbaec:
 translate spanish game_script_b2_ca87ba49:
 
     # "I {i}know{/i} I've had something similar at her house, not even a week ago."
-    "Sé que he probado algo parecido en su casa, hace ni una semana."
+    "Sé que he probado algo parecido en su casa, no hace ni una semana."
 
 # game/game_script_b2.rpy:976
 translate spanish game_script_b2_95359306:
@@ -1034,13 +1034,13 @@ translate spanish game_script_b2_4361961f:
 translate spanish game_script_b2_2c8dfa3f:
 
     # "Is she..."
-    "Está..."
+    "¿Está..."
 
 # game/game_script_b2.rpy:1054
 translate spanish game_script_b2_9535794e:
 
     # "...trying to whisper something?"
-    "¿intentando susurrar algo?"
+    "intentando susurrar algo?"
 
 # game/game_script_b2.rpy:1055
 translate spanish game_script_b2_28aa0d2d:
@@ -1850,7 +1850,7 @@ translate spanish game_script_b2_26e5f38c:
 translate spanish game_script_b2_489a68c8:
 
     # "We've almost made our escape until..."
-    "Casi hemos escapado hasta que..."
+    "Casi habíamos logrado escapar cuando..."
 
 # game/game_script_b2.rpy:1307
 translate spanish game_script_b2_61ca2ca1:

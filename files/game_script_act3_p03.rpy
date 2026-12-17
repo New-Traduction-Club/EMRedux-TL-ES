@@ -14,7 +14,7 @@ translate spanish game_script_act3_d370a30c:
 translate spanish game_script_act3_4bad0e22:
 
     # "Sayori slips her shoes on, catching up to Yuri, who’s already halfway out."
-    "Sayori se pone los zapatos y va con Yuri, quien ya está casi allí."
+    "Sayori se pone los zapatos y alcanza a Yuri, que ya está casi en la puerta."
 
 # game/game_script_act3.rpy:1681
 translate spanish game_script_act3_8cce9942:
@@ -446,7 +446,7 @@ translate spanish game_script_act3_53ed73f6:
 translate spanish game_script_act3_5443182f:
 
     # "I hope she likes it. I can barely contain my own thoughts on hers."
-    "Espero que le guste... porque apenas puedo contener lo que siento hacia ella."
+    "Espero que le guste... porque apenas puedo contener lo que pienso del suyo."
 
 # game/game_script_act3.rpy:1826
 translate spanish game_script_act3_6dc17aa4:
@@ -464,13 +464,13 @@ translate spanish game_script_act3_cf9b22bb:
 translate spanish game_script_act3_17428cde:
 
     # "Registering the jinx, we both chuckle a bit."
-    "Nos damos cuenta de las chispas y reímos...,"
+    "Al darnos cuenta de que lo hemos dicho a la vez, reímos un poco,"
 
 # game/game_script_act3.rpy:1834
 translate spanish game_script_act3_3c092118:
 
     # "Somehow, she refrains from calling it and socking me in the arm."
-    "aunque ninguno se atreve a decir la palabra y Natsuki me pega en el brazo directamente."
+    "aunque ella, no sé cómo, se contiene y no me pega en el brazo."
 
 # game/game_script_act3.rpy:1836
 translate spanish game_script_act3_30c338a5:
@@ -590,7 +590,7 @@ translate spanish game_script_act3_8292b7db:
 translate spanish game_script_act3_e8132389:
 
     # "Taken aback, I initially jump a little, but quickly ease into it."
-    "Aunque sorprendido, retrocedo un poco y me relajo."
+    "Me sobresalto un poco, pero enseguida me dejo llevar."
 
 # game/game_script_act3.rpy:1878
 translate spanish game_script_act3_cff23767:
@@ -614,7 +614,7 @@ translate spanish game_script_act3_46dba254:
 translate spanish game_script_act3_951669e5:
 
     # n "It really means a lot to me."
-    n "Porque me haría mucha ilusión."
+    n "Porque significa mucho para mí."
 
 # game/game_script_act3.rpy:1887
 translate spanish game_script_act3_e0963ef5:
@@ -1274,7 +1274,7 @@ translate spanish game_script_act3_721c25cc:
 translate spanish game_script_act3_353d1ebf:
 
     # extend "screaming bloody murder in your sleep, and staring out the window like a madman at 5 in the morning?"
-    extend "¿gritando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
+    extend " ¿gritando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
 
 # game/game_script_act3.rpy:2196
 translate spanish game_script_act3_594140df:
@@ -1298,7 +1298,7 @@ translate spanish game_script_act3_2d98c8af:
 translate spanish game_script_act3_7595e5a2:
 
     # extend "worse."
-    extend "peor."
+    extend " peor."
 
 # game/game_script_act3.rpy:2204
 translate spanish game_script_act3_a0fc88aa:
@@ -1454,7 +1454,7 @@ translate spanish game_script_act3_5ee09dcd:
 translate spanish game_script_act3_41e8757e:
 
     # extend "what, twenty minutes away?"
-    extend "¿qué, veinte minutos de aquí?"
+    extend " ¿qué, veinte minutos de aquí?"
 
 # game/game_script_act3.rpy:2261
 translate spanish game_script_act3_69c25b65_3:
@@ -1496,7 +1496,7 @@ translate spanish game_script_act3_19723aea:
 translate spanish game_script_act3_ca3b1e05:
 
     # extend "and when the hell were you planning on telling me?!"
-    extend "¡¿Y cuándo coño pensabas decírmelo?!"
+    extend " ¡¿Y cuándo coño pensabas decírmelo?!"
 
 # game/game_script_act3.rpy:2274
 translate spanish game_script_act3_c133e7b3:
@@ -1598,7 +1598,7 @@ translate spanish game_script_act3_9473be2b:
 translate spanish game_script_act3_216cc1a5:
 
     # extend "hear me out here, okay?"
-    extend "escúchame, ¿vale?"
+    extend " escúchame, ¿vale?"
 
 # game/game_script_act3.rpy:2301
 translate spanish game_script_act3_f23558ec:
@@ -1616,7 +1616,7 @@ translate spanish game_script_act3_fff460dc:
 translate spanish game_script_act3_4b93e111:
 
     # extend "fine."
-    extend "vale."
+    extend " vale."
 
 # game/game_script_act3.rpy:2310
 translate spanish game_script_act3_a7c6eb5b:
@@ -1676,7 +1676,7 @@ translate spanish game_script_act3_5783f572:
 translate spanish game_script_act3_f88f0ec8:
 
     # extend "or we go to the police."
-    extend "o vamos a la policía."
+    extend " o vamos a la policía."
 
 # game/game_script_act3.rpy:2330
 translate spanish game_script_act3_9fd6b02e:
@@ -1916,7 +1916,7 @@ translate spanish game_script_act3_cf271be9:
 translate spanish game_script_act3_029a1135:
 
     # extend "know!"
-    extend "sé."
+    extend "sé!"
 
 # game/game_script_act3.rpy:2411
 translate spanish game_script_act3_3824b557:

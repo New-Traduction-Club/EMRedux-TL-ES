@@ -194,7 +194,7 @@ translate spanish temp_label_580fb267:
 translate spanish temp_label_77ee15e7:
 
     # mc "Front yard will do, I think."
-    mc "Al jardín delantero valdrá, supongo."
+    mc "El jardín delantero valdrá, supongo."
 
 # game/game_script_act3.rpy:6676
 translate spanish temp_label_763f95d3:

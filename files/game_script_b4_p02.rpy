@@ -1650,5 +1650,5 @@ translate spanish strings:
 
     # game/game_script_b4.rpy:19
     old "Monday\n{size=-6}9th June, 2018"
-    new "Lunes\n{size=-6}9 de junio de 2018"
+    new "Lunes,\n{size=-6}9 de junio de 2018"
 

@@ -874,13 +874,13 @@ translate spanish game_script_act4_f8ba29b0:
 translate spanish game_script_act4_68d46149:
 
     # extend "thoughts...{w=0.6}{nw}"
-    extend "pensamientos...{w=0.6}{nw}"
+    extend " pensamientos...{w=0.6}{nw}"
 
 # game/game_script_act4.rpy:260
 translate spanish game_script_act4_ab6afa03:
 
     # extend "then."
-    extend "de ese tipo."
+    extend " de ese tipo."
 
 # game/game_script_act4.rpy:262
 translate spanish game_script_act4_b45322a7:
@@ -952,7 +952,7 @@ translate spanish game_script_act4_ed27cc34:
 translate spanish game_script_act4_5cf51962:
 
     # extend "a disaster."
-    extend "un desastre."
+    extend " un desastre."
 
 # game/game_script_act4.rpy:290
 translate spanish game_script_act4_b370a724:
@@ -1508,5 +1508,5 @@ translate spanish strings:
 
     # game/game_script_act4.rpy:18
     old "Monday\n{size=-6}5th November, 2018"
-    new "Lunes\n{size=-6}5 de noviembre de 2018"
+    new "Lunes,\n{size=-6}5 de noviembre de 2018"
 

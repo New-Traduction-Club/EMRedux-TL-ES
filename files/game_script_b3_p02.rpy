@@ -890,7 +890,7 @@ translate spanish test_2c183129:
 translate spanish test_2446bf37:
 
     # s "But you can't force me to lie to him too."
-    s "Pero no puedes obligarme a mentirle a mí también."
+    s "Pero no puedes obligarme a mentirle yo también."
 
 # game/game_script_b3.rpy:1066
 translate spanish test_8411e013:

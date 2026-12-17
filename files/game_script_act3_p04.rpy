@@ -1166,7 +1166,7 @@ translate spanish game_script_act3_2b2d944d:
 translate spanish game_script_act3_a2f7d77b:
 
     # extend "well enough."
-    extend "bastante bien."
+    extend " bastante bien."
 
 # game/game_script_act3.rpy:2887
 translate spanish game_script_act3_8410e125:
@@ -1262,7 +1262,7 @@ translate spanish game_script_act3_8d9b6155:
 translate spanish game_script_act3_3a7a09ad:
 
     # extend "math?"
-    extend "¿mates?"
+    extend " ¿mates?"
 
 # game/game_script_act3.rpy:2915
 translate spanish game_script_act3_afed5fa2:
@@ -1790,7 +1790,7 @@ translate spanish game_script_act3_84554ec7:
 translate spanish game_script_act3_4287cfa6:
 
     # extend "sort of."
-    extend "más o menos."
+    extend " más o menos."
 
 # game/game_script_act3.rpy:3131
 translate spanish game_script_act3_53e1ebcc:

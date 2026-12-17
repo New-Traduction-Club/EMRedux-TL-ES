@@ -98,7 +98,7 @@ translate spanish game_script_b1_c63d5e17:
 translate spanish game_script_b1_5a51ad87:
 
     # "But we're talking frequently, enjoying the evening sun, the pleasant sights and sounds..."
-    "Pero estamos hablando a menudo, disfrutando del sol de la tarde, de las vistas y los sonidos agradables..."
+    "Pero estamos hablando mucho, disfrutando del sol de la tarde, de las vistas y los sonidos agradables..."
 
 # game/game_script_b1.rpy:1404
 translate spanish game_script_b1_a0491fd9:
@@ -1178,7 +1178,7 @@ translate spanish game_script_b1_f4e9e635:
 translate spanish game_script_b1_97571102:
 
     # mc e1a mb rup "Yeah, it was."
-    mc e1a mb rup "Sí, lo ha estado."
+    mc e1a mb rup "Sí, ha estado bien."
 
 # game/game_script_b1.rpy:1717
 translate spanish game_script_b1_67980ad4:

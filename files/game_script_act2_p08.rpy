@@ -1556,7 +1556,7 @@ translate spanish game_script_act2_24040488:
 translate spanish game_script_act2_57733b93:
 
     # "For once, I have an answer."
-    "Por primera vez desde que han llegado, puedo responder a algo. "
+    "Por primera vez desde que han llegado, puedo responder a algo."
 
 # game/game_script_act2.rpy:5635
 translate spanish game_script_act2_478084d5:

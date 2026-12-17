@@ -14,7 +14,7 @@ translate spanish temp_label_0900e556:
 translate spanish temp_label_4d59cc31:
 
     # "With her back turned, Sayori looks at me and gives a faint smile."
-    "De espaldas a nosotros, Sayori me mira y me dedica una sonrisa leve."
+    "Con Monika de espaldas, Sayori me mira y me dedica una sonrisa leve."
 
 # game/game_script_act3.rpy:4163
 translate spanish temp_label_7b5c2e77:

@@ -680,7 +680,7 @@ translate spanish game_script_act2_f9f29b00:
 translate spanish game_script_act2_6b909a28:
 
     # mc "Like ‘em?"
-    mc "¿te molan?"
+    mc "¿Te molan?"
 
 # game/game_script_act2.rpy:4412
 translate spanish game_script_act2_b4fa3bbb:
@@ -1598,7 +1598,7 @@ translate spanish game_script_act2_7297b92e:
 translate spanish game_script_act2_22417eed:
 
     # extend "{i}you've{/i} done for me..."
-    extend "has hecho por mí...,"
+    extend "hecho por mí...,"
 
 # game/game_script_act2.rpy:4851
 translate spanish game_script_act2_5d386dae:
@@ -1664,7 +1664,7 @@ translate spanish game_script_act2_a3dc5fe1:
 translate spanish game_script_act2_fa948eec:
 
     # mc "Oh God, uhm, just give me a second."
-    mc "Por dios, quiero... déjame un momentito."
+    mc "Por Dios, quiero... déjame un momentito."
 
 # game/game_script_act2.rpy:4871
 translate spanish game_script_act2_025cb402:

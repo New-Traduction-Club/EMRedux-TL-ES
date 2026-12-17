@@ -32,11 +32,11 @@ translate spanish strings:
 
     # game/screens.rpy:420
     old "Exit"
-    new "Cerrar"
+    new "Salir"
 
     # game/screens.rpy:540
     old "Select Chapter"
-    new "Selección de capítulo"
+    new "Elegir capítulo"
 
     # game/screens.rpy:542
     old "New Game"
@@ -60,7 +60,7 @@ translate spanish strings:
 
     # game/screens.rpy:559
     old "Gallery"
-    new "Galería de imágenes"
+    new "Galería"
 
     # game/screens.rpy:562
     old "Bonus"
@@ -68,7 +68,7 @@ translate spanish strings:
 
     # game/screens.rpy:566
     old "Quit"
-    new "Cerrar el juego"
+    new "Salir del juego"
 
     # game/screens.rpy:815
     old "About"
@@ -88,7 +88,7 @@ translate spanish strings:
 
     # game/screens.rpy:931
     old "empty slot"
-    new "Espacio vacío"
+    new "Hueco vacío"
 
     # game/screens.rpy:1035
     old "Display"
@@ -96,7 +96,7 @@ translate spanish strings:
 
     # game/screens.rpy:1036
     old "Windowed"
-    new "Ventana"
+    new "Modo ventana"
 
     # game/screens.rpy:1037
     old "Fullscreen"
@@ -112,7 +112,7 @@ translate spanish strings:
 
     # game/screens.rpy:1043
     old "It is recommended to restart to apply the changes."
-    new "Se recomienda reiniciar la aplicación para aplicar los cambios."
+    new "Reinicia el juego para aplicar los cambios."
 
     # game/screens.rpy:1048
     old "Ultra Wide Resolution (21:9)"
@@ -120,11 +120,11 @@ translate spanish strings:
 
     # game/screens.rpy:1056
     old "Rollback Side"
-    new "Lado de retroceso"
+    new "Lado para retroceder"
 
     # game/screens.rpy:1057
     old "Disable"
-    new "Deshabilitar"
+    new "Desactivado"
 
     # game/screens.rpy:1058
     old "Left"
@@ -136,23 +136,23 @@ translate spanish strings:
 
     # game/screens.rpy:1064
     old "Unseen Text"
-    new "Texto no visto"
+    new "Texto sin ver"
 
     # game/screens.rpy:1065
     old "After Choices"
-    new "Después de elegir"
+    new "Tras las elecciones"
 
     # game/screens.rpy:1071
     old "Discord Presence"
-    new "Presencia de Discord"
+    new "Estado en Discord"
 
     # game/screens.rpy:1072
     old "Off"
-    new "Apagado"
+    new "Desactivado"
 
     # game/screens.rpy:1073
     old "On"
-    new "Encendido"
+    new "Activado"
 
     # game/screens.rpy:1077
     old "Blur Options"
@@ -188,7 +188,7 @@ translate spanish strings:
 
     # game/screens.rpy:1147
     old "Ambience Volume"
-    new "Volumen ambiental"
+    new "Volumen de ambiente"
 
     # game/screens.rpy:1155
     old "Mute All"
@@ -196,11 +196,11 @@ translate spanish strings:
 
     # game/screens.rpy:1303
     old "The dialogue history is empty."
-    new "El historial está vacío."
+    new "El historial de diálogo está vacío."
 
     # game/screens.rpy:1531
     old "OK"
-    new "Vale"
+    new "Aceptar"
 
     # game/screens.rpy:1534
     old "Cancel"
@@ -216,7 +216,7 @@ translate spanish strings:
 
     # game/screens.rpy:1664
     old "Skipping"
-    new "Saltando"
+    new "Saltando texto..."
 
     # game/screens.rpy:513
     old "Please enter your name"

@@ -10,25 +10,25 @@ translate spanish game_script_b4_77b34ecc:
 translate spanish game_script_b4_44d0ca78:
 
     # "The summer heat really is ferocious today."
-    "Hoy hace un calor de verano feroz de verdad."
+    "Hoy hace un calor veraniego tremendo."
 
 # game/game_script_b4.rpy:31
 translate spanish game_script_b4_98518e4c:
 
     # "Refraction turns the road ahead into shimmering mirages."
-    "La refracción convierte la carretera que tengo delante en espejismos ondulantes."
+    "La refracción llena la calle que tengo delante de espejismos temblorosos."
 
 # game/game_script_b4.rpy:32
 translate spanish game_script_b4_a1432420:
 
     # "She really doesn't live too far away, does she?"
-    "En realidad no vive tan lejos, ¿verdad?"
+    "No vive tan lejos, ¿eh?"
 
 # game/game_script_b4.rpy:33
 translate spanish game_script_b4_40b3223c:
 
     # "I could've visited anytime I wanted."
-    "Podría haberla visitado cuando hubiera querido."
+    "Podría haber venido a verla cuando quisiera."
 
 # game/game_script_b4.rpy:34
 translate spanish game_script_b4_e75317de:
@@ -94,13 +94,13 @@ translate spanish game_script_b4_e9cd5070:
 translate spanish game_script_b4_b8a69791:
 
     # "I find myself expressing relief."
-    "Me descubro sintiendo alivio."
+    "Me doy cuenta de que siento alivio."
 
 # game/game_script_b4.rpy:49
 translate spanish game_script_b4_c6e4983b:
 
     # "{i}That he's still...here?{/i}"
-    "¿De que siga aquí todavía...?"
+    "¿De que siga... aquí?"
 
 # game/game_script_b4.rpy:50
 translate spanish game_script_b4_13151c8c:
@@ -124,7 +124,7 @@ translate spanish game_script_b4_27748c28:
 translate spanish game_script_b4_d65a7f20:
 
     # "I put on the most confident demeanor I can muster."
-    "Adopto la actitud más segura que puedo."
+    "Intento parecer lo más segura posible."
 
 # game/game_script_b4.rpy:54
 translate spanish game_script_b4_6c5bb629:
@@ -148,19 +148,19 @@ translate spanish game_script_b4_129daace:
 translate spanish game_script_b4_60d74f08:
 
     # "I exhale,{w=0.5}{nw}{done} and knock on the door."
-    "Exhalo,{w=0.5}{nw}{done} y llamo a la puerta."
+    "Suelto el aire,{w=0.5}{nw}{done} y llamo a la puerta."
 
 # game/game_script_b4.rpy:59
 translate spanish game_script_b4_3923d95d:
 
     # "I exhale,{fast} and knock on the door."
-    "Exhalo,{fast} y llamo a la puerta."
+    "Suelto el aire,{fast} y llamo a la puerta."
 
 # game/game_script_b4.rpy:60
 translate spanish game_script_b4_8d85462d:
 
     # "An agonizing minute passes before I hear a lock being disengaged."
-    "Pasa un minuto agónico antes de oír cómo se abre un cerrojo."
+    "Pasa un minuto interminable antes de oír cómo se abre un cerrojo."
 
 # game/game_script_b4.rpy:61
 translate spanish game_script_b4_5f0f8fc6:
@@ -190,7 +190,7 @@ translate spanish game_script_b4_e46477a5:
 translate spanish game_script_b4_2a908795:
 
     # "Sayori springs forward, wrapping her arms around me."
-    "Sayori se lanza hacia delante y me rodea con los brazos."
+    "Sayori se me echa encima y me abraza."
 
 # game/game_script_b4.rpy:72
 translate spanish game_script_b4_a1a2b9de:
@@ -226,13 +226,13 @@ translate spanish game_script_b4_41954d30:
 translate spanish game_script_b4_11926de2:
 
     # "Despite it being her 19th...{w}perhaps she is, in fact, {i}not{/i} in a good mood at all."
-    "A pesar de que cumple diecinueve... {w}puede que, en realidad, no esté de buen humor en absoluto."
+    "Aunque hoy cumple diecinueve... {w}quizá no esté de buen humor, ni mucho menos."
 
 # game/game_script_b4.rpy:84
 translate spanish game_script_b4_5fbb4cf1:
 
     # "I want to press it, but..."
-    "Quiero preguntarle, pero..."
+    "Quiero insistir, pero..."
 
 # game/game_script_b4.rpy:86
 translate spanish game_script_b4_7a1dbbb3:
@@ -298,7 +298,7 @@ translate spanish game_script_b4_bab8e244:
 translate spanish game_script_b4_1b152a70:
 
     # "I drag out one of the kitchen chairs and sit."
-    "Saco una de las sillas de la cocina y me siento."
+    "Aparto una silla de la cocina y me siento."
 
 # game/game_script_b4.rpy:113
 translate spanish game_script_b4_eb83a588:
@@ -316,7 +316,7 @@ translate spanish game_script_b4_0ae4e757:
 translate spanish game_script_b4_9f42988b:
 
     # s mb "Sorry, ehehe...{w=0.9}been taking care of the bills."
-    s mb "Perdona, je, je... {w=0.9}estaba ocupándome de las facturas."
+    s mb "Perdona, je, je... {w=0.9}estaba con las facturas."
 
 # game/game_script_b4.rpy:118
 translate spanish game_script_b4_60c7acf1:
@@ -328,7 +328,7 @@ translate spanish game_script_b4_60c7acf1:
 translate spanish game_script_b4_6f4deb43:
 
     # s "She takes care of our own."
-    s "Se ocupa de las nuestras."
+    s "De las nuestras se ocupa ella."
 
 # game/game_script_b4.rpy:121
 translate spanish game_script_b4_c0ea9602:
@@ -358,7 +358,7 @@ translate spanish game_script_b4_0a282e6d:
 translate spanish game_script_b4_e5779f7a:
 
     # s "As long as he does the actual 'mailing them' bit."
-    s "Siempre que él se encargue de la parte de 'enviarlas por correo'."
+    s "Con tal de que él se encargue de 'enviarlas por correo'."
 
 # game/game_script_b4.rpy:130
 translate spanish game_script_b4_f6087528:
@@ -418,7 +418,7 @@ translate spanish game_script_b4_d6716617:
 translate spanish game_script_b4_003d1db9:
 
     # "Sayori clips the envelopes together with a clothespin, before heading to her cabinet."
-    "Sayori junta los sobres con una pinza de la ropa antes de dirigirse a la alacena."
+    "Sayori junta los sobres con una pinza y va al armario de la cocina."
 
 # game/game_script_b4.rpy:144
 translate spanish game_script_b4_6f9bcdab:
@@ -436,7 +436,7 @@ translate spanish game_script_b4_21c41239:
 translate spanish game_script_b4_e1cf4130:
 
     # m "Coffee's coffee. I don't mind."
-    m "Café es café. No me importa."
+    m "Café es café, me da igual."
 
 # game/game_script_b4.rpy:151
 translate spanish game_script_b4_e043d770:
@@ -454,7 +454,7 @@ translate spanish game_script_b4_82c919c4:
 translate spanish game_script_b4_c402aba3:
 
     # "Interesting, never seen it done like that before."
-    "Curioso, nunca lo había visto hacer así."
+    "Curioso, nunca había visto hacerlo así."
 
 # game/game_script_b4.rpy:156
 translate spanish game_script_b4_1533825e:
@@ -484,7 +484,7 @@ translate spanish game_script_b4_0a0c8bdf:
 translate spanish game_script_b4_0e6390f5:
 
     # "The very thing I've been trying my hardest to not acknowledge yet."
-    "Justo lo que llevo todo este tiempo intentando no reconocer."
+    "Justo en lo que llevo todo el día intentando no pensar."
 
 # game/game_script_b4.rpy:162
 translate spanish game_script_b4_0afa90c0:
@@ -622,7 +622,7 @@ translate spanish game_script_b4_2db1cbb9:
 translate spanish game_script_b4_617040cf:
 
     # m "It should be, thank you."
-    m "Seguro que sí, gracias."
+    m "Seguro que está bien, gracias."
 
 # game/game_script_b4.rpy:206
 translate spanish game_script_b4_7dbe6d18:
@@ -634,7 +634,7 @@ translate spanish game_script_b4_7dbe6d18:
 translate spanish game_script_b4_2cc7562f:
 
     # "Appearing eager to change the subject, she speaks up."
-    "Parece deseosa de cambiar de tema y toma la palabra."
+    "Con ganas de cambiar de tema, rompe el silencio."
 
 # game/game_script_b4.rpy:210
 translate spanish game_script_b4_2fd06fd1:
@@ -646,13 +646,13 @@ translate spanish game_script_b4_2fd06fd1:
 translate spanish game_script_b4_9882ccc8:
 
     # s e1a mb b1a "You said you had some news to share?"
-    s e1a mb b1a "¿Dijiste que tenías noticias que contarme?"
+    s e1a mb b1a "¿No decías que tenías algo que contarme?"
 
 # game/game_script_b4.rpy:214
 translate spanish game_script_b4_4c397914:
 
     # "She holds her tea, leaning forward in anticipation."
-    "Sujeta su té y se inclina hacia delante, expectante."
+    "Agarra su taza de té y se inclina hacia delante, expectante."
 
 # game/game_script_b4.rpy:216
 translate spanish game_script_b4_0710b814:
@@ -664,13 +664,13 @@ translate spanish game_script_b4_0710b814:
 translate spanish game_script_b4_d543d21e:
 
     # m "So, remember when I was basically uncontactable for a month?"
-    m "A ver, ¿te acuerdas de cuando estuve prácticamente incomunicada durante un mes?"
+    m "A ver, ¿te acuerdas de cuando estuve casi incomunicada durante un mes?"
 
 # game/game_script_b4.rpy:219
 translate spanish game_script_b4_446ebdf3:
 
     # m "When I was working really hard to get that programming scholarship?"
-    m "¿Cuando estaba trabajando muchísimo para conseguir esa beca de programación?"
+    m "¿Cuando estaba dándolo todo para conseguir esa beca de programación?"
 
 # game/game_script_b4.rpy:221
 translate spanish game_script_b4_78835a16:
@@ -790,7 +790,7 @@ translate spanish game_script_b4_b8df7ed6:
 translate spanish game_script_b4_40e81320:
 
     # s lup mh "You worked so hard for it...{w}{cps=10}you {i}earned{/i} it.{/cps}"
-    s lup mh "Te esforzaste muchísimo por conseguirlo... {w}{cps=10}te lo ganaste.{/cps}"
+    s lup mh "Te lo has currado muchísimo... {w}{cps=10}te lo mereces.{/cps}"
 
 # game/game_script_b4.rpy:257
 translate spanish game_script_b4_b85f62db:
@@ -820,13 +820,13 @@ translate spanish game_script_b4_48cf8b65:
 translate spanish game_script_b4_9d83ce5e:
 
     # m "It's effective immediately, so I have to start packing soon."
-    m "Entra en vigor de inmediato, así que tengo que empezar a hacer las maletas pronto."
+    m "Empieza ya mismo, así que tengo que ponerme a hacer las maletas pronto."
 
 # game/game_script_b4.rpy:266
 translate spanish game_script_b4_2611124b:
 
     # m "With any luck, I can get there in time for the summer semester, get a head start."
-    m "Con un poco de suerte, llegaré a tiempo para el semestre de verano y podré empezar con ventaja."
+    m "Con un poco de suerte, llegaré a tiempo para el semestre de verano y podré adelantar trabajo."
 
 # game/game_script_b4.rpy:267
 translate spanish game_script_b4_96bff523:
@@ -862,7 +862,7 @@ translate spanish game_script_b4_befad206:
 translate spanish game_script_b4_eefd3c22:
 
     # m "There’ll be student accommodation waiting for me."
-    m "Tendré una residencia de estudiantes esperándome."
+    m "Me espera plaza en una residencia de estudiantes."
 
 # game/game_script_b4.rpy:276
 translate spanish game_script_b4_f224943f:
@@ -874,7 +874,7 @@ translate spanish game_script_b4_f224943f:
 translate spanish game_script_b4_5262569a:
 
     # "She reminds me a bit of a soothsayer, scrying upon the tea leaves."
-    "Me recuerda un poco a una adivina escudriñando las hojas de té."
+    "Me recuerda un poco a una adivina leyendo las hojas del té."
 
 # game/game_script_b4.rpy:278
 translate spanish game_script_b4_be739044:
@@ -898,7 +898,7 @@ translate spanish game_script_b4_d96f1a33:
 translate spanish game_script_b4_ea9ac70a:
 
     # s b2a e1a mb "Well, being nervous is pretty common, I'd think."
-    s b2a e1a mb "Bueno, estar nerviosa es bastante normal, diría yo."
+    s b2a e1a mb "Bueno, es normal estar nerviosa, supongo."
 
 # game/game_script_b4.rpy:282
 translate spanish game_script_b4_000e4942:
@@ -952,13 +952,13 @@ translate spanish game_script_b4_7266b9b5:
 translate spanish game_script_b4_1a5f4ec2:
 
     # s e1b mg b2c "After we...do what we need to do, of course."
-    s e1b mg b2c "Después de que... hagamos lo que tenemos que hacer, claro."
+    s e1b mg b2c "Después de... hacer lo que tenemos que hacer, claro."
 
 # game/game_script_b4.rpy:293
 translate spanish game_script_b4_e1aeb0d5:
 
     # s e1a mb "It's too nice outside to stay indoors all day."
-    s e1a mb "Hace demasiado buen tiempo fuera como para quedarse en casa todo el día."
+    s e1a mb "Con el día que hace, no vamos a quedarnos en casa todo el día."
 
 # game/game_script_b4.rpy:294
 translate spanish game_script_b4_634b1710:
@@ -982,7 +982,7 @@ translate spanish game_script_b4_e8da5ee5:
 translate spanish game_script_b4_58284e64:
 
     # s e1a mb "Let me finish my cup here and we'll meet up with [player]."
-    s e1a mb "Déjame terminarme la taza y vamos a ver a [player]."
+    s e1a mb "Me termino el té y vamos a ver a [player]."
 
 # game/game_script_b4.rpy:300
 translate spanish game_script_b4_b8f97442:
@@ -1006,31 +1006,31 @@ translate spanish game_script_b4_a5ff1f22:
 translate spanish game_script_b4_d6dce18e:
 
     # "It seems like she's been balancing taking care of the house, her schoolwork, {i}and{/i} [player]..."
-    "Parece que ha estado compaginando la casa, los estudios y cuidar de [player]..."
+    "Parece que lleva la casa, los estudios y, encima, cuida de [player]..."
 
 # game/game_script_b4.rpy:304
 translate spanish game_script_b4_6adfec60:
 
     # "A far cry from the aloof and scatter-brained Sayori I once knew."
-    "Nada que ver con la Sayori distante y despistada que conocí en su día."
+    "Nada que ver con la Sayori despreocupada y despistada que conocí en su día."
 
 # game/game_script_b4.rpy:305
 translate spanish game_script_b4_6a572c2a:
 
     # "The experiences we had over the past year took a toll on everyone involved."
-    "Lo que vivimos durante el último año pasó factura a todos los implicados."
+    "Lo que vivimos el último año nos pasó factura a todos."
 
 # game/game_script_b4.rpy:307
 translate spanish game_script_b4_e722d2c2:
 
     # "And while she's clearly over-stressed and tired..."
-    "Y aunque está claro que está sobrecargada y cansada..."
+    "Y aunque está claro que está hasta arriba y cansada..."
 
 # game/game_script_b4.rpy:308
 translate spanish game_script_b4_4b489c3d:
 
     # "It looks like she came out of it the best out of all of us."
-    "Parece que, de todos nosotros, es la que mejor ha salido de todo esto."
+    "Parece que, de todos nosotros, es la que mejor ha salido parada."
 
 # game/game_script_b4.rpy:309
 translate spanish game_script_b4_910c99a9:
@@ -1042,13 +1042,13 @@ translate spanish game_script_b4_910c99a9:
 translate spanish game_script_b4_d92caf48:
 
     # "With our mugs cold and empty, we set them in the sink and head next door."
-    "Con las tazas frías y vacías, las dejamos en el fregadero y vamos a la casa de al lado."
+    "Dejamos las tazas vacías en el fregadero y vamos a la casa de al lado."
 
 # game/game_script_b4.rpy:316
 translate spanish game_script_b4_c116ee39:
 
     # "When we step outside, Sayori stops me."
-    "Cuando salimos, Sayori me detiene."
+    "Cuando salimos, Sayori me para."
 
 # game/game_script_b4.rpy:318
 translate spanish game_script_b4_4584cea3:
@@ -1066,7 +1066,7 @@ translate spanish game_script_b4_5992a3f2:
 translate spanish game_script_b4_71eafa08:
 
     # s nerv e1b "He's still a little...jumpy."
-    s nerv e1b "Todavía está un poco... asustadizo."
+    s nerv e1b "Todavía se sobresalta un poco."
 
 # game/game_script_b4.rpy:322
 translate spanish game_script_b4_d89683c3:
@@ -1120,7 +1120,7 @@ translate spanish game_script_b4_238888c2:
 translate spanish game_script_b4_ae097399:
 
     # "She pulls out a key on a lanyard."
-    "Saca una llave colgando de un cordón."
+    "Saca una llave con un cordón."
 
 # game/game_script_b4.rpy:345
 translate spanish game_script_b4_9562514c:
@@ -1150,7 +1150,7 @@ translate spanish game_script_b4_e7002357_1:
 translate spanish game_script_b4_4332a45a:
 
     # "I'm only able to see his shadow in the threshold."
-    "Solo alcanzo a ver su sombra en el umbral."
+    "Solo se le ve la sombra en la puerta."
 
 # game/game_script_b4.rpy:355
 translate spanish game_script_b4_b30a2e61:
@@ -1162,13 +1162,13 @@ translate spanish game_script_b4_b30a2e61:
 translate spanish game_script_b4_7e59334b:
 
     # s rup "Look who I found wandering the neighborhood."
-    s rup "Mira a quién me he encontrado vagando por el barrio."
+    s rup "Mira a quién me he encontrado rondando por el barrio."
 
 # game/game_script_b4.rpy:358
 translate spanish game_script_b4_c0cd8497:
 
     # "She gestures to me, and I do a mock-bow."
-    "Me señala y yo hago una reverencia de broma."
+    "Me señala y yo hago una reverencia exagerada."
 
 # game/game_script_b4.rpy:360
 translate spanish game_script_b4_e382e11c:
@@ -1180,7 +1180,7 @@ translate spanish game_script_b4_e382e11c:
 translate spanish game_script_b4_c8403626:
 
     # "He steps out of the doorframe to see me, and I'm finally able to get a good look at him."
-    "Sale del marco de la puerta para verme y por fin puedo verlo bien."
+    "Se asoma a la puerta para verme y por fin puedo verlo bien."
 
 # game/game_script_b4.rpy:366
 translate spanish game_script_b4_9f0a2ead:
@@ -1198,13 +1198,13 @@ translate spanish game_script_b4_0d715b86:
 translate spanish game_script_b4_468f65ce:
 
     # "His hair is ratty, his eyes pale and puffy..."
-    "Tiene el pelo enmarañado, los ojos pálidos e hinchados..."
+    "Tiene el pelo enmarañado y los ojos apagados e hinchados..."
 
 # game/game_script_b4.rpy:369
 translate spanish game_script_b4_8aeee6c2:
 
     # "My old crush holds up his hand in greeting."
-    "Aquel del que estuve enamorada levanta la mano para saludar."
+    "El chico del que estuve enamorada levanta la mano para saludar."
 
 # game/game_script_b4.rpy:371
 translate spanish game_script_b4_ee81e9ec:
@@ -1216,19 +1216,19 @@ translate spanish game_script_b4_ee81e9ec:
 translate spanish game_script_b4_75875ab6:
 
     # "It takes a lot of strength to not immediately burst into tears."
-    "Me cuesta mucho no echarme a llorar de inmediato."
+    "Tengo que hacer un esfuerzo enorme para no echarme a llorar."
 
 # game/game_script_b4.rpy:375
 translate spanish game_script_b4_9246a3e2:
 
     # "My dear friend, the one I sought after so much..."
-    "Mi querido amigo, al que tanto ansié..."
+    "De mi querido amigo, al que tanto quise..."
 
 # game/game_script_b4.rpy:376
 translate spanish game_script_b4_0ff4aa6c:
 
     # "Has left behind nothing but a shell."
-    "No ha dejado tras de sí más que un cascarón."
+    "solo queda un cascarón."
 
 # game/game_script_b4.rpy:377
 translate spanish game_script_b4_52f6dd43:
@@ -1246,7 +1246,7 @@ translate spanish game_script_b4_16145719:
 translate spanish game_script_b4_3e968ddc:
 
     # mc e1b ldown mg "What's...the occasion?"
-    mc e1b ldown mg "¿Cuál es... la ocasión?"
+    mc e1b ldown mg "¿A qué... viene esto?"
 
 # game/game_script_b4.rpy:382
 translate spanish game_script_b4_fb9c31be:
@@ -1264,13 +1264,13 @@ translate spanish game_script_b4_57a0ab0a:
 translate spanish game_script_b4_e7c27401:
 
     # s e1a mb ldown "Don't worry, we won't stay too long."
-    s e1a mb ldown "No te preocupes, no nos quedaremos mucho."
+    s e1a mb ldown "No te preocupes, no estaremos mucho rato."
 
 # game/game_script_b4.rpy:390
 translate spanish game_script_b4_bc1516a2:
 
     # "[player] nods and disappears into the house, leaving the door open."
-    "[player] asiente y desaparece dentro de la casa, dejando la puerta abierta."
+    "[player] asiente y se mete en casa, dejando la puerta abierta."
 
 # game/game_script_b4.rpy:392
 translate spanish game_script_b4_15fc44d4:
@@ -1282,7 +1282,7 @@ translate spanish game_script_b4_15fc44d4:
 translate spanish game_script_b4_95d31c41:
 
     # "Taking a second to compose myself, I follow her in."
-    "Me tomo un segundo para recomponerme y la sigo."
+    "Respiro un momento para recomponerme y la sigo."
 
 # game/game_script_b4.rpy:401
 translate spanish game_script_b4_299f6bc1:
@@ -1294,13 +1294,13 @@ translate spanish game_script_b4_299f6bc1:
 translate spanish game_script_b4_97827a76:
 
     # "Inside it smells like must, covered up with a sweet scent."
-    "Dentro hay olor a cerrado, tapado por un aroma dulce."
+    "Huele a cerrado, con un dulzor por encima que lo tapa."
 
 # game/game_script_b4.rpy:403
 translate spanish game_script_b4_1eaeef18:
 
     # "My eyes take a moment to adjust from the brightness outside."
-    "Mis ojos tardan un momento en acostumbrarse tras la claridad de fuera."
+    "Tardo un momento en acostumbrarme a la oscuridad después de tanta luz fuera."
 
 # game/game_script_b4.rpy:404
 translate spanish game_script_b4_e0cba961:
@@ -1312,19 +1312,19 @@ translate spanish game_script_b4_e0cba961:
 translate spanish game_script_b4_c6759929:
 
     # "Not messy, or dirty, just...cluttered with things."
-    "No desordenada ni sucia, solo... abarrotada de cosas."
+    "No está desordenada ni sucia, solo... llena de cosas por todas partes."
 
 # game/game_script_b4.rpy:406
 translate spanish game_script_b4_8731c615:
 
     # "Sayori disappears a bit down the hall, presumably to the kitchen."
-    "Sayori se aleja un poco pasillo abajo, seguramente hacia la cocina."
+    "Sayori se pierde un poco por el pasillo, seguramente hacia la cocina."
 
 # game/game_script_b4.rpy:407
 translate spanish game_script_b4_9f1b5451:
 
     # "I lean down to my sneakers."
-    "Me agacho hacia mis zapatillas."
+    "Me agacho para quitarme las zapatillas."
 
 # game/game_script_b4.rpy:410
 translate spanish game_script_b4_c1b15e75:
@@ -1336,7 +1336,7 @@ translate spanish game_script_b4_c1b15e75:
 translate spanish game_script_b4_6d5b3de7:
 
     # "[player] does a slight head tilt towards me."
-    "[player] inclina ligeramente la cabeza hacia mí."
+    "[player] hace un gesto con la cabeza hacia mí."
 
 # game/game_script_b4.rpy:415
 translate spanish game_script_b4_17b4678b:
@@ -1366,7 +1366,7 @@ translate spanish game_script_b4_27cf41e7:
 translate spanish game_script_b4_80604f2e:
 
     # mc "How've you been?"
-    mc "¿Cómo has estado?"
+    mc "¿Cómo te va?"
 
 # game/game_script_b4.rpy:426
 translate spanish game_script_b4_15937fe1:
@@ -1384,7 +1384,7 @@ translate spanish game_script_b4_15854330:
 translate spanish game_script_b4_fa880016:
 
     # "I don't think 'like absolute crap' would be a very positive answer."
-    "No creo que 'de pena' sea una respuesta muy positiva."
+    "No creo que 'fatal' suene muy positivo."
 
 # game/game_script_b4.rpy:432
 translate spanish game_script_b4_7bdf0177:
@@ -1426,7 +1426,7 @@ translate spanish game_script_b4_4a880fd1:
 translate spanish game_script_b4_e36d0d6a:
 
     # "As if sent by God to break up the tension, Sayori re-enters the room."
-    "Como enviada por Dios para romper la tensión, Sayori vuelve a entrar en la habitación."
+    "Como caída del cielo para romper la tensión, Sayori vuelve a entrar en la habitación."
 
 # game/game_script_b4.rpy:446
 translate spanish game_script_b4_f0a01de7:
@@ -1438,7 +1438,7 @@ translate spanish game_script_b4_f0a01de7:
 translate spanish game_script_b4_10e8582f:
 
     # s "Leave some cash on the counter and I'll get some more later."
-    s "Deja algo de dinero en la encimera y luego compro más."
+    s "Deja dinero en la encimera y luego te compro más."
 
 # game/game_script_b4.rpy:451
 translate spanish game_script_b4_2ca80b0c:
@@ -1462,13 +1462,13 @@ translate spanish game_script_b4_4fbd5f4a:
 translate spanish game_script_b4_e8843c69:
 
     # "She looks expectantly at me to validate her pun, giving a small grin."
-    "Me mira expectante, esperando que le dé el visto bueno al chiste, con una pequeña sonrisa."
+    "Me mira expectante, esperando que le ría el chiste, con una pequeña sonrisa."
 
 # game/game_script_b4.rpy:462
 translate spanish game_script_b4_3d223b1d:
 
     # "I can't help it, I chuckle."
-    "No puedo evitarlo, me río entre dientes."
+    "No puedo evitarlo: se me escapa una risita."
 
 # game/game_script_b4.rpy:463
 translate spanish game_script_b4_b30f7b67:
@@ -1480,13 +1480,13 @@ translate spanish game_script_b4_b30f7b67:
 translate spanish game_script_b4_13194d99:
 
     # "Meanwhile, [player] might as well be a statue."
-    "Mientras tanto, [player] bien podría ser una estatua."
+    "Mientras tanto, [player] podría ser perfectamente una estatua."
 
 # game/game_script_b4.rpy:468
 translate spanish game_script_b4_effb2c0f:
 
     # m "Might want to keep out of the standup scene, Sayori."
-    m "Mejor mantente alejada de los monólogos cómicos, Sayori."
+    m "No te dediques a los monólogos, Sayori."
 
 # game/game_script_b4.rpy:470
 translate spanish game_script_b4_60345ceb:
@@ -1498,7 +1498,7 @@ translate spanish game_script_b4_60345ceb:
 translate spanish game_script_b4_a243b579:
 
     # mc "So what's this about accepting something?"
-    mc "Entonces, ¿qué es eso de que te han aceptado en algo?"
+    mc "Entonces, ¿cómo es eso de que te han aceptado?"
 
 # game/game_script_b4.rpy:475
 translate spanish game_script_b4_d3107ef6:
@@ -1510,7 +1510,7 @@ translate spanish game_script_b4_d3107ef6:
 translate spanish game_script_b4_c4143c45:
 
     # m "I've been studying for a scholarship, entered a contest."
-    m "He estado estudiando para una beca, me presenté a un concurso."
+    m "Estuve preparándome para una beca y me presenté a un concurso."
 
 # game/game_script_b4.rpy:479
 translate spanish game_script_b4_531050a1:
@@ -1528,7 +1528,7 @@ translate spanish game_script_b4_ded39b44:
 translate spanish game_script_b4_2a5e4cb2:
 
     # m "So I'll be going to a really prestigious Comp Sci program."
-    m "Así que voy a entrar en un programa de informática muy prestigioso."
+    m "Así que voy a estudiar en un programa de informática muy prestigioso."
 
 # game/game_script_b4.rpy:484
 translate spanish game_script_b4_399746d4:
@@ -1546,7 +1546,7 @@ translate spanish game_script_b4_6c36ef68:
 translate spanish game_script_b4_2bf9626a:
 
     # mc "That’s great."
-    mc "Eso es genial."
+    mc "Qué bien."
 
 # game/game_script_b4.rpy:492
 translate spanish game_script_b4_7e7f246d:
@@ -1558,7 +1558,7 @@ translate spanish game_script_b4_7e7f246d:
 translate spanish game_script_b4_82d16308:
 
     # m "Just means that I'll be living over there, though."
-    m "Solo que eso significa que voy a vivir allí."
+    m "Pero eso significa que me iré a vivir allí."
 
 # game/game_script_b4.rpy:496
 translate spanish game_script_b4_f0130bc8:
@@ -1576,13 +1576,13 @@ translate spanish game_script_b4_8e84bfe9:
 translate spanish game_script_b4_23ab65ec:
 
     # "His curt responses aren't helping any."
-    "Sus respuestas cortantes no ayudan nada."
+    "Sus respuestas tan secas no ayudan nada."
 
 # game/game_script_b4.rpy:502
 translate spanish game_script_b4_8aac5c2c:
 
     # "...Though it seems like he's not even on this planet anymore."
-    "Aunque parece que ni siquiera está en este planeta."
+    "Aunque parece que está en otro planeta."
 
 # game/game_script_b4.rpy:503
 translate spanish game_script_b4_f958ac04:
@@ -1630,7 +1630,7 @@ translate spanish game_script_b4_4584592d:
 translate spanish game_script_b4_6aa666cf:
 
     # m "You two could always visit, you know. This isn't like a 'goodbye forever' thing."
-    m "Siempre podéis venir a visitarme, ¿sabéis? Esto no es un 'adiós para siempre'."
+    m "Podéis venir a verme cuando queráis, ¿eh? Esto no es un 'adiós para siempre'."
 
 # game/game_script_b4.rpy:528
 translate spanish game_script_b4_415b8f67:
@@ -1648,19 +1648,19 @@ translate spanish game_script_b4_953e3e62:
 translate spanish game_script_b4_a772feee:
 
     # "That grunt of disbelief, however small, really hurt me."
-    "Ese gruñido de incredulidad, por pequeño que fuera, me dolió de verdad."
+    "Ese «mmm» de incredulidad, por pequeño que fuera, me dolió de verdad."
 
 # game/game_script_b4.rpy:535
 translate spanish game_script_b4_0adca088:
 
     # "Does he just want me gone?"
-    "¿Acaso solo quiere que me vaya?"
+    "¿Es que quiere que me vaya y ya?"
 
 # game/game_script_b4.rpy:538
 translate spanish game_script_b4_84a09791:
 
     # m "A-anyway, we should get going, Sayori, before it gets too busy downtown."
-    m "E-En fin, deberíamos irnos, Sayori, antes de que el centro se llene de gente."
+    m "E-En fin, vámonos, Sayori, antes de que el centro se ponga a reventar."
 
 # game/game_script_b4.rpy:540
 translate spanish game_script_b4_599e42cd:
@@ -1690,13 +1690,13 @@ translate spanish game_script_b4_cf1adef2_1:
 translate spanish game_script_b4_94fbfa62:
 
     # "Sayori leads me to the front door, opening it."
-    "Sayori me guía hasta la puerta principal y la abre."
+    "Sayori me acompaña hasta la puerta y la abre."
 
 # game/game_script_b4.rpy:560
 translate spanish game_script_b4_e2bf21ef:
 
     # "The sheer brightness of the afternoon sun is blinding compared to the darkness within [player]'s house."
-    "La intensa claridad del sol de la tarde resulta cegadora comparada con la oscuridad de la casa de [player]."
+    "Después de la oscuridad de la casa de [player], la luz del sol de la tarde me ciega."
 
 # game/game_script_b4.rpy:561
 translate spanish game_script_b4_a876f734:
@@ -1750,13 +1750,13 @@ translate spanish game_script_b4_21ccb379:
 translate spanish game_script_b4_2eb73bbb:
 
     # "I try to make my parting words count."
-    "Intento que mis palabras de despedida cuenten."
+    "Intento que lo que le diga al despedirme signifique algo."
 
 # game/game_script_b4.rpy:581
 translate spanish game_script_b4_767f4ae6:
 
     # m "You too, [player]. Please, stay safe."
-    m "Tú también, [player]. Por favor, cuídate."
+    m "Cuídate tú también, [player]. Por favor."
 
 # game/game_script_b4.rpy:583
 translate spanish game_script_b4_18f28744:
@@ -1780,7 +1780,7 @@ translate spanish game_script_b4_31046327:
 translate spanish game_script_b4_de8fe6ab:
 
     # "I sniff and inconspicuously wipe my eyes before Sayori sees."
-    "Sorbo por la nariz y me seco los ojos sin que se note, antes de que Sayori me vea."
+    "Resoplo y me seco los ojos sin que se note, antes de que Sayori me vea."
 
 # game/game_script_b4.rpy:593
 translate spanish game_script_b4_28d3288b:
@@ -1792,19 +1792,19 @@ translate spanish game_script_b4_28d3288b:
 translate spanish game_script_b4_c41f05e6:
 
     # "It's only her and I again, for the even more difficult leg of this trip."
-    "Volvemos a quedarnos solo ella y yo, para la parte aún más difícil de esta visita."
+    "Otra vez solas ella y yo, camino de la parte más difícil de todo esto."
 
 # game/game_script_b4.rpy:595
 translate spanish game_script_b4_58458ee3:
 
     # "Keep it together."
-    "Mantén la compostura."
+    "Aguanta."
 
 # game/game_script_b4.rpy:596
 translate spanish game_script_b4_6be72c7f:
 
     # "We walk in silence for about a block or so before Sayori speaks up."
-    "Caminamos en silencio más o menos una calle antes de que Sayori hable."
+    "Recorremos una calle en silencio hasta que Sayori habla."
 
 # game/game_script_b4.rpy:602
 translate spanish game_script_b4_c4f27f8f:
@@ -1822,7 +1822,7 @@ translate spanish game_script_b4_b5d5ba8a:
 translate spanish game_script_b4_74879458:
 
     # m "I hope it did, anyway."
-    m "Espero que sí, en fin."
+    m "Ojalá, en fin."
 
 # game/game_script_b4.rpy:607
 translate spanish game_script_b4_d927395d:
@@ -1840,7 +1840,7 @@ translate spanish game_script_b4_12134744:
 translate spanish game_script_b4_7568fc4c:
 
     # "She sighs and stops by a pedestrian signal."
-    "Suspira y se detiene junto a un semáforo peatonal."
+    "Suspira y se para en un paso de peatones."
 
 # game/game_script_b4.rpy:615
 translate spanish game_script_b4_243a6db7:
@@ -1852,13 +1852,13 @@ translate spanish game_script_b4_243a6db7:
 translate spanish game_script_b4_5a385538:
 
     # s "All of it hit him really hard."
-    s "Todo esto le ha afectado muchísimo."
+    s "Todo esto le ha hecho mucho daño."
 
 # game/game_script_b4.rpy:619
 translate spanish game_script_b4_ce257cc3:
 
     # s "He stopped taking care of himself, you know."
-    s "Dejó de cuidarse, ¿sabes?"
+    s "Dejó de cuidar de sí mismo, ¿sabes?"
 
 # game/game_script_b4.rpy:621
 translate spanish game_script_b4_0494b78b:
@@ -1870,7 +1870,7 @@ translate spanish game_script_b4_0494b78b:
 translate spanish game_script_b4_0a83e969:
 
     # s "I had to make sure he did those things."
-    s "Tuve que asegurarme de que hiciera esas cosas."
+    s "Tuve que estar encima para que las hiciera."
 
 # game/game_script_b4.rpy:625
 translate spanish game_script_b4_87ac160e:
@@ -1918,19 +1918,19 @@ translate spanish game_script_b4_dbd158ea:
 translate spanish game_script_b4_5831b704:
 
     # m "You have to take care of {i}you{/i} first."
-    m "Primero tienes que cuidarte a ti misma."
+    m "Tienes que cuidarte tú primero."
 
 # game/game_script_b4.rpy:640
 translate spanish game_script_b4_c8cfea6f:
 
     # m "I mean, look at you."
-    m "Quiero decir, mírate."
+    m "Mírate."
 
 # game/game_script_b4.rpy:642
 translate spanish game_script_b4_c5123b6b:
 
     # m "Exhausted, miserable..."
-    m "Agotada, infeliz..."
+    m "Estás agotada, hecha polvo..."
 
 # game/game_script_b4.rpy:644
 translate spanish game_script_b4_4d89c940:
@@ -1942,13 +1942,13 @@ translate spanish game_script_b4_4d89c940:
 translate spanish game_script_b4_7d6958fc:
 
     # "I gently rub her shoulder."
-    "Le froto suavemente el hombro."
+    "Le acaricio el hombro."
 
 # game/game_script_b4.rpy:647
 translate spanish game_script_b4_33e5aa2d:
 
     # "Sayori just stares ahead of her, before donning a sad smile."
-    "Sayori se limita a mirar al frente, antes de esbozar una sonrisa triste."
+    "Sayori mira al frente y luego esboza una sonrisa triste."
 
 # game/game_script_b4.rpy:650
 translate spanish game_script_b4_5135a095:

@@ -170,11 +170,11 @@
 
     # renpy/common/00action_file.rpy:613
     old "File page auto"
-    new "Página de guardado automático"
+    new "Página automática"
 
     # renpy/common/00action_file.rpy:615
     old "File page quick"
-    new "Página de guardado rápido"
+    new "Página rápida"
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
@@ -206,11 +206,11 @@
 
     # renpy/common/00action_file.rpy:964
     old "Quick save."
-    new "Guardar rápido."
+    new "Guardado rápido."
 
     # renpy/common/00action_file.rpy:983
     old "Quick load."
-    new "Cargar rápido."
+    new "Carga rápida."
 
     # renpy/common/00action_other.rpy:379
     old "Language [text]"
@@ -218,7 +218,7 @@
 
     # renpy/common/00action_other.rpy:744
     old "Open [text] directory."
-    new "Abrir directorio de [text]."
+    new "Abrir la carpeta de [text]."
 
     # renpy/common/00director.rpy:712
     old "The interactive director is not enabled here."
@@ -298,7 +298,7 @@
 
     # renpy/common/00director.rpy:1777
     old "Customize director.transforms to add more transforms."
-    new "Personaliza director.transforms para añadir más transformaciones."
+    new "Personaliza director.transforms si quieres más transformaciones."
 
     # renpy/common/00director.rpy:1789
     old "Behind:"
@@ -306,7 +306,7 @@
 
     # renpy/common/00director.rpy:1800
     old "Click to set, right click to add to behind list."
-    new "Haz clic para establecer; clic derecho para añadir a la lista de «detrás»."
+    new "Haz clic para elegirlo; clic derecho para añadirlo a la lista de detrás."
 
     # renpy/common/00director.rpy:1812
     old "Transition:"
@@ -318,7 +318,7 @@
 
     # renpy/common/00director.rpy:1823
     old "Customize director.transitions to add more transitions."
-    new "Personaliza director.transitions para añadir más transiciones."
+    new "Personaliza director.transitions si quieres más transiciones."
 
     # renpy/common/00director.rpy:1835
     old "Channel:"
@@ -326,7 +326,7 @@
 
     # renpy/common/00director.rpy:1846
     old "Customize director.audio_channels to add more channels."
-    new "Personaliza director.audio_channels para añadir más canales."
+    new "Personaliza director.audio_channels si quieres más canales."
 
     # renpy/common/00director.rpy:1858
     old "Audio Filename:"
@@ -338,51 +338,51 @@
 
     # renpy/common/00gui.rpy:449
     old "Are you sure you want to delete this save?"
-    new "¿Estás seguro de borrar esta partida?"
+    new "¿Seguro que quieres borrar esta partida?"
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobrescribir tu partida?"
+    new "¿Seguro que quieres sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
-    new "¿Estás seguro de cargar? Se perderá el progreso no guardado."
+    new "¿Seguro que quieres cargar? Perderás el progreso sin guardar."
 
     # renpy/common/00gui.rpy:452
     old "Are you sure you want to quit?"
-    new "¿Estás seguro de salir?"
+    new "¿Seguro que quieres salir?"
 
     # renpy/common/00gui.rpy:453
     old "Are you sure you want to return to the main menu?\nThis will lose unsaved progress."
-    new "¿Estás seguro de volver al menú principal? Se perderá el progreso no guardado."
+    new "¿Seguro que quieres volver al menú principal? Perderás el progreso sin guardar."
 
     # renpy/common/00gui.rpy:454
     old "Are you sure you want to continue where you left off?"
-    new "¿Estás seguro de continuar donde lo dejaste?"
+    new "¿Seguro que quieres seguir donde lo dejaste?"
 
     # renpy/common/00gui.rpy:455
     old "Are you sure you want to end the replay?"
-    new "¿Estás seguro de terminar la repetición?"
+    new "¿Seguro que quieres terminar la repetición?"
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿Estás seguro de comenzar a saltar?"
+    new "¿Seguro que quieres empezar a saltar?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"
-    new "¿Estás seguro de saltar hasta la siguiente elección?"
+    new "¿Seguro que quieres saltar a la siguiente elección?"
 
     # renpy/common/00gui.rpy:458
     old "Are you sure you want to skip unseen dialogue to the next choice?"
-    new "¿Estás seguro de saltar el diálogo no visto hasta la siguiente elección?"
+    new "¿Seguro que quieres saltar el diálogo sin ver hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "Esta partida se creó en otro dispositivo. Los archivos de partida creados con mala intención pueden dañar tu ordenador. ¿Confías en el creador de esta partida y en todas las personas que hayan podido modificar el archivo?"
+    new "Esta partida se creó en otro dispositivo. Un archivo guardado malicioso puede dañar tu ordenador. ¿Confías en quien creó esta partida y en cualquiera que haya podido modificarla?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir «sí» si eres el único usuario del dispositivo."
+    new "¿Confías en el dispositivo en el que se creó la partida? Elige «sí» solo si eres la única persona que lo usa."
 
     # renpy/common/00keymap.rpy:325
     old "Failed to save screenshot as %s."
@@ -398,7 +398,7 @@
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
-    new "Este programa contiene software libre bajo varias licencias, incluyendo la Licencia MIT y la Licencia Pública General Reducida de GNU. Una lista completa de software, incluyendo enlaces al código fuente completo, se puede encontrar {a=https://www.renpy.org/l/license}aquí{/a}."
+    new "Este programa contiene software libre con varias licencias, entre ellas la Licencia MIT y la Licencia Pública General Reducida de GNU. Puedes consultar la lista completa, con enlaces al código fuente, {a=https://www.renpy.org/l/license}aquí{/a}."
 
     # renpy/common/00translation.rpy:63
     old "Translation identifier: [identifier]"
@@ -414,7 +414,7 @@
 
     # renpy/common/00iap.rpy:231
     old "Contacting App Store\nPlease Wait..."
-    new "Contactando con la App Store\nEspera..."
+    new "Contactando con App Store\nUn momento..."
 
     # renpy/common/00gallery.rpy:663
     old "prev"
@@ -474,11 +474,11 @@
 
     # renpy/common/_errorhandling.rpym:748
     old "Ignores the exception, allowing you to continue."
-    new "Ignora el error, permitiéndote continuar."
+    new "Ignora el error y sigue."
 
     # renpy/common/_errorhandling.rpym:750
     old "Ignores the exception, allowing you to continue. This often leads to additional errors."
-    new "Ignora el error, permitiéndote continuar. Esto a menudo lleva a errores adicionales."
+    new "Ignora el error y sigue. A menudo esto provoca más errores."
 
     # renpy/common/_errorhandling.rpym:754
     old "Reload"
@@ -486,7 +486,7 @@
 
     # renpy/common/_errorhandling.rpym:756
     old "Reloads the game from disk, saving and restoring game state if possible."
-    new "Recarga el juego desde el disco, guardando y restaurando el estado del juego si es posible."
+    new "Recarga el juego, guardando y restaurando tu progreso si es posible."
 
     # renpy/common/_errorhandling.rpym:759
     old "Console"
@@ -494,7 +494,7 @@
 
     # renpy/common/_errorhandling.rpym:761
     old "Opens a console to allow debugging the problem."
-    new "Abre la consola para permitir la depuración del problema."
+    new "Abre la consola para depurar el problema."
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."
@@ -502,7 +502,7 @@
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "La compilación del script falló."
+    new "Error al compilar el script."
     
     old "Return"
     new "Volver"

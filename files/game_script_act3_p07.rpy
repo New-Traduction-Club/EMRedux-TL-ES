@@ -44,7 +44,7 @@ translate spanish temp_label_86af385d:
 translate spanish temp_label_963ce3b1:
 
     # s "Didn’t you listen to anything Natsuki told you?"
-    s "¿No has escuchado nada de lo que te dijo Natsuki?"
+    s "¿No has oído nada de lo que te dijo Natsuki?"
 
 # game/game_script_act3.rpy:5022
 translate spanish temp_label_8e7ff59b:
@@ -68,25 +68,25 @@ translate spanish temp_label_3f9a0259:
 translate spanish temp_label_ffa7d151:
 
     # mc "Her dad is going to stop at nothing to get her back."
-    mc "Su padre no se va a detener ante nada para recuperarla."
+    mc "Su padre no va a parar hasta recuperarla."
 
 # game/game_script_act3.rpy:5030
 translate spanish temp_label_f7db4dbf:
 
     # s "Yeah, but you could’ve done anything else to respect her wishes, at least!"
-    s "¡Ya, pero podrías haber hecho cualquier otra cosa para respetar lo que ella quería, al menos!"
+    s "¡Ya, pero por lo menos podrías haber hecho otra cosa para respetar lo que ella quería!"
 
 # game/game_script_act3.rpy:5032
 translate spanish temp_label_a1b41e89:
 
     # mc "Holy shit, Sayori! All I’ve tried to do is respect her wishes!"
-    mc "¡Mierda, Sayori! ¡Todo lo que he intentado ha sido respetar lo que ella quería!"
+    mc "¡Mierda, Sayori! ¡No he hecho otra cosa que intentar respetar lo que ella quería!"
 
 # game/game_script_act3.rpy:5034
 translate spanish temp_label_0252c2ee:
 
     # mc "But this is it! There is no other option!"
-    mc "¡Pero hasta aquí hemos llegado! ¡No hay otra opción!"
+    mc "¡Pero esto ya pasa de la raya! ¡No hay otra opción!"
 
 # game/game_script_act3.rpy:5036
 translate spanish temp_label_45f6ef89:
@@ -98,7 +98,7 @@ translate spanish temp_label_45f6ef89:
 translate spanish temp_label_7ad60851:
 
     # mc "Oh, unless you prefer the scenario where we’re skinned alive."
-    mc "Claro, a menos que prefieras el escenario en el que nos despellejan vivos."
+    mc "Claro, a menos que prefieras que nos despellejen vivos."
 
 # game/game_script_act3.rpy:5039
 translate spanish temp_label_968e4cfd:
@@ -140,7 +140,7 @@ translate spanish temp_label_06398373_1:
 translate spanish temp_label_e10a8e5f:
 
     # mc "...Can you stay with me for this?"
-    mc "¿Puedes quedarte conmigo para esto?"
+    mc "¿Puedes quedarte conmigo en esto?"
 
 # game/game_script_act3.rpy:5058
 translate spanish temp_label_056a2c05:
@@ -212,7 +212,7 @@ translate spanish temp_label_ee08afc6:
 translate spanish temp_label_696a3b08:
 
     # mc "K-{w=0.5}Keep that open.{w=0.8} Ready to show them."
-    mc "D-{w=0.5}Déjala abierta.{w=0.8} Lista para que la vean."
+    mc "D-{w=0.5}Déjala abierta.{w=0.8} Tenla lista para enseñársela."
 
 # game/game_script_act3.rpy:5091
 translate spanish temp_label_32b9b73d:
@@ -229,7 +229,7 @@ translate spanish temp_label_49c6ffe2:
 # game/game_script_act3.rpy:5095
 translate spanish temp_label_05befadb:
 
-    # mc "But her safety comes first."
+    # mc "Pero lo primero es su seguridad."
     mc "Pero su seguridad va primero."
 
 # game/game_script_act3.rpy:5096
@@ -350,7 +350,7 @@ translate spanish temp_label_6982393e:
 translate spanish temp_label_140637c3:
 
     # n "The one, {i}one{/i} single thing I beg and beg and beg you never to do."
-    n "La única, única cosa que te he rogado y rogado y rogado que nunca hicieras."
+    n "La única, única cosa que te he suplicado mil veces que no hicieras nunca."
 
 # game/game_script_act3.rpy:5193
 translate spanish temp_label_3c8e7add:
@@ -368,7 +368,7 @@ translate spanish temp_label_572648d5:
 translate spanish temp_label_088aacaa:
 
     # mc "He’s going away."
-    mc "Va a ir a la cárcel."
+    mc "Lo van a encerrar."
 
 # game/game_script_act3.rpy:5199
 translate spanish temp_label_5bfa3933:
@@ -428,13 +428,13 @@ translate spanish temp_label_1838af9e:
 translate spanish temp_label_3fc7a466:
 
     # n "Or he’ll make a beeline straight to kill us with no regard for the consequences."
-    n "O vendrá directo a matarnos sin importarle las consecuencias."
+    n "O vendrá a por nosotros para matarnos sin pensar en las consecuencias."
 
 # game/game_script_act3.rpy:5218
 translate spanish temp_label_bfe50a7c:
 
     # n "And y-you’ve done that."
-    n "Y eso lo has provocado t-tú."
+    n "Y t-tú lo has provocado."
 
 # game/game_script_act3.rpy:5220
 translate spanish temp_label_21994ee9:
@@ -446,7 +446,7 @@ translate spanish temp_label_21994ee9:
 translate spanish temp_label_b425843b:
 
     # mc "Nat...I mean they’ve got him."
-    mc "Nat... quiero decir que lo han pillado."
+    mc "Nat... a ver, que lo han pillado."
 
 # game/game_script_act3.rpy:5224
 translate spanish temp_label_929a3de1:
@@ -476,13 +476,13 @@ translate spanish temp_label_927e4556:
 translate spanish temp_label_710ad104:
 
     # mc "All I know is he’s sitting in a cell."
-    mc "Solo sé que está sentado en una celda."
+    mc "Solo sé que está en una celda."
 
 # game/game_script_act3.rpy:5233
 translate spanish temp_label_3f9b71cf:
 
     # n "He’s..."
-    n "Él está..."
+    n "Está..."
 
 # game/game_script_act3.rpy:5235
 translate spanish temp_label_8a29f9ac:
@@ -494,7 +494,7 @@ translate spanish temp_label_8a29f9ac:
 translate spanish temp_label_ec9e5b74:
 
     # n "He is?"
-    n "¿Está?"
+    n "¿Está en la cárcel?"
 
 # game/game_script_act3.rpy:5239
 translate spanish temp_label_f800bed0:
@@ -524,19 +524,19 @@ translate spanish temp_label_75cad778:
 translate spanish temp_label_e22e735d:
 
     # n "...You still went ahead and did exactly what I asked you {i}not{/i} to do."
-    n "Aun así fuiste e hiciste exactamente lo que te pedí que no hicieras."
+    n "Aun así has ido y has hecho justo lo que te pedí que no hicieras."
 
 # game/game_script_act3.rpy:5250
 translate spanish temp_label_1328d7c8:
 
     # mc "Jesus Christ, he’s gone!"
-    mc "¡Joder, que se ha ido!"
+    mc "¡Joder, que ya no está!"
 
 # game/game_script_act3.rpy:5252
 translate spanish temp_label_5635fe69:
 
     # mc "He’s gone, and you’re gonna do this now?!"
-    mc "¡Se ha ido! ¡¿Y vas a hacer esto ahora?!"
+    mc "¡Ya no está! ¡¿Y te pones así ahora?!"
 
 # game/game_script_act3.rpy:5254
 translate spanish temp_label_c1b3b1d0:
@@ -548,7 +548,7 @@ translate spanish temp_label_c1b3b1d0:
 translate spanish temp_label_a9525067:
 
     # n "Trust you to do {b}one{/b} thing."
-    n "Confiar en ti para hacer una cosa."
+    n "En que hicieras una sola cosa."
 
 # game/game_script_act3.rpy:5258
 translate spanish temp_label_cccc36f6:
@@ -572,19 +572,19 @@ translate spanish temp_label_f7bb0310:
 translate spanish temp_label_d83330e2:
 
     # mc "There’s {i}gasoline{/i} sprayed on the carpet."
-    mc "Hay gasolina rociada por la alfombra."
+    mc "Hay gasolina por toda la alfombra."
 
 # game/game_script_act3.rpy:5265
 translate spanish temp_label_6c9c0e87:
 
-    # mc "Imagine he went for a smoke. There’d be no house left!"
+    # mc "Imagínate que le da por fumarse un cigarro. ¡No quedaría casa!"
     mc "Imagina que se hubiera encendido un cigarro. ¡No quedaría casa!"
 
 # game/game_script_act3.rpy:5266
 translate spanish temp_label_82dd4ba7:
 
     # mc "So I’m sure you’ll understand why I didn’t exactly have your {i}permission{/i} on my mind."
-    mc "Así que seguro que entiendes por qué tu permiso no era precisamente lo que tenía en mente."
+    mc "Así que seguro que entiendes por qué no estaba pensando precisamente en pedirte permiso."
 
 # game/game_script_act3.rpy:5267
 translate spanish temp_label_5876d5a6:
@@ -595,7 +595,7 @@ translate spanish temp_label_5876d5a6:
 # game/game_script_act3.rpy:5269
 translate spanish temp_label_4828f3b3:
 
-    # n "I swear to Christ in heaven, [player], if I have to hear that one more goddamn time..."
+    # n "Te lo juro por Dios, [player], como tenga que oír eso una puta vez más..."
     n "Te juro por Dios, [player], como tenga que oír eso una puta vez más..."
 
 # game/game_script_act3.rpy:5271
@@ -607,14 +607,14 @@ translate spanish temp_label_7aa9d8d1:
 # game/game_script_act3.rpy:5273
 translate spanish temp_label_d74d6e17:
 
-    # n "You didn’t. You made things so much worse."
+    # n "Pues no me has ayudado. Has empeorado muchísimo las cosas."
     n "No lo has hecho. Has empeorado muchísimo las cosas."
 
 # game/game_script_act3.rpy:5274
 translate spanish temp_label_2ab2fc20:
 
     # n e1b "I had my feelings handled, I had a plan, I wanted to move on, and now you..."
-    n e1b "Tenía mis sentimientos controlados, tenía un plan, quería seguir adelante, y ahora tú..."
+    n e1b "Tenía lo que sentía bajo control, tenía un plan, quería pasar página, y ahora tú..."
 
 # game/game_script_act3.rpy:5276
 translate spanish temp_label_cf496bfc:
@@ -625,7 +625,7 @@ translate spanish temp_label_cf496bfc:
 # game/game_script_act3.rpy:5278
 translate spanish temp_label_59e1aebe:
 
-    # n "I thought you fucking got that."
+    # n "Pensaba que eso ya lo tenías claro, joder."
     n "Pensaba que eso lo tenías claro, joder."
 
 # game/game_script_act3.rpy:5280
@@ -649,7 +649,7 @@ translate spanish temp_label_664da9a3:
 # game/game_script_act3.rpy:5309
 translate spanish temp_label_cbf98268:
 
-    # n "Jesus, you just can never hold back from taking the reins, can you?"
+    # n "Madre mía, siempre tienes que llevar tú la voz cantante, ¿verdad?"
     n "Madre mía, no puedes evitar tomar las riendas, ¿verdad?"
 
 # game/game_script_act3.rpy:5311
@@ -680,7 +680,7 @@ translate spanish temp_label_3aa42c3b_1:
 translate spanish temp_label_0fb3f45b:
 
     # n "Just...stop."
-    n "Solo... para."
+    n "Déjalo..."
 
 # game/game_script_act3.rpy:5320
 translate spanish temp_label_ec0638a6:
@@ -722,7 +722,7 @@ translate spanish temp_label_b551d546:
 translate spanish temp_label_2389d746:
 
     # mc "Nat...you might not wanna go in there."
-    mc "Nat... quizá no quieras entrar ahí."
+    mc "Nat... mejor no entres ahí."
 
 # game/game_script_act3.rpy:5332
 translate spanish temp_label_651e1241:
@@ -788,7 +788,7 @@ translate spanish temp_label_6c8acc86:
 translate spanish temp_label_dd4e15fc:
 
     # "This one’s gonna sting."
-    "Esta va a doler."
+    "Esto le va a doler."
 
 # game/game_script_act3.rpy:5353
 translate spanish temp_label_12682332:
@@ -818,13 +818,13 @@ translate spanish temp_label_f03666e5:
 translate spanish temp_label_9ec8a810:
 
     # mc "For everything."
-    mc "De todo."
+    mc "Sobre todo."
 
 # game/game_script_act3.rpy:5362
 translate spanish temp_label_bb02c820:
 
     # mc "Your whole life, pretty much."
-    mc "De toda tu vida, prácticamente."
+    mc "Sobre toda tu vida, prácticamente."
 
 # game/game_script_act3.rpy:5364
 translate spanish temp_label_bb2cf764_1:
@@ -854,13 +854,13 @@ translate spanish temp_label_c9e39519:
 translate spanish temp_label_9e790b27:
 
     # n "{i}'Oh hey guys, come on in. By the way, this is all because I have an abuse victim in my house, {b}funny story{/b}!'{/i}"
-    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Una historia divertidísima!'."
+    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Qué historia tan divertida!'"
 
 # game/game_script_act3.rpy:5372
 translate spanish temp_label_b5b6e98f:
 
     # n "You just went out...a-and told them."
-    n "Simplemente fuiste... y s-se lo contaste."
+    n "Fuiste y s-se lo contaste, sin más."
 
 # game/game_script_act3.rpy:5374
 translate spanish temp_label_bb2cf764_2:
@@ -872,19 +872,19 @@ translate spanish temp_label_bb2cf764_2:
 translate spanish temp_label_65468d94:
 
     # n "{i}This{/i} is why I didn't want to get them involved, [player]!"
-    n "¡Por esto no quería meterlos en esto, [player]!"
+    n "¡Por esto no quería meter a la policía, [player]!"
 
 # game/game_script_act3.rpy:5378
 translate spanish temp_label_5296247d:
 
     # n "{i}This{/i} is the real reason why I didn't want anyone else knowing."
-    n "Esta es la verdadera razón por la que no quería que nadie más lo supiera."
+    n "Este es el verdadero motivo por el que no quería que nadie más lo supiera."
 
 # game/game_script_act3.rpy:5380
 translate spanish temp_label_48e3671c:
 
     # n "Because now I get to be hung out to dry, in front of God knows how many people..."
-    n "Porque ahora me toca quedar expuesta delante de sabe Dios cuánta gente..."
+    n "Porque ahora voy a quedar expuesta delante de sabe Dios cuánta gente..."
 
 # game/game_script_act3.rpy:5382
 translate spanish temp_label_515140f5:
@@ -908,19 +908,19 @@ translate spanish temp_label_c8da351a:
 translate spanish temp_label_7aec9b34:
 
     # n "Getting dragged through court, through questioning, through {i}what-the-fuck-ever{/i}, all of them seeing the 'helpless abused girl'..."
-    n "Siendo arrastrada por tribunales e interrogatorios, por lo que coño sea, con todos viendo a la 'chica maltratada indefensa'..."
+    n "Arrastrada de tribunal en tribunal, de interrogatorio en interrogatorio, y lo que coño sea, con todo el mundo viendo a la 'chica maltratada indefensa'..."
 
 # game/game_script_act3.rpy:5390
 translate spanish temp_label_2f47f783:
 
     # n "...and it’s all thanks to the only person in my life that I thought gave a {i}single{/i} shit about me!"
-    n "¡Y todo gracias a la única persona en mi vida que creía que se preocupaba un mínimo por mí!"
+    n "¡Y todo gracias a la única persona de mi vida de la que pensaba que le importaba un mínimo!"
 
 # game/game_script_act3.rpy:5392
 translate spanish temp_label_ce8ebb90:
 
     # n "Did you even think about how that would affect me?!"
-    n "¡¿Pensaste siquiera en cómo me afectaría eso a mí?!"
+    n "¡¿Llegaste siquiera a pensar en cómo me afectaría a mí?!"
 
 # game/game_script_act3.rpy:5394
 translate spanish temp_label_dfac3167:
@@ -968,19 +968,19 @@ translate spanish temp_label_a8f7e7ac:
 translate spanish temp_label_20af0124:
 
     # n "I am {i}not{/i} doing this right now."
-    n "Ahora mismo no voy a hacer esto."
+    n "No pienso hacer esto ahora."
 
 # game/game_script_act3.rpy:5412
 translate spanish temp_label_e3f04919:
 
     # "Natsuki coughs, then runs next door, huddled in herself."
-    "Natsuki tose y luego sale corriendo a la casa de al lado, encogida sobre sí misma."
+    "Natsuki tose y luego sale corriendo a la casa de al lado, encogida."
 
 # game/game_script_act3.rpy:5413
 translate spanish temp_label_3510e7ab:
 
     # "She slams her fist on the door, wiping tears from her face as Sayori opens up."
-    "Golpea la puerta con el puño, secándose las lágrimas de la cara mientras Sayori abre."
+    "Aporrea la puerta, secándose las lágrimas de la cara mientras Sayori le abre."
 
 # game/game_script_act3.rpy:5414
 translate spanish temp_label_cd4cf506:
@@ -1016,7 +1016,7 @@ translate spanish temp_label_f8d3ca18:
 translate spanish temp_label_d05c7ea9:
 
     # "Even if she breaks everything off..."
-    "Aunque rompa con todo..."
+    "Aunque rompa conmigo..."
 
 # game/game_script_act3.rpy:5421
 translate spanish temp_label_2829d4a1:
@@ -1046,13 +1046,13 @@ translate spanish temp_label_a20cefa7_3:
 translate spanish temp_label_5556c0fa:
 
     # "Best to let her have her privacy."
-    "Mejor dejar que tenga su intimidad."
+    "Mejor dejarla tranquila."
 
 # game/game_script_act3.rpy:5430
 translate spanish temp_label_9c2b6b04:
 
     # "Entering the house, the stench of the gasoline hits me like a truck."
-    "Al entrar en casa, el hedor a gasolina me golpea como un camión."
+    "Al entrar en casa, el hedor a gasolina me da de lleno."
 
 # game/game_script_act3.rpy:5431
 translate spanish temp_label_14f3d49a:
@@ -1076,25 +1076,25 @@ translate spanish temp_label_dc69cff3:
 translate spanish temp_label_a005c8ee:
 
     # "Pushing the door to, it doesn’t close."
-    "Empujo la puerta para cerrarla, pero no cierra."
+    "Intento entornar la puerta, pero no cierra."
 
 # game/game_script_act3.rpy:5455
 translate spanish temp_label_a8527d8d:
 
     # "Without an alarm to wake me, I’m surprised that I only slept four hours."
-    "Sin ninguna alarma que me despertara, me sorprende haber dormido solo cuatro horas."
+    "Sin despertador, me sorprende haber dormido solo cuatro horas."
 
 # game/game_script_act3.rpy:5459
 translate spanish temp_label_41a8be48:
 
     # "Out of bed, I find myself digging through my closet."
-    "Al salir de la cama, me pongo a rebuscar en el armario."
+    "Me levanto y me pongo a rebuscar en el armario."
 
 # game/game_script_act3.rpy:5460
 translate spanish temp_label_27b86b2a:
 
     # "No doubt, I probably don’t {i}need{/i} to attend school."
-    "Seguramente no necesito ir al insti."
+    "Está claro que no tengo por qué ir al insti."
 
 # game/game_script_act3.rpy:5461
 translate spanish temp_label_8b612979:
@@ -1136,25 +1136,25 @@ translate spanish temp_label_92e29586:
 translate spanish temp_label_1734b4ed:
 
     # "But...{w=0.9}it was worth it."
-    "Pero...{w=0.9} mereció la pena."
+    "Pero...{w=0.9} ha merecido la pena."
 
 # game/game_script_act3.rpy:5468
 translate spanish temp_label_4e727faa:
 
     # "That psycho is behind bars, and even if it’ll be a long road to sending him away for real..."
-    "Ese psicópata está entre rejas, y aunque el camino para encerrarlo de verdad sea largo..."
+    "Ese psicópata está entre rejas, y aunque todavía quede un camino largo hasta encerrarlo de verdad..."
 
 # game/game_script_act3.rpy:5469
 translate spanish temp_label_106fbc23:
 
     # "I’m gonna stick by her every step of the way."
-    "Voy a estar a su lado en cada paso del camino."
+    "Voy a estar a su lado en todo momento."
 
 # game/game_script_act3.rpy:5470
 translate spanish temp_label_1c4cc9ff:
 
     # "I just need her to do the same with me."
-    "Solo necesito que ella haga lo mismo conmigo."
+    "Solo necesito que ella esté a mi lado también."
 
 # game/game_script_act3.rpy:5473
 translate spanish temp_label_f15dc2e9:
@@ -1166,7 +1166,7 @@ translate spanish temp_label_f15dc2e9:
 translate spanish temp_label_1f1e7e0f:
 
     # "I can still smell it."
-    "Todavía puedo olerlo."
+    "Aún se huele."
 
 # game/game_script_act3.rpy:5475
 translate spanish temp_label_441a41b8:
@@ -1178,13 +1178,13 @@ translate spanish temp_label_441a41b8:
 translate spanish temp_label_cb78ccb8:
 
     # "How do I even get it out of the carpet?"
-    "¿Cómo se quita esto de la alfombra?"
+    "¿Y cómo quito yo esto de la alfombra?"
 
 # game/game_script_act3.rpy:5477
 translate spanish temp_label_a5e8cdbc:
 
     # "Opting to cross that bridge when I come to it, I trudge downstairs and assess the damage in the plain light of day."
-    "Decido preocuparme de eso cuando toque, bajo las escaleras arrastrando los pies y evalúo los daños a la luz del día."
+    "Decido preocuparme de eso cuando toque, bajo las escaleras arrastrando los pies y echo un vistazo a los daños a la luz del día."
 
 # game/game_script_act3.rpy:5480
 translate spanish temp_label_55acf59f:
@@ -1196,13 +1196,13 @@ translate spanish temp_label_55acf59f:
 translate spanish temp_label_bc24a5c3:
 
     # "Yeah...{w=1.0}this’ll take a while."
-    "Sí...{w=1.0} esto va a llevar un rato."
+    "Sí...{w=1.0} esto va a llevar su tiempo."
 
 # game/game_script_act3.rpy:5483
 translate spanish temp_label_0c8e2eec:
 
     # "Into the kitchen, I grab an apple for the road."
-    "En la cocina, cojo una manzana para el camino."
+    "En la cocina, cojo una manzana para ir comiendo por el camino."
 
 # game/game_script_act3.rpy:5484
 translate spanish temp_label_6bdfc71b:
@@ -1214,31 +1214,31 @@ translate spanish temp_label_6bdfc71b:
 translate spanish temp_label_2a7f674b:
 
     # "It’s...probably best not to knock at Sayori’s."
-    "Probablemente sea mejor no llamar a la puerta de Sayori."
+    "Seguramente sea mejor no llamar a la puerta de Sayori."
 
 # game/game_script_act3.rpy:5496
 translate spanish temp_label_5a6c2418:
 
     # "And I doubt I’ll see Natsuki at school either, given...everything."
-    "Y dudo que vea a Natsuki en el insti tampoco, dado... todo."
+    "Y dudo que vea a Natsuki en el insti tampoco, con todo lo que ha pasado."
 
 # game/game_script_act3.rpy:5497
 translate spanish temp_label_ac7f986c:
 
     # "Alone, I trek to school."
-    "Solo voy caminando al insti."
+    "Voy solo caminando al insti."
 
 # game/game_script_act3.rpy:5509
 translate spanish temp_label_39e9cb61:
 
     # "The school day is over before I know it."
-    "La jornada escolar termina antes de que me dé cuenta."
+    "El día de clase se me pasa volando."
 
 # game/game_script_act3.rpy:5510
 translate spanish temp_label_7a46ab7f:
 
     # "After I pack up my things, I stare blankly at the wall, looking for an ounce of motivation."
-    "Después de recoger mis cosas, me quedo mirando la pared, buscando un mínimo de motivación."
+    "Después de recoger mis cosas, me quedo mirando la pared, buscando algo de motivación."
 
 # game/game_script_act3.rpy:5511
 translate spanish temp_label_156a2422:
@@ -1268,19 +1268,19 @@ translate spanish temp_label_e47a0e88:
 translate spanish temp_label_6020da7f:
 
     # "Sayori must have come into the classroom while I was spacing out."
-    "Sayori debe de haber entrado en clase mientras estaba en babia."
+    "Sayori debe de haber entrado en clase mientras estaba en Babia."
 
 # game/game_script_act3.rpy:5526
 translate spanish temp_label_df96a6b9:
 
     # "I look around and realize that I'm the only one left."
-    "Miro a mi alrededor y me doy cuenta de que soy el único que queda."
+    "Miro a mi alrededor y me doy cuenta de que soy el único que queda en clase."
 
 # game/game_script_act3.rpy:5530
 translate spanish temp_label_02aae55b:
 
     # s e1a mb "I thought I’d find you here."
-    s e1a mb "Pensaba que te encontraría aquí."
+    s e1a mb "Imaginaba que estarías aquí."
 
 # game/game_script_act3.rpy:5532
 translate spanish temp_label_69c25b65_1:
@@ -1292,7 +1292,7 @@ translate spanish temp_label_69c25b65_1:
 translate spanish temp_label_0928e117:
 
     # mc "I mean, it {i}is{/i} my class, so..."
-    mc "Quiero decir, es mi clase, así que..."
+    mc "A ver, es mi clase, así que..."
 
 # game/game_script_act3.rpy:5536
 translate spanish temp_label_c5e2def3:
@@ -1316,13 +1316,13 @@ translate spanish temp_label_cf1adef2_2:
 translate spanish temp_label_7fb20cbd:
 
     # mc "I’m not ready to go back home yet."
-    mc "Todavía no estoy listo para volver a casa."
+    mc "Aún no me veo volviendo a casa."
 
 # game/game_script_act3.rpy:5543
 translate spanish temp_label_9c7bc10a:
 
     # s e1b mh "How’s the uh, cleanup?"
-    s e1b mh "¿Cómo va, eh, la limpieza?"
+    s e1b mh "¿Y la limpieza? ¿Cómo va?"
 
 # game/game_script_act3.rpy:5545
 translate spanish temp_label_37336a6a:
@@ -1334,7 +1334,7 @@ translate spanish temp_label_37336a6a:
 translate spanish temp_label_8e6779ac:
 
     # "She gives me a look."
-    "Me lanza una mirada."
+    "Me mira mal."
 
 # game/game_script_act3.rpy:5550
 translate spanish temp_label_c74fded0:
@@ -1382,7 +1382,7 @@ translate spanish temp_label_1ad42a41:
 translate spanish temp_label_bcc76b8f:
 
     # "I give her a look."
-    "Le lanzo una mirada."
+    "Le devuelvo la mirada."
 
 # game/game_script_act3.rpy:5574
 translate spanish temp_label_f783a551:
@@ -1400,13 +1400,13 @@ translate spanish temp_label_51bf5ade:
 translate spanish temp_label_9baf5e9a:
 
     # s b1b mh "Listen, I agree it was the right thing to do, but..."
-    s b1b mh "Escucha, estoy de acuerdo en que era lo correcto, pero..."
+    s b1b mh "Mira, creo que hiciste lo correcto, pero..."
 
 # game/game_script_act3.rpy:5580
 translate spanish temp_label_38eb1435:
 
     # s "I don’t know if this is something you can just {i}fix{/i}."
-    s "No sé si esto es algo que puedas arreglar sin más."
+    s "No sé si esto tiene arreglo sin más."
 
 # game/game_script_act3.rpy:5582
 translate spanish temp_label_10de8095:
@@ -1418,19 +1418,19 @@ translate spanish temp_label_10de8095:
 translate spanish temp_label_aaac4e01:
 
     # s mh e1b "That’s probably a good idea..."
-    s mh e1b "Probablemente sea buena idea..."
+    s mh e1b "Seguramente sea lo mejor..."
 
 # game/game_script_act3.rpy:5584
 translate spanish temp_label_c719a0b1:
 
     # s b2c e1a mg "Monika has your phone, I think, and Nats didn't want to come to school today...{w}for obvious reasons."
-    s b2c e1a mg "Creo que Monika tiene tu móvil, y Nats no ha querido venir hoy al insti...{w} por razones obvias."
+    s b2c e1a mg "Creo que Monika tiene tu móvil, y Nats no ha querido venir hoy al insti...{w} por motivos obvios."
 
 # game/game_script_act3.rpy:5585
 translate spanish temp_label_5c3810b3:
 
     # s mh "You should come to club, at least for a few minutes."
-    s mh "Deberías venir al club, aunque solo sea unos minutos."
+    s mh "Pásate por el club, aunque solo sea unos minutos."
 
 # game/game_script_act3.rpy:5587
 translate spanish temp_label_6651ab87:
@@ -1448,7 +1448,7 @@ translate spanish temp_label_a56726dc:
 translate spanish temp_label_b19df274:
 
     # "I dejectedly follow Sayori across the school."
-    "Sigo a Sayori por el insti, abatido."
+    "Sigo a Sayori por los pasillos, abatido."
 
 # game/game_script_act3.rpy:5602
 translate spanish temp_label_a500c09b:
@@ -1466,7 +1466,7 @@ translate spanish temp_label_1e05850a:
 translate spanish temp_label_0dcad8ee:
 
     # "I’ve clearly stepped into something...horrible."
-    "Está claro que me he metido en algo... horrible."
+    "Se respira algo... horrible."
 
 # game/game_script_act3.rpy:5615
 translate spanish temp_label_6fff6079:
@@ -1478,13 +1478,13 @@ translate spanish temp_label_6fff6079:
 translate spanish temp_label_25404f54:
 
     # "To my shock, she launches me into a hug."
-    "Para mi sorpresa, se lanza a abrazarme."
+    "Sin esperármelo, se lanza a abrazarme."
 
 # game/game_script_act3.rpy:5622
 translate spanish temp_label_b9c99c3b:
 
     # "I side-glance Sayori, who seems as confused as I am."
-    "Miro de reojo a Sayori, que parece tan confundida como yo."
+    "Miro de reojo a Sayori, que parece tan desconcertada como yo."
 
 # game/game_script_act3.rpy:5625
 translate spanish temp_label_1575526b:
@@ -1508,7 +1508,7 @@ translate spanish temp_label_05ff8b99:
 translate spanish temp_label_113f1190:
 
     # "She cranes her neck around the room, realizing that all eyes are on her."
-    "Estira el cuello mirando por el aula, dándose cuenta de que todas las miradas están puestas en ella."
+    "Mira a su alrededor, dándose cuenta de que todo el mundo la está mirando."
 
 # game/game_script_act3.rpy:5640
 translate spanish temp_label_8f25eedc:
@@ -1532,7 +1532,7 @@ translate spanish temp_label_72649ac7:
 translate spanish temp_label_50679340:
 
     # m "Just...I’d rather we had some privacy for this..."
-    m "Es solo que... preferiría que tuviéramos algo de intimidad para esto..."
+    m "Es solo que... preferiría hablar de esto en privado..."
 
 # game/game_script_act3.rpy:5651
 translate spanish temp_label_8109d2ac:
@@ -1550,7 +1550,7 @@ translate spanish temp_label_ca5aa9d6:
 translate spanish temp_label_38ff49c0:
 
     # "Yuri seems confused, more than anything."
-    "Yuri parece confundida, más que nada."
+    "Yuri parece desconcertada, más que nada."
 
 # game/game_script_act3.rpy:5658
 translate spanish temp_label_3787585b:
@@ -1562,19 +1562,19 @@ translate spanish temp_label_3787585b:
 translate spanish temp_label_1aa88d1c:
 
     # "She knows something’s seriously wrong."
-    "Sabe que algo va muy mal."
+    "Sabe que pasa algo grave."
 
 # game/game_script_act3.rpy:5661
 translate spanish temp_label_0c0e546b:
 
     # "She points, as if silently asking if she should follow."
-    "Señala, como preguntando en silencio si debería seguirnos."
+    "Se señala, como preguntándome en silencio si debería seguirnos."
 
 # game/game_script_act3.rpy:5662
 translate spanish temp_label_14763f33:
 
     # "With a grim suspicion of what Monika’s going to do at the forefront of my mind, I shake my head."
-    "Con una sombría sospecha de lo que Monika va a hacer rondándome la cabeza, niego con la cabeza."
+    "Sospechando lo peor de lo que Monika va a hacer, niego con la cabeza."
 
 # game/game_script_act3.rpy:5666
 translate spanish temp_label_fcea0fa0:
@@ -1616,7 +1616,7 @@ translate spanish temp_label_e35a37a8:
 translate spanish temp_label_b39eeb6b:
 
     # m mg b1f "But...{w}you {i}have{/i} to tell me what happened last night."
-    m mg b1f "Pero...{w} tienes que decirme qué pasó anoche."
+    m mg b1f "Pero...{w} tienes que contarme qué pasó anoche."
 
 # game/game_script_act3.rpy:5676
 translate spanish temp_label_c33b515c:
@@ -1628,19 +1628,19 @@ translate spanish temp_label_c33b515c:
 translate spanish temp_label_d752d6ed:
 
     # m mh b2a rdown "[player], I know {i}something{/i} happened."
-    m mh b2a rdown "[player], sé que pasó algo."
+    m mh b2a rdown "[player], sé que ha pasado algo."
 
 # game/game_script_act3.rpy:5678
 translate spanish temp_label_9dae7b6c:
 
     # m mg b2b "I...woke up to you gone, and Natsuki halfway out the door, sobbing."
-    m mg b2b "Me... desperté y tú ya no estabas, y Natsuki estaba saliendo por la puerta, sollozando."
+    m mg b2b "Me he despertado y tú ya no estabas, y Natsuki estaba a punto de salir por la puerta, sollozando."
 
 # game/game_script_act3.rpy:5679
 translate spanish temp_label_c1cffc6f:
 
     # m "Your phone’s alarm going off..."
-    m "La alarma de tu móvil sonando..."
+    m "La alarma de tu móvil no paraba de sonar..."
 
 # game/game_script_act3.rpy:5680
 translate spanish temp_label_697d89ef:
@@ -1676,19 +1676,19 @@ translate spanish temp_label_40f5be47:
 translate spanish temp_label_fb4cb6aa:
 
     # mc "I really don’t want to talk about it."
-    mc "De verdad que no quiero hablar de ello."
+    mc "De verdad que no quiero hablar de eso."
 
 # game/game_script_act3.rpy:5689
 translate spanish temp_label_2f55479b:
 
     # m b2b e4a mg "[player], if something’s going on between my club members, I need to--..."
-    m b2b e4a mg "[player], si está pasando algo entre los miembros de mi club, necesito..."
+    m b2b e4a mg "[player], si pasa algo entre la gente de mi club, necesito..."
 
 # game/game_script_act3.rpy:5690
 translate spanish temp_label_25d74b8e:
 
     # m b1d ldown mh "Look, if something happened in my house...I've a right to know."
-    m b1d ldown mh "Mira, si pasó algo en mi casa... tengo derecho a saberlo."
+    m b1d ldown mh "Mira, si ha pasado algo en mi casa... tengo derecho a saberlo."
 
 # game/game_script_act3.rpy:5691
 translate spanish temp_label_4d8b3823:
@@ -1706,7 +1706,7 @@ translate spanish temp_label_1a226b8e:
 translate spanish temp_label_571e8a7f:
 
     # m mg b1f "Look, this isn't just a relationship thing, is it?"
-    m mg b1f "Mira, esto no es solo un tema de pareja, ¿verdad?"
+    m mg b1f "Mira, esto no es solo cosa de pareja, ¿verdad?"
 
 # game/game_script_act3.rpy:5696
 translate spanish temp_label_6537cfc1:
@@ -1718,7 +1718,7 @@ translate spanish temp_label_6537cfc1:
 translate spanish temp_label_b10b91fe:
 
     # m e1a "I just need to know if she's okay, after..."
-    m e1a "Solo necesito saber si ella está bien, después de..."
+    m e1a "Solo necesito saber si está bien, después de..."
 
 # game/game_script_act3.rpy:5698
 translate spanish temp_label_9e77b00d:
@@ -1730,19 +1730,19 @@ translate spanish temp_label_9e77b00d:
 translate spanish temp_label_b6cd2239:
 
     # m "I mean, I'll be truthful, I didn't want her in my house after what she said to me."
-    m "Quiero decir, te seré sincera, no la quería en mi casa después de lo que me dijo."
+    m "A ver, voy a ser sincera: no quería que estuviera en mi casa después de lo que me dijo."
 
 # game/game_script_act3.rpy:5701
 translate spanish temp_label_dfef403f:
 
     # m mg "And I'm not exactly sure if we're friends anymore, but..."
-    m mg "Y no estoy muy segura de si seguimos siendo amigas, pero..."
+    m mg "Y ni siquiera sé si seguimos siendo amigas, pero..."
 
 # game/game_script_act3.rpy:5703
 translate spanish temp_label_bfecb381:
 
     # m "I...still want to know if she's okay."
-    m "Aun así... quiero saber si está bien."
+    m "Pero... sigo queriendo saber si está bien."
 
 # game/game_script_act3.rpy:5705
 translate spanish temp_label_e7a8e3f9:
@@ -1754,7 +1754,7 @@ translate spanish temp_label_e7a8e3f9:
 translate spanish temp_label_664f47d1:
 
     # mc "She’s pretty fucking far from okay."
-    mc "Está muy lejos de estar bien, joder."
+    mc "Está de todo menos bien, joder."
 
 # game/game_script_act3.rpy:5709
 translate spanish temp_label_95af7d9f:
@@ -1772,7 +1772,7 @@ translate spanish temp_label_7e27d958:
 translate spanish temp_label_4ef69fdf:
 
     # m e1a b2b mg "But, still...what even happened?"
-    m e1a b2b mg "Pero, aun así... ¿qué pasó exactamente?"
+    m e1a b2b mg "Pero, aun así... ¿qué ha pasado?"
 
 # game/game_script_act3.rpy:5714
 translate spanish temp_label_b7e2910e:
@@ -1784,7 +1784,7 @@ translate spanish temp_label_b7e2910e:
 translate spanish temp_label_a38c1d85:
 
     # m mg e2a "...[player], you're scaring me. What are you talking about?"
-    m mg e2a "[player], me estás asustando. ¿De qué estás hablando?"
+    m mg e2a "[player], me estás asustando. ¿De qué hablas?"
 
 # game/game_script_act3.rpy:5717
 translate spanish temp_label_df0021e6:
@@ -1796,25 +1796,25 @@ translate spanish temp_label_df0021e6:
 translate spanish temp_label_e457719f:
 
     # mc "It was the last thing I could do."
-    mc "Era lo último que podía hacer."
+    mc "Era la única salida que me quedaba."
 
 # game/game_script_act3.rpy:5720
 translate spanish temp_label_49820624:
 
     # mc "So I took control."
-    mc "Así que tomé el control."
+    mc "Así que cogí las riendas."
 
 # game/game_script_act3.rpy:5724
 translate spanish temp_label_5e5c04f4:
 
     # mc "She hates me for it, b-but she'll come to know that I did the right thing."
-    mc "Me odia por ello, p-pero acabará sabiendo que hice lo correcto."
+    mc "Me odia por ello, p-pero acabará dándose cuenta de que hice lo correcto."
 
 # game/game_script_act3.rpy:5726
 translate spanish temp_label_2fbbbfcc:
 
     # mc "She...knows, right? She has to know it was the right thing."
-    mc "Ella... lo sabe, ¿verdad? Tiene que saber que era lo correcto."
+    mc "Lo sabe, ¿verdad? Tiene que saber que hice lo correcto."
 
 # game/game_script_act3.rpy:5727
 translate spanish temp_label_9a416d7d:
@@ -1832,7 +1832,7 @@ translate spanish temp_label_2bf8a609:
 translate spanish temp_label_7198f62e:
 
     # m b1d mh "Maybe we should have you talk to someone about this."
-    m b1d mh "Quizá deberíamos hacer que hablaras con alguien sobre esto."
+    m b1d mh "Quizá deberías hablar de esto con alguien."
 
 # game/game_script_act3.rpy:5730
 translate spanish temp_label_d2e3c4c2:
@@ -1862,19 +1862,19 @@ translate spanish temp_label_4a136bda:
 translate spanish temp_label_223b0f4b:
 
     # mc "S-she needs me!"
-    mc "¡E-Ella me necesita!"
+    mc "¡M-Me necesita!"
 
 # game/game_script_act3.rpy:5743
 translate spanish temp_label_3fe6ac4c:
 
     # mc "...She needs me."
-    mc "Ella me necesita."
+    mc "Me necesita."
 
 # game/game_script_act3.rpy:5744
 translate spanish temp_label_1045cf8a:
 
     # mc "But she could just never accept my fucking help."
-    mc "Pero nunca fue capaz de aceptar mi puta ayuda."
+    mc "Pero nunca quiso aceptar mi puta ayuda."
 
 # game/game_script_act3.rpy:5746
 translate spanish temp_label_f5d9b31f:
@@ -1886,25 +1886,25 @@ translate spanish temp_label_f5d9b31f:
 translate spanish temp_label_61c1a4a9:
 
     # mc "No, let’s not get the authorities involved and get him to pay for his crimes, let’s run away 400 fucking miles to a side of the family she herself said hates her!"
-    mc "¡No, no metamos a las autoridades ni hagamos que pague por sus delitos, huyamos a 640 putos kilómetros, a casa de una parte de la familia que ella misma dijo que la odia!"
+    mc "¡No, no metamos a las autoridades ni hagamos que pague por sus delitos, huyamos a 640 putos kilómetros, con una parte de la familia que ella misma dijo que la odia!"
 
 # game/game_script_act3.rpy:5749
 translate spanish temp_label_5038b307:
 
     # mc "Because that’ll work out somehow, right?! Right?!!"
-    mc "¡¿Porque eso va a funcionar de alguna manera, verdad?! ¡¿Verdad?!"
+    mc "¡¿Porque eso saldría bien de alguna forma, verdad?! ¡¿Verdad?!"
 
 # game/game_script_act3.rpy:5756
 translate spanish temp_label_4b9d5482:
 
     # mc "I just--...I just couldn’t stand by and watch it happen!"
-    mc "Yo solo... ¡yo solo no podía quedarme mirando cómo pasaba!"
+    mc "Es que yo... ¡no podía quedarme de brazos cruzados mirando!"
 
 # game/game_script_act3.rpy:5757
 translate spanish temp_label_46e9cfc4:
 
     # mc "But no, she always knows best, doesn’t she?!"
-    mc "¡¿Pero no, ella siempre sabe lo que es mejor, verdad?!"
+    mc "¡¿Pero no, ella siempre tiene la razón, verdad?!"
 
 # game/game_script_act3.rpy:5758
 translate spanish temp_label_76525bb7:
@@ -1916,19 +1916,19 @@ translate spanish temp_label_76525bb7:
 translate spanish temp_label_e5d1b4c7:
 
     # mc "Clearly fucking not, because h-h-he--he fucking-..."
-    mc "Claramente no, joder, porque é-él... él..."
+    mc "Pues claro que no, joder, porque e-él... él..."
 
 # game/game_script_act3.rpy:5767
 translate spanish temp_label_28697548:
 
     # mc "She {i}knew{/i}!! She fucking {b}{i}knew{/i}{/b}!!!"
-    mc "¡¡Lo sabía!! ¡¡¡Ella lo sabía, joder!!!"
+    mc "¡¡Lo sabía!! ¡¡¡Lo sabía de sobra, joder!!!"
 
 # game/game_script_act3.rpy:5768
 translate spanish temp_label_9f6824ea:
 
     # mc "She knew he had my address, and she still--..."
-    mc "Sabía que él tenía mi dirección, y aun así..."
+    mc "Sabía que tenía mi dirección, y aun así..."
 
 # game/game_script_act3.rpy:5769
 translate spanish temp_label_8b8c0449:
@@ -1940,37 +1940,37 @@ translate spanish temp_label_8b8c0449:
 translate spanish temp_label_7c0f997e:
 
     # mc "He {i}broke{/i} into my {i}house{/i}, Monika!!"
-    mc "¡¡Entró en mi casa, Monika!!"
+    mc "¡¡Forzó la entrada de mi casa, Monika!!"
 
 # game/game_script_act3.rpy:5775
 translate spanish temp_label_5def76b9:
 
     # mc "Gasoline on the fucking carpet-- he nearly burnt the fucking place down!!"
-    mc "¡¡Gasolina por la puta alfombra... casi quema la puta casa!!"
+    mc "¡¡Gasolina por toda la puta alfombra... casi quema la casa entera, joder!!"
 
 # game/game_script_act3.rpy:5781
 translate spanish temp_label_afaf446e:
 
     # mc "But no, I call the cops and I’m the bad guy, right?!"
-    mc "¡¿Pero no, llamo a la policía y yo soy el malo, verdad?!"
+    mc "¡¿Pero no, llamo a la policía y el malo soy yo, verdad?!"
 
 # game/game_script_act3.rpy:5782
 translate spanish temp_label_b63804f8:
 
     # mc "Because she couldn’t possibly take it to the people who’re literally there to deal with abusive sacks of sociopathic shit like him!!"
-    mc "¡¡Porque ella no podía acudir a la gente que literalmente está ahí para tratar con putos sociópatas maltratadores como él!!"
+    mc "¡¡Porque ella no podía ir a la gente cuyo trabajo es, literalmente, encargarse de putos sociópatas maltratadores como él!!"
 
 # game/game_script_act3.rpy:5783
 translate spanish temp_label_8c3cf0cf:
 
     # mc "I-I mean, Jesus Christ! What was I supposed to do?!"
-    mc "Q-Quiero decir, ¡joder! ¡¿Qué se suponía que hiciera?!"
+    mc "¡Joder! ¡¿Qué se suponía que tenía que hacer?!"
 
 # game/game_script_act3.rpy:5784
 translate spanish temp_label_679edc87:
 
     # mc "Let that fucking psychopath loose, ready to kill us at any time?!!"
-    mc "¡¿Dejar suelto a ese puto psicópata, listo para matarnos en cualquier momento?!"
+    mc "¡¿Dejar suelto a ese puto psicópata para que nos mate en cualquier momento?!"
 
 # game/game_script_act3.rpy:5787
 translate spanish temp_label_1ff1abef:
@@ -1988,7 +1988,7 @@ translate spanish temp_label_9b4b1841:
 translate spanish temp_label_f62623a0:
 
     # mc "You would've done the same thing, wouldn't you, you would've--...I..."
-    mc "Tú habrías hecho lo mismo, ¿verdad? Tú habrías... yo..."
+    mc "Habrías hecho lo mismo, ¿verdad? Habrías... yo..."
 
 # game/game_script_act3.rpy:5812
 translate spanish temp_label_efccfaf5_1:

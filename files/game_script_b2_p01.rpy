@@ -136,7 +136,7 @@ translate spanish game_script_b2_eced61a4:
 translate spanish game_script_b2_8c1befd1:
 
     # "It's kinda nuts how the past few days have been."
-    "Es un poco una locura cómo han sido estos últimos días."
+    "Estos últimos días han sido una locura."
 
 # game/game_script_b2.rpy:67
 translate spanish game_script_b2_24cd84c1:
@@ -202,7 +202,7 @@ translate spanish game_script_b2_a410e62c:
 translate spanish game_script_b2_1ec0138a:
 
     # "Especially when they start changing their entire selves around me."
-    "Sobre todo cuando empiezan a cambiar por completo por mí."
+    "Sobre todo cuando empiezan a cambiar su forma de ser cuando están conmigo."
 
 # game/game_script_b2.rpy:81
 translate spanish game_script_b2_62b53510:
@@ -250,7 +250,7 @@ translate spanish game_script_b2_68aa05b8:
 translate spanish game_script_b2_7848b2f0:
 
     # "One a day. Take the white pills in the morning. Red pill at night. May cause side effects..."
-    "Una al día. Las pastillas blancas por la mañana. La roja por la noche. Puede causar efectos secundarios..."
+    "Una de cada al día. Las blancas por la mañana. La roja por la noche. Puede causar efectos secundarios..."
 
 # game/game_script_b2.rpy:89
 translate spanish game_script_b2_0908cb4e:
@@ -298,7 +298,7 @@ translate spanish game_script_b2_a07dcfac:
 translate spanish game_script_b2_9db75738:
 
     # "Another {i}‘please be home by 4:30, there’s a microwave lasagne in the fridge’{/i}."
-    "Otro 'por favor, estate en casa a las 4:30, hay lasaña precocinada en la nevera'."
+    "Otro 'vuelve a casa antes de las cuatro y media, hay lasaña precocinada en la nevera'."
 
 # game/game_script_b2.rpy:100
 translate spanish game_script_b2_f5de9cf4:
@@ -364,7 +364,7 @@ translate spanish game_script_b2_843be388:
 translate spanish game_script_b2_b78da3bf:
 
     # "I feel an anvil on my chest."
-    "Siento un yunque en el pecho."
+    "Siento como si tuviera un yunque en el pecho."
 
 # game/game_script_b2.rpy:130
 translate spanish game_script_b2_39bd3fbd:
@@ -418,7 +418,7 @@ translate spanish game_script_b2_efccfaf5:
 translate spanish game_script_b2_5b455173:
 
     # "{i}No, no. He’s happy.{/i}"
-    "No, no. Él es feliz."
+    "No, no. Él está feliz."
 
 # game/game_script_b2.rpy:139
 translate spanish game_script_b2_a622e674:
@@ -502,7 +502,7 @@ translate spanish game_script_b2_dba1a4c1:
 translate spanish game_script_b2_d0a8854c:
 
     # "Kind of shot myself in the foot there."
-    "Como que me pegué un tiro en el pie."
+    "Me puse la zancadilla yo sola, vamos."
 
 # game/game_script_b2.rpy:157
 translate spanish game_script_b2_8f7fddbb:
@@ -622,7 +622,7 @@ translate spanish game_script_b2_04cb2670:
 translate spanish game_script_b2_08622788:
 
     # "Seems I nearly gave her one too..."
-    "Parece que yo casi le doy uno a ella también..."
+    "Y parece que yo a ella también..."
 
 # game/game_script_b2.rpy:214
 translate spanish game_script_b2_9872941d:
@@ -700,7 +700,7 @@ translate spanish game_script_b2_ff9c3098:
 translate spanish game_script_b2_b26f5bf8:
 
     # y mh b1c "You appeared to be lost in thought."
-    y mh b1c "Parecías perdida en tus pensamientos."
+    y mh b1c "Parecías absorta en tus pensamientos."
 
 # game/game_script_b2.rpy:245
 translate spanish game_script_b2_9959466f:
@@ -712,7 +712,7 @@ translate spanish game_script_b2_9959466f:
 translate spanish game_script_b2_f78d5b6c:
 
     # y e1b mb "Precisely my point."
-    y e1b mb "Precisamente a eso me refiero."
+    y e1b mb "Justo a eso me refería."
 
 # game/game_script_b2.rpy:259
 translate spanish game_script_b2_eb522203:
@@ -736,7 +736,7 @@ translate spanish game_script_b2_df39d188:
 translate spanish game_script_b2_4d755719:
 
     # s "Seriously though, what's with the ninja act?"
-    s "Pero en serio, ¿a qué viene lo de hacer de ninja?"
+    s "Pero en serio, ¿qué es eso de aparecer como una ninja?"
 
 # game/game_script_b2.rpy:265
 translate spanish game_script_b2_e6315731:
@@ -760,13 +760,13 @@ translate spanish game_script_b2_81132513:
 translate spanish game_script_b2_e9d517b7:
 
     # y m4 "M-Monika had to do something, so the club is going to start rather...late."
-    y m4 "M-Monika tenía que hacer algo, así que el club va a empezar bastante... tarde."
+    y m4 "M-Monika tenía que hacer algo, así que la reunión del club va a empezar bastante... tarde."
 
 # game/game_script_b2.rpy:272
 translate spanish game_script_b2_31ae7f8e:
 
     # y b1 e1 "I was...w-wondering if you'd like to...a-accompany me to the vending machines?"
-    y b1 e1 "Estaba... p-preguntándome: ¿querrías... a-acompañarme a las máquinas expendedoras...?"
+    y b1 e1 "Me estaba... p-preguntando si querrías... a-acompañarme a las máquinas expendedoras."
 
 # game/game_script_b2.rpy:275
 translate spanish game_script_b2_6ce04e4d:
@@ -820,7 +820,7 @@ translate spanish game_script_b2_db893f2d:
 translate spanish game_script_b2_767c3d4f:
 
     # y b1b e1b mh "I-I mean, not good that you barely ate but, um..."
-    y b1b e1b mh "Q-Quiero decir, no está bien que apenas hayas comido, pero, eh..."
+    y b1b e1b mh "Q-Quiero decir, no me alegro de que casi no hayas comido, pero, eh..."
 
 # game/game_script_b2.rpy:288
 translate spanish game_script_b2_737fb9ad:
@@ -892,7 +892,7 @@ translate spanish game_script_b2_0a1a38ec:
 translate spanish game_script_b2_d7ee0457:
 
     # "Right on cue."
-    "Justo a tiempo."
+    "Justo lo que estaba pensando."
 
 # game/game_script_b2.rpy:307
 translate spanish game_script_b2_aa42bdf5:
@@ -904,7 +904,7 @@ translate spanish game_script_b2_aa42bdf5:
 translate spanish game_script_b2_b90cc73c:
 
     # y b1f e1a mb "What did you 'barely' have for lunch, a bag of sugar?"
-    y b1f e1a mb "¿Qué es eso de 'apenas'? ¿Una bolsa de azúcar?"
+    y b1f e1a mb "¿Qué has comido 'apenas'? ¿Una bolsa de azúcar?"
 
 # game/game_script_b2.rpy:311
 translate spanish game_script_b2_947b3a73:
@@ -1000,7 +1000,7 @@ translate spanish game_script_b2_8309135c:
 translate spanish game_script_b2_899ea1a5:
 
     # y e1d mi "...Sayori, you're underweight as-is."
-    y e1d mi "Sayori, ya estás por debajo de tu peso."
+    y e1d mi "Sayori, ya pesas menos de lo que deberías."
 
 # game/game_script_b2.rpy:332
 translate spanish game_script_b2_dfc31dba:
@@ -1042,7 +1042,7 @@ translate spanish game_script_b2_8988ce56:
 translate spanish game_script_b2_6849a74b:
 
     # y e1c "P-please don't mistake my concern for doting..."
-    y e1c "P-Por favor, no confundas mi preocupación con estar encima de ti..."
+    y e1c "P-Por favor, no confundas que me preocupe con que quiera sobreprotegerte..."
 
 # game/game_script_b2.rpy:343
 translate spanish game_script_b2_0ed11273:
@@ -1204,7 +1204,7 @@ translate spanish game_script_b2_4271daed:
 translate spanish game_script_b2_a116b7fc:
 
     # y b1c e1a mb "On par with Natsuki, do you think?"
-    y b1c e1a mb "¿A la altura de Natsuki, crees?"
+    y b1c e1a mb "¿Tan buena como las de Natsuki, crees?"
 
 # game/game_script_b2.rpy:388
 translate spanish game_script_b2_8c8c5139:
@@ -1294,7 +1294,7 @@ translate spanish game_script_b2_bf4c79c0:
 translate spanish game_script_b2_6d6ec630:
 
     # s "You want to tell me the {i}real{/i} reason why we're here by the vending machines instead of at the club?"
-    s "¿Me vas a decir el motivo de verdad por el que estamos aquí, en las máquinas expendedoras, en vez de en el club?"
+    s "¿Me vas a decir de verdad por qué estamos aquí, junto a las máquinas expendedoras, en vez de en el club?"
 
 # game/game_script_b2.rpy:414
 translate spanish game_script_b2_9f719d9d:
@@ -1378,13 +1378,13 @@ translate spanish game_script_b2_1d3eb177:
 translate spanish game_script_b2_b62e3ea8:
 
     # y mb "So...maybe it’s best I just show you...?"
-    y mb "Así que... ¿igual es mejor que te lo enseñe...?"
+    y mb "Así que... ¿quizá sea mejor que te lo enseñe...?"
 
 # game/game_script_b2.rpy:437
 translate spanish game_script_b2_7bf444af:
 
     # s "Race ya there."
-    s "Te echo una carrera hasta allí."
+    s "A ver quién llega antes."
 
 # game/game_script_b2.rpy:439
 translate spanish game_script_b2_e1fc9c39:
@@ -1396,7 +1396,7 @@ translate spanish game_script_b2_e1fc9c39:
 translate spanish game_script_b2_28f7eb07:
 
     # "She gets flustered at her sudden change in volume and lets out an audible, adorable squeak."
-    "Se azora por su repentino cambio de volumen y suelta un chillidito audible y adorable."
+    "Se avergüenza de haber levantado la voz de repente y suelta un chillidito adorable."
 
 # game/game_script_b2.rpy:443
 translate spanish game_script_b2_aa9d2b1b:
@@ -1486,7 +1486,7 @@ translate spanish game_script_b2_f2f85f31:
 translate spanish game_script_b2_ba9f75fb:
 
     # y e1a mb "Just a reminder."
-    y e1a mb "Solo te lo recuerdo."
+    y e1a mb "Era solo un recordatorio."
 
 # game/game_script_b2.rpy:470
 translate spanish game_script_b2_bbed7fce:
@@ -1510,7 +1510,7 @@ translate spanish game_script_b2_f0ae6324:
 translate spanish game_script_b2_4ff6b3c1:
 
     # "I'm...much more myself than I was."
-    "Estoy... mucho más yo misma que antes."
+    "Vuelvo a sentirme... mucho más yo misma que antes."
 
 # game/game_script_b2.rpy:478
 translate spanish game_script_b2_d6d223d1:
@@ -1594,7 +1594,7 @@ translate spanish game_script_b2_90192629:
 translate spanish game_script_b2_57932a5b:
 
     # y b1a e1d mb "You never cease to entertain me."
-    y b1a e1d mb "Nunca dejas de entretenerme."
+    y b1a e1d mb "Contigo nunca me aburro."
 
 # game/game_script_b2.rpy:501
 translate spanish game_script_b2_eb08a20d:
@@ -1654,7 +1654,7 @@ translate spanish game_script_b2_46256766:
 translate spanish game_script_b2_147bb1bf:
 
     # "...Okay?"
-    "¿Vale...?"
+    "Eh... vale."
 
 # game/game_script_b2.rpy:535
 translate spanish game_script_b2_890089e5:
@@ -1726,7 +1726,7 @@ translate spanish game_script_b2_7a57327f:
 translate spanish game_script_b2_ffe2ae32:
 
     # "Eat your heart out, Yuri. I’m going hyper."
-    "Toma ya, Yuri. Voy a ponerme hiperactiva."
+    "Que tiemble Yuri: me voy a poner hiperactiva."
 
 # game/game_script_b2.rpy:557
 translate spanish game_script_b2_e6d75dd0:
@@ -1762,7 +1762,7 @@ translate spanish game_script_b2_4ef8cac9:
 translate spanish game_script_b2_284c2e9c:
 
     # "Well, there goes a wasted dollar."
-    "Bueno, ahí va una moneda desperdiciada."
+    "Pues acabo de tirar una moneda a la basura."
 
 # game/game_script_b2.rpy:569
 translate spanish game_script_b2_1a159820:
@@ -1810,7 +1810,7 @@ translate spanish game_script_b2_87d0d726:
 translate spanish game_script_b2_9840dc8f:
 
     # "Monika basically drops the snack horde onto the table, before taking a seat next to Yuri and I."
-    "Monika deja caer prácticamente la horda de picoteo sobre la mesa antes de sentarse junto a Yuri y a mí."
+    "Monika suelta casi de golpe todo lo de picar sobre la mesa antes de sentarse junto a Yuri y a mí."
 
 # game/game_script_b2.rpy:581
 translate spanish game_script_b2_cff49ecb:
@@ -1858,7 +1858,7 @@ translate spanish game_script_b2_dd7dd26f:
 translate spanish game_script_b2_cc0acb48:
 
     # "I was doing so well."
-    "Lo estaba haciendo tan bien."
+    "Estaba tan bien hasta ahora."
 
 # game/game_script_b2.rpy:600
 translate spanish game_script_b2_eeb0bb7b:
@@ -1894,13 +1894,13 @@ translate spanish game_script_b2_f85f0ebf:
 translate spanish game_script_b2_6fd96ca9:
 
     # "I don't want this attention."
-    "No quiero esta atención."
+    "No quiero que me presten tanta atención."
 
 # game/game_script_b2.rpy:618
 translate spanish game_script_b2_93662c56:
 
     # "They {i}have to{/i} know I don't want this attention."
-    "Tienen que saber que no quiero esta atención."
+    "Tienen que saber que no quiero esto."
 
 # game/game_script_b2.rpy:619
 translate spanish game_script_b2_c9936861:
@@ -1966,7 +1966,7 @@ translate spanish game_script_b2_7b9b5bcb:
 translate spanish game_script_b2_e356bb3d:
 
     # y "I-it’s not much, but I thought it’d be nice to share."
-    y "N-No es gran cosa, pero pensé que estaría bien compartirlo."
+    y "N-No es gran cosa, pero pensé que sería bonito compartirlo."
 
 # game/game_script_b2.rpy:641
 translate spanish game_script_b2_2c28cdcf:

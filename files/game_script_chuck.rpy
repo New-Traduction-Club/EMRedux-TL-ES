@@ -4,19 +4,19 @@
 translate spanish game_script_chuckending_6f969999:
 
     # "The sun is beaming violently through the window, piercing my still weak and unadjusted eyes."
-    "El sol entra con violencia por la ventana y me atraviesa los ojos, todavía débiles y sin acostumbrarse a la luz."
+    "El sol se cuela a lo bestia por la ventana y me da de lleno en los ojos, que aún no se han acostumbrado a la luz."
 
 # game/game_script_chuck.rpy:29
 translate spanish game_script_chuckending_48bb23aa:
 
     # "Instinctually, my body flinches in discomfort."
-    "Mi cuerpo se encoge por instinto, incómodo."
+    "Me encojo por instinto."
 
 # game/game_script_chuck.rpy:30
 translate spanish game_script_chuckending_4a07b043:
 
     # "I sigh to myself."
-    "Suspiro para mí."
+    "Suspiro."
 
 # game/game_script_chuck.rpy:31
 translate spanish game_script_chuckending_b04bd940:
@@ -34,19 +34,19 @@ translate spanish game_script_chuckending_b31d0187:
 translate spanish game_script_chuckending_6dce5b40:
 
     # "Pinching the bridge of my nose, I clamber out of my sleeping bag and sit on the rug, legs outstretched."
-    "Pellizcándome el puente de la nariz, salgo del saco de dormir y me siento en la alfombra, con las piernas estiradas."
+    "Me pellizco el puente de la nariz, salgo del saco y me siento en la alfombra con las piernas estiradas."
 
 # game/game_script_chuck.rpy:37
 translate spanish game_script_chuckending_55acf321:
 
     # "My eyes wander to the walls, surveying my familiar surroundings, trying to gather my bearings."
-    "Mis ojos recorren las paredes, observando el entorno familiar mientras intento orientarme."
+    "Miro las paredes, lo de siempre, intentando situarme."
 
 # game/game_script_chuck.rpy:38
 translate spanish game_script_chuckending_991ac23c:
 
     # "I look to the calendar laying on the coffee table to get a grasp on what day it-..."
-    "Miro el calendario que hay sobre la mesita para saber qué día e..."
+    "Miro el calendario de la mesita para ver qué día e..."
 
 # game/game_script_chuck.rpy:39
 translate spanish game_script_chuckending_a20cefa7:
@@ -70,13 +70,13 @@ translate spanish game_script_chuckending_e8016c3b:
 translate spanish game_script_chuckending_132dd344:
 
     # "Can't stay asleep."
-    "No puedo seguir dormido."
+    "No puedo dormirme otra vez."
 
 # game/game_script_chuck.rpy:43
 translate spanish game_script_chuckending_fea33ab3:
 
     # "Can't see it again."
-    "No puedo verlo otra vez."
+    "No puedo volver a verlo."
 
 # game/game_script_chuck.rpy:44
 translate spanish game_script_chuckending_43e0a3bd:
@@ -88,19 +88,19 @@ translate spanish game_script_chuckending_43e0a3bd:
 translate spanish game_script_chuckending_0a0492e7:
 
     # "Sluggishly climbing to my feet, I---{nw}"
-    "Con torpeza, me pongo en pie y...{nw}"
+    "Me levanto como puedo y...{nw}"
 
 # game/game_script_chuck.rpy:47
 translate spanish game_script_chuckending_3ae45995:
 
     # "---drop back onto the ground, a sharp pain shooting up through my foot."
-    "Vuelvo a caer al suelo, con un dolor punzante que me recorre el pie."
+    "me desplomo otra vez, con un pinchazo que me sube por el pie."
 
 # game/game_script_chuck.rpy:48
 translate spanish game_script_chuckending_af96b5a7:
 
     # "I wince, as I reach over and run my hand along it."
-    "Hago una mueca mientras me inclino y me paso la mano por el pie."
+    "Hago una mueca y me toco el pie."
 
 # game/game_script_chuck.rpy:49
 translate spanish game_script_chuckending_fb6e33a2:
@@ -118,7 +118,7 @@ translate spanish game_script_chuckending_6d9a35be:
 translate spanish game_script_chuckending_80818a23:
 
     # "I very slowly ease the thing out, before angrily lobbing it away from me."
-    "Me la saco muy despacio y luego la lanzo lejos, furioso."
+    "Me la saco despacito y la tiro lejos, cabreado."
 
 # game/game_script_chuck.rpy:53
 translate spanish game_script_chuckending_c8b1e162:
@@ -130,7 +130,7 @@ translate spanish game_script_chuckending_c8b1e162:
 translate spanish game_script_chuckending_463c32d2:
 
     # "I wipe the few drops of blood away, and stumble into the kitchen."
-    "Me limpio las gotas de sangre y voy dando tumbos hasta la cocina."
+    "Me limpio la sangre y voy a trompicones hasta la cocina."
 
 # game/game_script_chuck.rpy:58
 translate spanish game_script_chuckending_999f3b42:
@@ -148,13 +148,13 @@ translate spanish game_script_chuckending_ce1cf940:
 translate spanish game_script_chuckending_3527f96b:
 
     # "I quickly gulp them down."
-    "Me los trago rápidamente."
+    "Me los trago de golpe."
 
 # game/game_script_chuck.rpy:61
 translate spanish game_script_chuckending_0b149af8:
 
     # "At least the water relieves my dry throat."
-    "Al menos el agua me alivia la garganta seca."
+    "Al menos el agua me calma la garganta."
 
 # game/game_script_chuck.rpy:63
 translate spanish game_script_chuckending_c90ec797:
@@ -178,37 +178,37 @@ translate spanish game_script_chuckending_d83bddd6:
 translate spanish game_script_chuckending_53d7b5b3:
 
     # "Who knows? Maybe something’ll change."
-    "¿Quién sabe? Igual algo cambia."
+    "¿Quién sabe? A lo mejor algo cambia."
 
 # game/game_script_chuck.rpy:67
 translate spanish game_script_chuckending_abd7a79f:
 
     # "Maybe a part of me will move on, and I can finally start healing, like they all said I would."
-    "Igual una parte de mí pasa página y por fin empiezo a curarme, como todos decían que haría."
+    "A lo mejor una parte de mí pasa página y empiezo a curarme, como decían todos."
 
 # game/game_script_chuck.rpy:68
 translate spanish game_script_chuckending_469cd171:
 
     # "Maybe."
-    "Igual."
+    "A lo mejor."
 
 # game/game_script_chuck.rpy:69
 translate spanish game_script_chuckending_b3af5cd1:
 
     # "There’s only one way to find out."
-    "Solo hay una forma de averiguarlo."
+    "Solo hay una manera de saberlo."
 
 # game/game_script_chuck.rpy:74
 translate spanish game_script_chuckending_4392da6a:
 
     # "Trailing specks of blood across the carpet, I find myself outside the room."
-    "Dejando un rastro de gotas de sangre en la moqueta, me planto ante el dormitorio."
+    "Dejo gotitas de sangre por la moqueta hasta llegar a la puerta del dormitorio."
 
 # game/game_script_chuck.rpy:75
 translate spanish game_script_chuckending_9a0aa8b5:
 
     # "I don’t even know how long it’s been since last time…"
-    "Ni siquiera sé cuánto ha pasado desde la última vez..."
+    "Ni sé cuánto hace de la última vez..."
 
 # game/game_script_chuck.rpy:76
 translate spanish game_script_chuckending_703f8748:
@@ -220,7 +220,7 @@ translate spanish game_script_chuckending_703f8748:
 translate spanish game_script_chuckending_ef12a9df:
 
     # "If I avoid it forever, nothing will ever change."
-    "Si lo evito para siempre, nada cambiará nunca."
+    "Si sigo evitándolo, nada va a cambiar."
 
 # game/game_script_chuck.rpy:78
 translate spanish game_script_chuckending_c90ec797_1:
@@ -232,13 +232,13 @@ translate spanish game_script_chuckending_c90ec797_1:
 translate spanish game_script_chuckending_17e841d0:
 
     # "A hand that might be mine grips the door handle."
-    "Una mano que podría ser la mía agarra el pomo de la puerta."
+    "Una mano que igual es la mía agarra el pomo."
 
 # game/game_script_chuck.rpy:80
 translate spanish game_script_chuckending_eb941eed:
 
     # "Gently pushing it, I step into my bedroom."
-    "Empujo despacio y entro en mi dormitorio."
+    "Empujo la puerta y entro en mi cuarto."
 
 # game/game_script_chuck.rpy:86
 translate spanish game_script_chuckending_bf66e159:
@@ -274,19 +274,19 @@ translate spanish game_script_chuckending_bebf605d:
 translate spanish game_script_chuckending_26f1ea73:
 
     # "The smell of must and stale air hits me like a wave."
-    "El olor a humedad y a aire viciado me golpea como una ola."
+    "Me golpea el olor a cerrado y a aire viciado."
 
 # game/game_script_chuck.rpy:92
 translate spanish game_script_chuckending_70fcfdf0:
 
     # "Pushing forward, I find myself near the bed."
-    "Sigo avanzando y acabo junto a la cama."
+    "Avanzo hasta la cama."
 
 # game/game_script_chuck.rpy:93
 translate spanish game_script_chuckending_036b50d5:
 
     # "My hand rests on its cushion, as I'm met with a violent creak from the rusted springs."
-    "Apoyo la mano en el colchón y los muelles oxidados sueltan un crujido brutal."
+    "Apoyo la mano en el colchón y los muelles oxidados crujen de lo lindo."
 
 # game/game_script_chuck.rpy:94
 translate spanish game_script_chuckending_faa8086c:
@@ -298,25 +298,25 @@ translate spanish game_script_chuckending_faa8086c:
 translate spanish game_script_chuckending_f2e9b2e8:
 
     # "I find myself staring at the closet door."
-    "Me descubro mirando la puerta del armario."
+    "No dejo de mirar la puerta del armario."
 
 # game/game_script_chuck.rpy:96
 translate spanish game_script_chuckending_489877dd:
 
     # "Continual glances as I find my way around, as if I expect something to be there."
-    "La miro una y otra vez mientras recorro la habitación, como si esperase que hubiera algo ahí."
+    "Cada dos por tres la miro de reojo, como si esperase ver algo ahí."
 
 # game/game_script_chuck.rpy:97
 translate spanish game_script_chuckending_0503d5f9:
 
     # "I approach the nearby dresser, hoping to find what I'm looking for."
-    "Me acerco a la cómoda, con la esperanza de encontrar lo que busco."
+    "Voy a la cómoda a buscar lo que necesito."
 
 # game/game_script_chuck.rpy:98
 translate spanish game_script_chuckending_10318d2a:
 
     # "My finger traces along its dusty surface, falling towards the adjacent drawers."
-    "Deslizo el dedo por su superficie polvorienta hasta llegar a los cajones de al lado."
+    "Paso el dedo por el polvo de la superficie hasta los cajones."
 
 # game/game_script_chuck.rpy:99
 translate spanish game_script_chuckending_1d5ae837:
@@ -328,13 +328,13 @@ translate spanish game_script_chuckending_1d5ae837:
 translate spanish game_script_chuckending_79c7b7d5:
 
     # "As I pull it towards me, it creaks like nails on a chalkboard, eventually getting stuck."
-    "Al tirar de él hacia mí, chirría como unas uñas en una pizarra y acaba atascándose."
+    "Al tirar, chirría como uñas en una pizarra y se atasca."
 
 # game/game_script_chuck.rpy:101
 translate spanish game_script_chuckending_c8e6ac30:
 
     # "I consider just ripping it out with all my strength, but…"
-    "Me planteo arrancarlo con todas mis fuerzas, pero..."
+    "Pienso en arrancarlo a lo bruto, pero..."
 
 # game/game_script_chuck.rpy:102
 translate spanish game_script_chuckending_85350173:
@@ -358,7 +358,7 @@ translate spanish game_script_chuckending_46235d27:
 translate spanish game_script_chuckending_bfe145e4:
 
     # "Instead, I try to gently ease the drawer open."
-    "En vez de eso, intento abrir el cajón con cuidado."
+    "Mejor intento abrirlo poco a poco."
 
 # game/game_script_chuck.rpy:106
 translate spanish game_script_chuckending_3d2b3689:
@@ -370,13 +370,13 @@ translate spanish game_script_chuckending_3d2b3689:
 translate spanish game_script_chuckending_64e94e9d:
 
     # "Just enough light peeks in so that I can see it."
-    "Se cuela la luz justa para que pueda verlo."
+    "Entra luz suficiente para verlo."
 
 # game/game_script_chuck.rpy:108
 translate spanish game_script_chuckending_f171c102:
 
     # "My hand fits through the narrow gap, and I get a grip on the paper."
-    "Me cabe la mano por el hueco estrecho y agarro el papel."
+    "Meto la mano por el hueco y agarro el papel."
 
 # game/game_script_chuck.rpy:109
 translate spanish game_script_chuckending_56094ca4:
@@ -388,31 +388,31 @@ translate spanish game_script_chuckending_56094ca4:
 translate spanish game_script_chuckending_059e4632:
 
     # "I know it’s painful, but my mind can’t stop me from looking."
-    "Sé que duele, pero mi mente no puede impedirme mirarlo."
+    "Sé que va a doler, pero no puedo evitar mirarlo."
 
 # game/game_script_chuck.rpy:111
 translate spanish game_script_chuckending_3edd61cc:
 
     # "I carefully unfold the paper, hands shaking, and read it over once more."
-    "Desdoblo el papel con cuidado, con las manos temblorosas, y lo leo una vez más."
+    "Lo desdoblo con las manos temblando y lo leo otra vez."
 
 # game/game_script_chuck.rpy:116
 translate spanish game_script_chuckending_a5cd417e:
 
     # "I sit on the bed to regain what composure I’ve lost."
-    "Me siento en la cama para recuperar la compostura que he perdido."
+    "Me siento en la cama a ver si me calmo."
 
 # game/game_script_chuck.rpy:117
 translate spanish game_script_chuckending_89d891b4:
 
     # "I stare out into nothing, trying my hardest to avoid reliving it all."
-    "Miro al vacío, esforzándome al máximo por no revivirlo todo."
+    "Miro al vacío, intentando no revivirlo todo."
 
 # game/game_script_chuck.rpy:118
 translate spanish game_script_chuckending_7dd4165a:
 
     # "Of course, I fall short."
-    "Por supuesto, no lo consigo."
+    "Claro que no lo consigo."
 
 # game/game_script_chuck.rpy:119
 translate spanish game_script_chuckending_daecabc3:
@@ -430,7 +430,7 @@ translate spanish game_script_chuckending_3ce188db:
 translate spanish game_script_chuckending_58255a2f:
 
     # "I never should’ve come back here."
-    "Nunca debería haber vuelto aquí."
+    "No debería haber vuelto."
 
 # game/game_script_chuck.rpy:122
 translate spanish game_script_chuckending_e8617a33:
@@ -460,19 +460,19 @@ translate spanish game_script_chuckending_852ce3d8:
 translate spanish game_script_chuckending_5240d1dc:
 
     # "A sick, morbid curiosity."
-    "una curiosidad enfermiza y morbosa."
+    "una curiosidad morbosa y enfermiza."
 
 # game/game_script_chuck.rpy:127
 translate spanish game_script_chuckending_e01e1b98:
 
     # "Every step a mile, I trudge over to the closet."
-    "Con cada paso como si fuese un kilómetro, me arrastro hasta el armario."
+    "Cada paso me cuesta un mundo, pero llego hasta el armario arrastrando los pies."
 
 # game/game_script_chuck.rpy:128
 translate spanish game_script_chuckending_673dbddf:
 
     # "Even touching the handle brings bile to my throat."
-    "Solo tocar el pomo me sube la bilis a la garganta."
+    "Solo de tocar el pomo se me revuelve el estómago."
 
 # game/game_script_chuck.rpy:129
 translate spanish game_script_chuckending_6e102afc:
@@ -514,7 +514,7 @@ translate spanish game_script_chuckending_1b1ce6a4:
 translate spanish game_script_chuckending_06764639:
 
     # "I find a slip of paper, wedged in the closet door track."
-    "Encuentro un trozo de papel encajado en la guía de la puerta del armario."
+    "Hay un papelito encajado en la guía de la puerta del armario."
 
 # game/game_script_chuck.rpy:136
 translate spanish game_script_chuckending_5005068b:
@@ -532,7 +532,7 @@ translate spanish game_script_chuckending_9af958fa:
 translate spanish game_script_chuckending_79528347:
 
     # "I lean down on one knee, before falling onto the other."
-    "Apoyo una rodilla en el suelo y luego caigo sobre la otra."
+    "Me arrodillo y acabo apoyando las dos rodillas."
 
 # game/game_script_chuck.rpy:139
 translate spanish game_script_chuckending_f97b7ea4:
@@ -574,25 +574,25 @@ translate spanish game_script_chuckending_07bdde05:
 translate spanish game_script_chuckending_0d07e906:
 
     # "With the utmost care, I shut the closet door."
-    "Cierro la puerta del armario con todo el cuidado del mundo."
+    "Cierro el armario con muchísimo cuidado."
 
 # game/game_script_chuck.rpy:150
 translate spanish game_script_chuckending_4ca7639f:
 
     # "Back at the desk, I rip the drawer out with what little strength I have."
-    "De vuelta junto a la cómoda, arranco el cajón con las pocas fuerzas que me quedan."
+    "Vuelvo a la cómoda y arranco el cajón con las fuerzas que me quedan."
 
 # game/game_script_chuck.rpy:151
 translate spanish game_script_chuckending_8e6fcded:
 
     # "It clatters to the floor."
-    "Cae al suelo con estrépito."
+    "Se estrella contra el suelo."
 
 # game/game_script_chuck.rpy:152
 translate spanish game_script_chuckending_5ac90438:
 
     # "Grabbing the poem, I stumble my way out of the room, tears streaming down my cheeks."
-    "Cojo el poema y salgo de la habitación dando tumbos, con las lágrimas corriéndome por las mejillas."
+    "Agarro el poema y salgo dando tumbos, llorando a lágrima viva."
 
 # game/game_script_chuck.rpy:153
 translate spanish game_script_chuckending_a6d5384f:
@@ -616,7 +616,7 @@ translate spanish game_script_chuckending_cb143945:
 translate spanish game_script_chuckending_ffa9839f:
 
     # "{i}Why are you stalling now?{/i}"
-    "¿Por qué te entretienes ahora?"
+    "¿A qué esperas ahora?"
 
 # game/game_script_chuck.rpy:165
 translate spanish game_script_chuckending_c9b8ad38:
@@ -640,25 +640,25 @@ translate spanish game_script_chuckending_2d8bad8d:
 translate spanish game_script_chuckending_b862f49d:
 
     # "{i}You're just delaying the inevitable.{/i}"
-    "Solo estás retrasando lo inevitable."
+    "Solo lo estás retrasando."
 
 # game/game_script_chuck.rpy:169
 translate spanish game_script_chuckending_be2e6900:
 
     # "{i}So get it over with.{/i}."
-    "Así que acaba de una vez."
+    "Acaba ya con esto."
 
 # game/game_script_chuck.rpy:170
 translate spanish game_script_chuckending_faed4b28:
 
     # "My hand edges closer to it."
-    "Mi mano se acerca poco a poco."
+    "Acerco la mano poco a poco."
 
 # game/game_script_chuck.rpy:171
 translate spanish game_script_chuckending_0d167341:
 
     # "{i}Just a couple of terrifying minutes in exchange for an eternity of bliss.{/i}"
-    "Solo un par de minutos aterradores a cambio de una eternidad de dicha."
+    "Un par de minutos de terror a cambio de una eternidad de paz."
 
 # game/game_script_chuck.rpy:172
 translate spanish game_script_chuckending_23bc9ae0:
@@ -694,7 +694,7 @@ translate spanish game_script_chuckending_097d0ec4:
 translate spanish game_script_chuckending_9b5922c0:
 
     # "In a desperate panic, I toss everything about, just out of sight before she unlocks the door."
-    "En pleno pánico, lo escondo todo a toda prisa, fuera de la vista, antes de que abra la puerta con la llave."
+    "Entro en pánico y lo escondo todo donde no se vea antes de que abra con la llave."
 
 # game/game_script_chuck.rpy:185
 translate spanish game_script_chuckending_41ccbcbc:
@@ -718,19 +718,19 @@ translate spanish game_script_chuckending_1a78a7a8:
 translate spanish game_script_chuckending_92d57f4c:
 
     # s "I thought you’d be out."
-    s "Pensaba que estarías fuera."
+    s "Pensé que habrías salido."
 
 # game/game_script_chuck.rpy:194
 translate spanish game_script_chuckending_f49fff8f:
 
     # mc "Yeah?"
-    mc "¿Sí?"
+    mc "¿Ah, sí?"
 
 # game/game_script_chuck.rpy:196
 translate spanish game_script_chuckending_0cd2903e:
 
     # s "You were last time."
-    s "La última vez sí estabas fuera."
+    s "La última vez habías salido."
 
 # game/game_script_chuck.rpy:199
 translate spanish game_script_chuckending_a8710c79:
@@ -742,19 +742,19 @@ translate spanish game_script_chuckending_a8710c79:
 translate spanish game_script_chuckending_7837c523:
 
     # "A bit of a sob, a bit of a breakdown, a bit of institutionalization."
-    "Unos sollozos, una crisis y un ingreso en un centro."
+    "Llorar un poco, venirme abajo y acabar ingresado en un centro."
 
 # game/game_script_chuck.rpy:202
 translate spanish game_script_chuckending_f3b18285:
 
     # mc "...It wasn’t doing me any good."
-    mc "No me estaba haciendo ningún bien."
+    mc "No me servía de nada."
 
 # game/game_script_chuck.rpy:204
 translate spanish game_script_chuckending_f3652c60:
 
     # s "Well...you’re not wrong about that."
-    s "Bueno, en eso no te equivocas."
+    s "Bueno, ahí tienes razón."
 
 # game/game_script_chuck.rpy:206
 translate spanish game_script_chuckending_474e1e65:
@@ -766,7 +766,7 @@ translate spanish game_script_chuckending_474e1e65:
 translate spanish game_script_chuckending_2e21055a:
 
     # mc "Yeah, it’s no problem."
-    mc "Ya, no pasa nada."
+    mc "Nada, no pasa nada."
 
 # game/game_script_chuck.rpy:209
 translate spanish game_script_chuckending_3c63829d:
@@ -778,7 +778,7 @@ translate spanish game_script_chuckending_3c63829d:
 translate spanish game_script_chuckending_a7052347:
 
     # "She pulls me in."
-    "Me atrae hacia ella."
+    "Me abraza."
 
 # game/game_script_chuck.rpy:215
 translate spanish game_script_chuckending_ea184816:
@@ -826,13 +826,13 @@ translate spanish game_script_chuckending_6190e4d9:
 translate spanish game_script_chuckending_80f40a5a:
 
     # "She pulls back the reins, clearly concerned."
-    "Se separa un poco, claramente preocupada."
+    "Se aparta un poco, preocupada."
 
 # game/game_script_chuck.rpy:232
 translate spanish game_script_chuckending_3bd7eefd:
 
     # s "You can talk to me about these things, y’know."
-    s "Puedes hablar conmigo de estas cosas, ¿sabes?"
+    s "Sabes que puedes contarme estas cosas, ¿no?"
 
 # game/game_script_chuck.rpy:234
 translate spanish game_script_chuckending_d69e090c:
@@ -898,7 +898,7 @@ translate spanish game_script_chuckending_90366fba:
 translate spanish game_script_chuckending_ed27cc34:
 
     # s "I know her 18th was...{w=0.6}{nw}"
-    s "Sé que su decimoctavo cumpleaños fue... {w=0.6}{nw}"
+    s "Sé que cuando cumplió dieciocho fue... {w=0.6}{nw}"
 
 # game/game_script_chuck.rpy:261
 translate spanish game_script_chuckending_5cf51962:
@@ -910,7 +910,7 @@ translate spanish game_script_chuckending_5cf51962:
 translate spanish game_script_chuckending_b370a724:
 
     # s "But you got through that, didn’t you?"
-    s "Pero superaste aquello, ¿no?"
+    s "Pero saliste de aquello, ¿no?"
 
 # game/game_script_chuck.rpy:265
 translate spanish game_script_chuckending_84e77870:
@@ -922,7 +922,7 @@ translate spanish game_script_chuckending_84e77870:
 translate spanish game_script_chuckending_5ebfe4b7:
 
     # mc "Listen...do you want some coffee?"
-    mc "Oye, ¿quieres un café?"
+    mc "Oye, ¿te apetece un café?"
 
 # game/game_script_chuck.rpy:269
 translate spanish game_script_chuckending_4808ca3e:
@@ -952,31 +952,31 @@ translate spanish game_script_chuckending_e5cc07a8:
 translate spanish game_script_chuckending_3a9b4877:
 
     # "I offer up a smirk for her remark."
-    "Le dedico una media sonrisa por el comentario."
+    "Le sonrío de medio lado."
 
 # game/game_script_chuck.rpy:282
 translate spanish game_script_chuckending_db682b94:
 
     # "Into the kitchen we move, my hands making our drinks from muscle memory."
-    "Vamos a la cocina y preparo las bebidas de memoria, casi sin pensar."
+    "En la cocina preparo los cafés de memoria, sin pensar."
 
 # game/game_script_chuck.rpy:283
 translate spanish game_script_chuckending_f603ec48:
 
     # "Boil the water, stir the cups, et cetera."
-    "Hervir el agua, remover las tazas, etcétera."
+    "Calentar el agua, remover, etcétera."
 
 # game/game_script_chuck.rpy:285
 translate spanish game_script_chuckending_c17cbc48:
 
     # "Heading to the counter, she edges into her seat."
-    "Se sienta en su sitio junto a la encimera."
+    "Se sienta junto a la encimera, en su sitio de siempre."
 
 # game/game_script_chuck.rpy:286
 translate spanish game_script_chuckending_d57e6a91:
 
     # "Clearly ready to talk."
-    "Claramente lista para hablar."
+    "Con ganas de hablar, está claro."
 
 # game/game_script_chuck.rpy:287
 translate spanish game_script_chuckending_b8f27dbc:
@@ -994,7 +994,7 @@ translate spanish game_script_chuckending_29c424da:
 translate spanish game_script_chuckending_48778521:
 
     # extend "before wrenching her eyes open and rushing over to the stove."
-    extend "antes de abrir los ojos de golpe y correr hacia los fogones."
+    extend "y de repente abre los ojos y corre a los fogones."
 
 # game/game_script_chuck.rpy:297
 translate spanish game_script_chuckending_77ddfd15:
@@ -1006,7 +1006,7 @@ translate spanish game_script_chuckending_77ddfd15:
 translate spanish game_script_chuckending_0cfde7a2:
 
     # "She wrangles the knob, the hiss fading into nothing."
-    "Gira el mando a toda prisa y el silbido se apaga poco a poco."
+    "Apaga el fogón a toda prisa y el silbido se va apagando."
 
 # game/game_script_chuck.rpy:303
 translate spanish game_script_chuckending_5f72e2d3:
@@ -1024,13 +1024,13 @@ translate spanish game_script_chuckending_2c5100e3:
 translate spanish game_script_chuckending_f1ffb789:
 
     # "She sighs again, before {nw}"
-    "Vuelve a suspirar antes de {nw}"
+    "Suspira otra vez y vuelve a {nw}"
 
 # game/game_script_chuck.rpy:312
 translate spanish game_script_chuckending_85de90a6:
 
     # extend "resuming her position at the table, taking a sip from her coffee."
-    extend "sentarse otra vez a la mesa y dar un sorbo a su café."
+    extend "sentarse a la mesa y dar un sorbo a su café."
 
 # game/game_script_chuck.rpy:314
 translate spanish game_script_chuckending_cd5d8b7e:
@@ -1042,7 +1042,7 @@ translate spanish game_script_chuckending_cd5d8b7e:
 translate spanish game_script_chuckending_947c23f7:
 
     # mc "Too hot?"
-    mc "¿Está muy caliente?"
+    mc "¿Quema?"
 
 # game/game_script_chuck.rpy:319
 translate spanish game_script_chuckending_624007e0:
@@ -1054,19 +1054,19 @@ translate spanish game_script_chuckending_624007e0:
 translate spanish game_script_chuckending_20b61850:
 
     # s "Look, [player]...I really don’t think this place is good for you."
-    s "Mira, [player], de verdad que no creo que este sitio te venga bien."
+    s "Mira, [player]... no creo que te venga bien seguir aquí."
 
 # game/game_script_chuck.rpy:327
 translate spanish game_script_chuckending_ea3cad20:
 
     # s "It’s...well, it’s got history now."
-    s "Es... bueno, ahora tiene su historia."
+    s "Es que... bueno, aquí ha pasado de todo."
 
 # game/game_script_chuck.rpy:329
 translate spanish game_script_chuckending_fd60998e:
 
     # s "I know how hard you’re trying to get better, but I don’t imagine sleeping under the same roof as...y’know...is helping much."
-    s "Sé lo mucho que te estás esforzando por mejorar, pero dudo que dormir bajo el mismo techo que..., ya sabes, ayude mucho."
+    s "Sé que te estás esforzando mucho por estar mejor, pero dormir bajo el mismo techo que... ya sabes, no creo que ayude."
 
 # game/game_script_chuck.rpy:332
 translate spanish game_script_chuckending_92fa526a:
@@ -1078,13 +1078,13 @@ translate spanish game_script_chuckending_92fa526a:
 translate spanish game_script_chuckending_f8519328:
 
     # s "I was doing some math and…"
-    s "He estado haciendo cuentas y..."
+    s "He estado echando cuentas y..."
 
 # game/game_script_chuck.rpy:337
 translate spanish game_script_chuckending_18a84860:
 
     # s "We...we could move away, if you wanted."
-    s "Podríamos... podríamos mudarnos lejos, si quisieras."
+    s "Podríamos... irnos a vivir lejos, si quieres."
 
 # game/game_script_chuck.rpy:339
 translate spanish game_script_chuckending_8ca5e3f7:
@@ -1096,13 +1096,13 @@ translate spanish game_script_chuckending_8ca5e3f7:
 translate spanish game_script_chuckending_753fd8ea:
 
     # s "Be roommates, rent an apartment or a house, or something together."
-    s "Ser compañeros de piso, alquilar un piso o una casa, o algo así, juntos."
+    s "Compartir piso, alquilar una casa o algo, los dos juntos."
 
 # game/game_script_chuck.rpy:343
 translate spanish game_script_chuckending_079b05f6:
 
     # s "I wouldn't mind doing that with you."
-    s "No me importaría hacerlo contigo."
+    s "A mí no me importaría."
 
 # game/game_script_chuck.rpy:346
 translate spanish game_script_chuckending_76ad9db6:
@@ -1126,7 +1126,7 @@ translate spanish game_script_chuckending_e4fa9b65:
 translate spanish game_script_chuckending_796bbc3b:
 
     # s "And I think it could really help."
-    s "Y creo que podría ayudar de verdad."
+    s "Y creo que te ayudaría mucho."
 
 # game/game_script_chuck.rpy:353
 translate spanish game_script_chuckending_2b35b6fe_1:
@@ -1156,7 +1156,7 @@ translate spanish game_script_chuckending_5c82e516:
 translate spanish game_script_chuckending_ef75842b:
 
     # s "You are gonna need to, y’know, get a job and stuff…"
-    s "Vas a tener que, ya sabes, encontrar trabajo y eso..."
+    s "Tendrías que buscar trabajo y eso, ya sabes..."
 
 # game/game_script_chuck.rpy:364
 translate spanish game_script_chuckending_2ff81281:
@@ -1168,7 +1168,7 @@ translate spanish game_script_chuckending_2ff81281:
 translate spanish game_script_chuckending_ed1d3d03:
 
     # mc "I didn’t think it’d be easy."
-    mc "No pensaba que fuese a ser fácil."
+    mc "Ya sé que no será fácil."
 
 # game/game_script_chuck.rpy:367
 translate spanish game_script_chuckending_c7a1db1c:
@@ -1186,13 +1186,13 @@ translate spanish game_script_chuckending_3aa67240:
 translate spanish game_script_chuckending_0af0be5a:
 
     # "Finishing off her coffee, she idles at the sink, unsure where on the pile it should go."
-    "Al terminar el café, se queda junto al fregadero, sin saber dónde dejar la taza en la pila."
+    "Cuando se termina el café, se queda junto al fregadero sin saber dónde poner la taza entre tanto plato."
 
 # game/game_script_chuck.rpy:374
 translate spanish game_script_chuckending_ebce5f62:
 
     # "She eventually settles for leaving it on the counter."
-    "Al final decide dejarla en la encimera."
+    "Al final la deja en la encimera."
 
 # game/game_script_chuck.rpy:377
 translate spanish game_script_chuckending_92ac34a8:
@@ -1204,7 +1204,7 @@ translate spanish game_script_chuckending_92ac34a8:
 translate spanish game_script_chuckending_f0aea1ce:
 
     # s "I was thinking maybe we could go out tomorrow."
-    s "Estaba pensando que igual podríamos salir mañana."
+    s "Había pensado que podríamos salir mañana."
 
 # game/game_script_chuck.rpy:381
 translate spanish game_script_chuckending_675c8f0c:
@@ -1216,13 +1216,13 @@ translate spanish game_script_chuckending_675c8f0c:
 translate spanish game_script_chuckending_224e2042:
 
     # s "I hadn’t really thought about it."
-    s "No lo había pensado mucho, la verdad."
+    s "No he pensado adónde, la verdad."
 
 # game/game_script_chuck.rpy:385
 translate spanish game_script_chuckending_397156d1:
 
     # s "Just something to get us both out of the house."
-    s "Solo algo para que salgamos los dos de casa."
+    s "Algo, lo que sea, para salir los dos de casa."
 
 # game/game_script_chuck.rpy:387
 translate spanish game_script_chuckending_b04aa109:
@@ -1234,7 +1234,7 @@ translate spanish game_script_chuckending_b04aa109:
 translate spanish game_script_chuckending_89876363:
 
     # s "I already called in sick."
-    s "Ya he llamado para decir que estoy mala."
+    s "Ya he llamado diciendo que estoy mala."
 
 # game/game_script_chuck.rpy:390
 translate spanish game_script_chuckending_a16d5263:
@@ -1252,7 +1252,7 @@ translate spanish game_script_chuckending_a9ecb184:
 translate spanish game_script_chuckending_96acb45b:
 
     # s "I do have a cold, y’know."
-    s "Es que estoy resfriada, ¿sabes?"
+    s "De verdad estoy resfriada, ¿eh?"
 
 # game/game_script_chuck.rpy:396
 translate spanish game_script_chuckending_954c6461:
@@ -1282,7 +1282,7 @@ translate spanish game_script_chuckending_6c3d2e64:
 translate spanish game_script_chuckending_8b61155f:
 
     # mc "I could do the park, I guess."
-    mc "El parque me vale, supongo."
+    mc "Al parque sí, supongo."
 
 # game/game_script_chuck.rpy:412
 translate spanish game_script_chuckending_0a05ecd5:
@@ -1306,7 +1306,7 @@ translate spanish game_script_chuckending_970a7c2f:
 translate spanish game_script_chuckending_61c8b5fd:
 
     # s "I’ll call on you at about midday, okay?"
-    s "Vendré a buscarte sobre el mediodía, ¿vale?"
+    s "Paso a buscarte sobre el mediodía, ¿vale?"
 
 # game/game_script_chuck.rpy:420
 translate spanish game_script_chuckending_a49ed4f8:
@@ -1336,7 +1336,7 @@ translate spanish game_script_chuckending_4b81c702:
 translate spanish game_script_chuckending_20cef9bb:
 
     # "And with that, she’s gone."
-    "Y, con eso, se va."
+    "Y se va."
 
 # game/game_script_chuck.rpy:431
 translate spanish game_script_chuckending_e6c610d0:
@@ -1426,13 +1426,13 @@ translate spanish game_script_chuckending_7310a9b0:
 translate spanish game_script_chuckending_5fa0b9d6:
 
     # "Just a couple of excruciating minutes…"
-    "Solo un par de minutos insoportables..."
+    "Un par de minutos insoportables..."
 
 # game/game_script_chuck.rpy:453
 translate spanish game_script_chuckending_d5768ca2:
 
     # "...In exchange for an eternity of bliss."
-    "a cambio de una eternidad de dicha."
+    "a cambio de una eternidad de paz."
 
 # game/game_script_chuck.rpy:454
 translate spanish game_script_chuckending_a5c8ae4c:
@@ -1444,7 +1444,7 @@ translate spanish game_script_chuckending_a5c8ae4c:
 translate spanish game_script_chuckending_a0dedcb8:
 
     # "My hand shaking, I bring the two closer."
-    "Con la mano temblorosa, acerco las dos cosas."
+    "Acerco las dos manos, temblando."
 
 # game/game_script_chuck.rpy:456
 translate spanish game_script_chuckending_892143a0:

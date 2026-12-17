@@ -74,7 +74,7 @@ translate spanish game_script_b2_7043f9f2:
 translate spanish game_script_b2_98e4b167:
 
     # m lean happ om ce "Oh, don’t mention it, Yuri!"
-    m lean happ om ce "¡Oh, ni lo menciones, Yuri!"
+    m lean happ om ce "¡No es nada, Yuri!"
 
 # game/game_script_b2.rpy:690
 translate spanish game_script_b2_6a75dec6:
@@ -146,7 +146,7 @@ translate spanish game_script_b2_7d87b4df:
 translate spanish game_script_b2_cb478a17:
 
     # n e1a mg "Ditto."
-    n e1a mg "Ídem."
+    n e1a mg "Yo también."
 
 # game/game_script_b2.rpy:716
 translate spanish game_script_b2_6a0f38b8:
@@ -164,7 +164,7 @@ translate spanish game_script_b2_a0cdfd13:
 translate spanish game_script_b2_edccf1e0:
 
     # "And...Monika’s going back into the bag."
-    "Y... Monika vuelve a meter la mano en la bolsa."
+    "Y... Monika vuelve a meter la mano en la mochila."
 
 # game/game_script_b2.rpy:729
 translate spanish game_script_b2_f2d1d1b7:
@@ -230,7 +230,7 @@ translate spanish game_script_b2_18ed2e0b:
 translate spanish game_script_b2_a387cc92:
 
     # "Wearily, I take it from her and carefully open it."
-    "Con cansancio, la cojo y la abro con cuidado."
+    "La cojo con desgana y la abro con cuidado."
 
 # game/game_script_b2.rpy:754
 translate spanish game_script_b2_cd6728df:
@@ -248,7 +248,7 @@ translate spanish game_script_b2_3d40476d:
 translate spanish game_script_b2_19791941:
 
     # "My stomach sinks to the bottom of the ocean."
-    "Se me hunde el estómago hasta el fondo del océano."
+    "Se me cae el alma a los pies."
 
 # game/game_script_b2.rpy:760
 translate spanish game_script_b2_902482de:
@@ -302,7 +302,7 @@ translate spanish game_script_b2_a3b58aa5:
 translate spanish game_script_b2_0971f045:
 
     # m rhip b2b mh "And we’re here, whenever you need it."
-    m rhip b2b mh "Y estamos aquí, cuando lo necesites."
+    m rhip b2b mh "Y estamos aquí para lo que necesites."
 
 # game/game_script_b2.rpy:775
 translate spanish game_script_b2_f57d1c81:
@@ -344,7 +344,7 @@ translate spanish game_script_b2_ed7abb0b:
 translate spanish game_script_b2_61617629:
 
     # s "...But as long as I’m here, I’m as comfy as can be!"
-    s "¡Pero mientras esté aquí, estoy tan a gusto como se puede estar!"
+    s "¡Pero mientras esté aquí, no podría estar más a gusto!"
 
 # game/game_script_b2.rpy:790
 translate spanish game_script_b2_c5fa6fdf:
@@ -464,7 +464,7 @@ translate spanish game_script_b2_80bd5c05:
 translate spanish game_script_b2_a3eb5239:
 
     # extend "[player] steered me in the right direction!"
-    extend "¡[player] me ha guiado por el buen camino!"
+    extend "¡[player] me ha dado la pista!"
 
 # game/game_script_b2.rpy:834
 translate spanish game_script_b2_42fc09b4:
@@ -506,7 +506,7 @@ translate spanish game_script_b2_7402fb85:
 translate spanish game_script_b2_02841a8a:
 
     # "...The taste is soured by the circumstance..."
-    "El sabor se amarga por las circunstancias..."
+    "Las circunstancias le quitan todo el sabor..."
 
 # game/game_script_b2.rpy:845
 translate spanish game_script_b2_bf265df4:
@@ -578,7 +578,7 @@ translate spanish game_script_b2_efddf275:
 translate spanish game_script_b2_0c73539e:
 
     # "I don't think she planned on it to be this awkward..."
-    "No creo que lo planeara para que fuese tan incómodo..."
+    "No creo que planeara que fuese tan incómodo..."
 
 # game/game_script_b2.rpy:872
 translate spanish game_script_b2_053ca607:
@@ -602,7 +602,7 @@ translate spanish game_script_b2_9e1b78ec:
 translate spanish game_script_b2_a4f4353a:
 
     # "I almost make a playful {i}ooooOOOooo{/i} sound, she's playing it up so hard."
-    "Casi hago un juguetón sonido de «uuuUUUuuu», de tanto como lo está dramatizando."
+    "Casi suelto un «uuuUUUuuu» de broma, de lo mucho que lo está exagerando."
 
 # game/game_script_b2.rpy:876
 translate spanish game_script_b2_dee4df1c:
@@ -638,7 +638,7 @@ translate spanish game_script_b2_8b5b4e8c:
 translate spanish game_script_b2_bac8c4f8:
 
     # "End me."
-    "Acabad conmigo."
+    "Quiero desaparecer."
 
 # game/game_script_b2.rpy:888
 translate spanish game_script_b2_7227e9e8:
@@ -662,7 +662,7 @@ translate spanish game_script_b2_bcb4ddda:
 translate spanish game_script_b2_a122da2f:
 
     # "At least the others are noticing."
-    "Al menos las demás se están dando cuenta."
+    "Al menos los demás se están dando cuenta."
 
 # game/game_script_b2.rpy:892
 translate spanish game_script_b2_1928f3ed:
@@ -716,7 +716,7 @@ translate spanish game_script_b2_818a9dc6:
 translate spanish game_script_b2_5fc242ef:
 
     # "It would've been a nice gift...{w}if it wasn't staged like a public toast."
-    "Habría sido un bonito detalle...{w} si no estuviese escenificado como un brindis público."
+    "Habría sido un bonito detalle...{w} si no lo hubiesen convertido en un brindis delante de todos."
 
 # game/game_script_b2.rpy:920
 translate spanish game_script_b2_197e3643:
@@ -752,7 +752,7 @@ translate spanish game_script_b2_a03b41d0:
 translate spanish game_script_b2_aa2fe1c8:
 
     # m mb "Absolutely."
-    m mb "Absolutamente."
+    m mb "Desde luego."
 
 # game/game_script_b2.rpy:932
 translate spanish game_script_b2_354155fa:
@@ -794,7 +794,7 @@ translate spanish game_script_b2_654c327e:
 translate spanish game_script_b2_51d6dc8c:
 
     # y "It’s a {i}mystery{/i} blend for a reason, [player]."
-    y "Es una mezcla misteriosa por algo, [player]."
+    y "Por algo es una mezcla misteriosa, [player]."
 
 # game/game_script_b2.rpy:949
 translate spanish game_script_b2_9a26e975:
@@ -878,7 +878,7 @@ translate spanish game_script_b2_a68d9eda:
 translate spanish game_script_b2_a07d8d59:
 
     # "Stupid brain fog, making me look dumb."
-    "Estúpida niebla mental, haciéndome parecer tonta."
+    "Maldita niebla mental, que me hace parecer tonta."
 
 # game/game_script_b2.rpy:980
 translate spanish game_script_b2_d04637a5:
@@ -920,7 +920,7 @@ translate spanish game_script_b2_48268a0c:
 translate spanish game_script_b2_7c38300f:
 
     # y "Puppy eyes aren't going to win me over, Sayori."
-    y "Los ojitos de cachorro no van a convencerme, Sayori."
+    y "Esa carita de pena no va a convencerme, Sayori."
 
 # game/game_script_b2.rpy:1001
 translate spanish game_script_b2_3ba0a5c2:
@@ -1064,7 +1064,7 @@ translate spanish game_script_b2_4bf8712f_1:
 translate spanish game_script_b2_d9496a0d:
 
     # "Literally spoonfeeding me the answer."
-    "Literalmente dándome la respuesta con cucharita."
+    "Dándome la respuesta mascadita, literalmente."
 
 # game/game_script_b2.rpy:1059
 translate spanish game_script_b2_837d0203:
@@ -1106,7 +1106,7 @@ translate spanish game_script_b2_fbf8e5d5:
 translate spanish game_script_b2_9809a6cf:
 
     # y e1a mh "Monika, I take it you must have a guess...?"
-    y e1a mh "Monika, ¿tienes alguna respuesta...?"
+    y e1a mh "Monika, supongo que tienes una respuesta, ¿no...?"
 
 # game/game_script_b2.rpy:1070
 translate spanish game_script_b2_5297983b:
@@ -1130,7 +1130,7 @@ translate spanish game_script_b2_9c112946:
 translate spanish game_script_b2_d8a554bc:
 
     # "How coy."
-    "Qué discreta."
+    "Menuda actriz."
 
 # game/game_script_b2.rpy:1078
 translate spanish game_script_b2_3a3d94ae:
@@ -1340,7 +1340,7 @@ translate spanish game_script_b2_85f4e878:
 translate spanish game_script_b2_4cfefc07:
 
     # "Out of sight of [player] and Natsuki, I tug on Yuri's sleeve."
-    "Fuera de la vista de [player] y Natsuki, tiro de la manga de Yuri."
+    "Sin que [player] y Natsuki nos vean, tiro de la manga de Yuri."
 
 # game/game_script_b2.rpy:1147
 translate spanish game_script_b2_8cb35133:
@@ -1364,7 +1364,7 @@ translate spanish game_script_b2_3c6d2e35:
 translate spanish game_script_b2_ceceea4b:
 
     # s "Please. I am about to lose it."
-    s "Por favor. Estoy a punto de perder los papeles."
+    s "Por favor. Estoy a punto de explotar."
 
 # game/game_script_b2.rpy:1153
 translate spanish game_script_b2_78d4957d:
@@ -1400,7 +1400,7 @@ translate spanish game_script_b2_dafb8d67:
 translate spanish game_script_b2_d11b6360:
 
     # "As Yuri starts to reach for her bag, Monika enters back in."
-    "Cuando Yuri empieza a coger su bolsa, Monika vuelve a entrar."
+    "Cuando Yuri empieza a coger su mochila, Monika vuelve a entrar."
 
 # game/game_script_b2.rpy:1164
 translate spanish game_script_b2_c43c2986:
@@ -1448,7 +1448,7 @@ translate spanish game_script_b2_b95907e8:
 translate spanish game_script_b2_83cd95db:
 
     # "Like the flip of a switch, Monika goes straight into ‘Club President’ mode."
-    "Como si accionara un interruptor, Monika entra de lleno en modo «presidenta del club»."
+    "Como si le hubiesen dado a un interruptor, Monika entra de lleno en modo «presidenta del club»."
 
 # game/game_script_b2.rpy:1180
 translate spanish game_script_b2_10f49f10:
@@ -1508,7 +1508,7 @@ translate spanish game_script_b2_c0f091d7:
 translate spanish game_script_b2_86caff0a:
 
     # m e1b mb n3 "I mean- I totally understand if you haven’t, I know the club might’ve been a low priority---"
-    m e1b mb n3 "Quiero decir, lo entiendo totalmente si no lo tienes, sé que el club igual ha sido una prioridad baja..."
+    m e1b mb n3 "Quiero decir, lo entiendo perfectamente si no tienes uno; sé que el club no habrá sido tu prioridad..."
 
 # game/game_script_b2.rpy:1203
 translate spanish game_script_b2_6459380b:
@@ -1532,7 +1532,7 @@ translate spanish game_script_b2_51943f6f:
 translate spanish game_script_b2_6e8bef21:
 
     # s "Guys, you haven’t been low priority."
-    s "Chicos, no habéis sido una prioridad baja."
+    s "Chicos, no es que no hayáis sido mi prioridad."
 
 # game/game_script_b2.rpy:1208
 translate spanish game_script_b2_b3ccfdd9:
@@ -1580,7 +1580,7 @@ translate spanish game_script_b2_b71aca44:
 translate spanish game_script_b2_30feec9a:
 
     # m mh "Guys, if you wanna pack them back up, maybe we’ll do this another time?"
-    m mh "Chicos, si queréis guardarlos otra vez, ¿igual lo hacemos en otro momento?"
+    m mh "Chicos, si queréis guardarlos, lo dejamos para otro día, ¿vale?"
 
 # game/game_script_b2.rpy:1225
 translate spanish game_script_b2_d93c6612:
@@ -1664,7 +1664,7 @@ translate spanish game_script_b2_561f44ca:
 translate spanish game_script_b2_6be1e0c2:
 
     # "Natsuki has had enough as well, it seems."
-    "Parece que Natsuki también ha tenido suficiente."
+    "Parece que Natsuki también está harta."
 
 # game/game_script_b2.rpy:1255
 translate spanish game_script_b2_aa7c490d:
@@ -1694,7 +1694,7 @@ translate spanish game_script_b2_d447e505:
 translate spanish game_script_b2_21bff562:
 
     # "Monika notices Yuri and Natsuki staring at her, and she falters in her sentence."
-    "Monika se da cuenta de que Yuri y Natsuki la están mirando, y titubea en su frase."
+    "Monika se da cuenta de que Yuri y Natsuki la están mirando y se queda a medias."
 
 # game/game_script_b2.rpy:1266
 translate spanish game_script_b2_80677ee4:
@@ -1742,7 +1742,7 @@ translate spanish game_script_b2_f8ac1185:
 translate spanish game_script_b2_b2f7bfdc:
 
     # s "It probably {i}is{/i} best if we leave the poems for tomorrow..."
-    s "Igual sí que es mejor que dejemos los poemas para mañana..."
+    s "Quizá sí sea mejor dejar los poemas para mañana..."
 
 # game/game_script_b2.rpy:1279
 translate spanish game_script_b2_29557403:
@@ -1790,7 +1790,7 @@ translate spanish game_script_b2_dba07921:
 translate spanish game_script_b2_7b56689a:
 
     # s "I'm done with this."
-    s "Ya he tenido suficiente de esto."
+    s "Estoy harta de esto."
 
 # game/game_script_b2.rpy:1293
 translate spanish game_script_b2_1fc9aca3:
@@ -1814,7 +1814,7 @@ translate spanish game_script_b2_119e2896:
 translate spanish game_script_b2_6ed6e5ce:
 
     # "We pack up our bags while Monika is putting away some snacks."
-    "Recogemos nuestras bolsas mientras Monika guarda algunas cosas para picar."
+    "Recogemos nuestras mochilas mientras Monika guarda algunas cosas para picar."
 
 # game/game_script_b2.rpy:1300
 translate spanish game_script_b2_84e3a562:
@@ -1874,7 +1874,7 @@ translate spanish game_script_b2_a58384c3:
 translate spanish game_script_b2_93a0003d:
 
     # "We exit the room and head into the hallway."
-    "Salimos de la habitación y nos dirigimos al pasillo."
+    "Salimos del aula y nos dirigimos al pasillo."
 
 # game/game_script_b2.rpy:1314
 translate spanish game_script_b2_4864d4f2:
@@ -1952,7 +1952,7 @@ translate spanish game_script_b2_55e64357:
 translate spanish game_script_b2_408c96fa:
 
     # n e1a "What the {i}hell{/i} is your problem?!"
-    n e1a "¡¿Cuál es tu problema?!"
+    n e1a "¡¿Qué coño te pasa?!"
 
 # game/game_script_b2.rpy:1337
 translate spanish game_script_b2_f77156e1:
@@ -1988,10 +1988,10 @@ translate spanish game_script_b2_94312dbb:
 translate spanish game_script_b2_0e79a870:
 
     # m mg "She's going through a lot, I thought she'd appreciate the support."
-    m mg "Está pasando por mucho, pensé que agradecería el apoyo."
+    m mg "Está pasando por un momento muy duro, pensé que agradecería un poco de apoyo."
 
 # game/game_script_b2.rpy:1347
 translate spanish game_script_b2_8f06bcd0:
 
     # n mi b1e e2a "Maybe she'd appreciate it, {size=-2}if you treated her {size=-2}like a human being!{/size}"
-    n mi b1e e2a "¡Igual lo agradecería, {size=-2}si la trataras {size=-2}como a un ser humano!{/size}"
+    n mi b1e e2a "¡Quizá lo agradecería {size=-2}si la trataras {size=-2}como a un ser humano!{/size}"

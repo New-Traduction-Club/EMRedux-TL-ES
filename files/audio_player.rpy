@@ -28,7 +28,7 @@ translate spanish strings:
 
     # game/audio_player.rpy:779
     old "Empty."
-    new "Vacía."
+    new "La lista está vacía."
 
     # game/audio_player.rpy:347
     old "%s has been added to the playlist."
@@ -36,7 +36,7 @@ translate spanish strings:
 
     # game/audio_player.rpy:741
     old "Right Click: Add to Playlist"
-    new "Clic derecho: añadir a la lista de reproducción"
+    new "Clic derecho: Añadir a la lista de reproducción"
 
     # game/audio_player.rpy:745
     old "[[ LOCKED ]"

@@ -146,7 +146,7 @@ translate spanish game_script_act2_74918e8b:
 translate spanish game_script_act2_8e4d178f:
 
     # "But from behind me, I hear the scrape of snow being mound together."
-    "Tras de mí, oigo la nieve de raspar y amontonarse."
+    "Tras de mí, oigo la nieve raspar y amontonarse."
 
 # game/game_script_act2.rpy:3476
 translate spanish game_script_act2_bbfb6a49:
@@ -464,7 +464,7 @@ translate spanish game_script_act2_bb5112d4:
 translate spanish game_script_act2_c850d55b:
 
     # mc "Which, being honest...{w=0.8}you probably will."
-    mc "Y sé a ciencia cierta de que...{w=0.8} querrás."
+    mc "Y sé a ciencia cierta que...{w=0.8} querrás."
 
 # game/game_script_act2.rpy:3580
 translate spanish game_script_act2_80e66f7f:
@@ -1814,7 +1814,7 @@ translate spanish game_script_act2_0dbd95e1:
 translate spanish game_script_act2_6e268f13:
 
     # "What's under all that aggression, Natsuki?"
-    "¿Qué hay más allá toda esa agresividad, Natsuki?"
+    "¿Qué hay más allá de toda esa agresividad, Natsuki?"
 
 # game/game_script_act2.rpy:4110
 translate spanish game_script_act2_328643d3:
@@ -1832,7 +1832,7 @@ translate spanish game_script_act2_53581901:
 translate spanish game_script_act2_041f28d9:
 
     # "Immediately, her face contorts and sports her usual cocky smile."
-    "Casi al instante, su cara vuelve la de siempre, mostrando su sonrisa de arrogancia."
+    "Casi al instante, su cara vuelve a ser la de siempre, mostrando su sonrisa de arrogancia."
 
 # game/game_script_act2.rpy:4118
 translate spanish game_script_act2_828768a4:

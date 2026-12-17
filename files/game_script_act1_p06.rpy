@@ -518,7 +518,7 @@ translate spanish game_script_act1_74fc6761:
 translate spanish game_script_act1_14719a39:
 
     # "Another awkward pause looms over the conversation."
-    "Otra silencio incómodo se cierne sobre la conversación."
+    "Otro silencio incómodo se cierne sobre la conversación."
 
 # game/game_script_act1.rpy:3657
 translate spanish game_script_act1_fb2abcb4:
@@ -896,7 +896,7 @@ translate spanish game_script_act1_5be6f9f7:
 translate spanish game_script_act1_7ad5fabf:
 
     # "Well, considering that my best friend almost killing herself is still 'before the storm'..."
-    "A ver, sí que mi mejor amiga casi se matara cuenta como 'antes de la tempestad'..."
+    "A ver, si que mi mejor amiga casi se matara cuenta como 'antes de la tempestad'..."
 
 # game/game_script_act1.rpy:3750
 translate spanish game_script_act1_55cd0671:

@@ -1731,7 +1731,7 @@ translate spanish game_script_act2_a32fc7d2:
 translate spanish game_script_act2_1e151c42:
 
     # "I open the cabinets and take out two mugs, one pink and one red."
-    "Cojo dos tazas de colores rosa y roja."
+    "Cojo dos tazas de colores rosa y rojo."
 
 # game/game_script_act2.rpy:1902
 translate spanish game_script_act2_b47a46cb:

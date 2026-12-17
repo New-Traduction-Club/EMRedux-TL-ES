@@ -668,7 +668,7 @@ translate spanish game_script_act1_bf576d38:
 translate spanish game_script_act1_a06ce951:
 
     # "I don't really know how she'd respond to much at all."
-    "En realidad, no tengo ni idea de qué respondería en respecto a cualquier cosa."
+    "En realidad, no tengo ni idea de qué respondería con respecto a cualquier cosa."
 
 # game/game_script_act1.rpy:3140
 translate spanish game_script_act1_a84a2aa2:

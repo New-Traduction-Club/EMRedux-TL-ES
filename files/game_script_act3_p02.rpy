@@ -254,7 +254,7 @@ translate spanish game_script_act3_70ccf63d:
 translate spanish game_script_act3_6e9f58db:
 
     # "Should've told Natsuki that they'd both be here."
-    "Y debía haberle dicho a Natsuki de que iban a venir ellas dos."
+    "Y debía haberle dicho a Natsuki que iban a venir ellas dos."
 
 # game/game_script_act3.rpy:911
 translate spanish game_script_act3_3dd89966:

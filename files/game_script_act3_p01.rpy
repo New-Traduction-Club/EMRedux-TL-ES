@@ -244,7 +244,7 @@ translate spanish game_script_act3_bc0a2a4a:
 translate spanish game_script_act3_1c0e4f74:
 
     # "I can hear the door knob rattling as my hands shake with anxiety, eventually stopping as I begin to rationalise the situation."
-    "Escucho el pomo de la puerta de retumbar mientras mis manos tiemblan de ansiedad... hasta que paran de hacerlo cuando empiezo a pensar con claridad."
+    "Escucho el pomo de la puerta retumbar mientras mis manos tiemblan de ansiedad... hasta que paran de hacerlo cuando empiezo a pensar con claridad."
 
 # game/game_script_act3.rpy:113
 translate spanish game_script_act3_e86a3309:
@@ -406,7 +406,7 @@ translate spanish game_script_act3_11b1e3cf:
 translate spanish game_script_act3_5e5093f2:
 
     # n "I was worried about you, and I was alone and..."
-    n "Estaba preocupado por ti, y como estaba sola..."
+    n "Estaba preocupada por ti, y como estaba sola..."
 
 # game/game_script_act3.rpy:185
 translate spanish game_script_act3_0fb2d05f:
@@ -1264,7 +1264,7 @@ translate spanish game_script_act3_f73ebf51:
 translate spanish game_script_act3_b0054a83:
 
     # "Noticing Natsuki rummage through her bag, I watch as she {nw}"
-    "Veo a Natsuki de rebuscar en su mochila y saca {nw}"
+    "Veo a Natsuki rebuscar en su mochila y saca {nw}"
 
 # game/game_script_act3.rpy:561
 translate spanish game_script_act3_ff7f190f:
@@ -1678,7 +1678,7 @@ translate spanish game_script_act3_1fd6e7fe:
 translate spanish game_script_act3_ddd36b50:
 
     # "It’s only ten minutes, I tell myself."
-    "Me sigo repetiendo que son apenas diez minutos."
+    "Me sigo repitiendo que son apenas diez minutos."
 
 # game/game_script_act3.rpy:705
 translate spanish game_script_act3_7f572e5e:

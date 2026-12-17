@@ -1220,7 +1220,7 @@ translate spanish game_script_act2_2cb58129:
 translate spanish game_script_act2_5e4b48eb:
 
     # "She presses her face against the glass as she looks on in awe at the little flecks of snow falling from the sky."
-    "Presiona la cara contra el cristal mientras observa los copos de nieve de caer."
+    "Presiona la cara contra el cristal mientras observa los copos de nieve caer."
 
 # game/game_script_act2.rpy:3153
 translate spanish game_script_act2_58048ff1:

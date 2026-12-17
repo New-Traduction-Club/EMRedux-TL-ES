@@ -14,7 +14,7 @@ translate spanish game_script_b4_fb6a37ef:
 translate spanish game_script_b4_bf581abd:
 
     # s sad "I guess I just...don't care that it's hurting me."
-    s sad "Supongo que... me da igual que me duela."
+    s sad "Es que... no me importa que me duela."
 
 # game/game_script_b4.rpy:666
 translate spanish game_script_b4_6c2a3b60:
@@ -242,7 +242,7 @@ translate spanish game_script_b4_51935085:
 translate spanish game_script_b4_22417ee6:
 
     # m "She rightly put me in my place many times before, so I doubted I could've helped her."
-    m "Ella me había puesto en mi sitio más de una vez, y con razón, así que no creía que yo pudiera ayudarla."
+    m "Ella me había puesto en mi sitio muchas veces, y con razón, así que no creía que yo pudiera ayudarla."
 
 # game/game_script_b4.rpy:733
 translate spanish game_script_b4_b0d6dbdc:
@@ -806,7 +806,7 @@ translate spanish game_script_b4_68c36822:
 translate spanish game_script_b4_8186f7c5:
 
     # "The barista approaches, laying our plates down in front of us."
-    "Nos dejan los platos delante."
+    "El camarero nos deja los platos delante."
 
 # game/game_script_b4.rpy:934
 translate spanish game_script_b4_bceaea38:
@@ -1274,7 +1274,7 @@ translate spanish game_script_b4_7e8c5916:
 translate spanish game_script_b4_15a23713:
 
     # "Until next week, that is."
-    "Hasta la semana que viene, al menos."
+    "Solo hasta la semana que viene."
 
 # game/game_script_b4.rpy:1113
 translate spanish game_script_b4_30322a60:

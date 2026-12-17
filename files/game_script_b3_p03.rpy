@@ -1664,7 +1664,7 @@ translate spanish test_64ab9749:
 translate spanish test_093bb637:
 
     # "Get the first bus I can out of town."
-    "Coger el primer autobús que salga de la ciudad."
+    "Coger el primer autocar que salga de la ciudad."
 
 # game/game_script_b3.rpy:2026
 translate spanish test_02686dc2:

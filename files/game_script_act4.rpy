@@ -154,7 +154,7 @@ translate spanish game_script_act4_3527f96b:
 translate spanish game_script_act4_0b149af8:
 
     # "At least the water relieves my dry throat."
-    "Al menos el agua me calma la garganta, seca."
+    "Al menos el agua me alivia la garganta seca."
 
 # game/game_script_act4.rpy:66
 translate spanish game_script_act4_e3566542:
@@ -532,7 +532,7 @@ translate spanish game_script_act4_7072f3b4:
 translate spanish game_script_act4_79528347:
 
     # "I lean down on one knee, before falling onto the other."
-    "Me arrodillo sobre una rodilla y luego caigo sobre la otra."
+    "Apoyo una rodilla en el suelo y luego caigo sobre la otra."
 
 # game/game_script_act4.rpy:148
 translate spanish game_script_act4_f97b7ea4:
@@ -766,7 +766,7 @@ translate spanish game_script_act4_ff1c2b0a:
 translate spanish game_script_act4_24b2d68d:
 
     # extend "glancing over the bridge and out to the sea."
-    extend "mirando por encima del puente, hacia el mar."
+    extend "mirando por encima de la barandilla, hacia el mar."
 
 # game/game_script_act4.rpy:222
 translate spanish game_script_act4_ccaeecd9:
@@ -904,7 +904,7 @@ translate spanish game_script_act4_9938916a:
 translate spanish game_script_act4_970eee35:
 
     # mc "I dunno, I thought I’d come here...for old time’s sake."
-    mc "No sé, se me ocurrió venir... por los viejos tiempos."
+    mc "No sé, se me ocurrió venir... por nostalgia."
 
 # game/game_script_act4.rpy:269
 translate spanish game_script_act4_79f11f4f:
@@ -1024,7 +1024,7 @@ translate spanish game_script_act4_8dfeeadf:
 translate spanish game_script_act4_18a84860:
 
     # s "We...we could move away, if you wanted."
-    s "Nosotros... podríamos irnos lejos, si quisieras."
+    s "Podríamos... irnos lejos, si quisieras."
 
 # game/game_script_act4.rpy:316
 translate spanish game_script_act4_8ca5e3f7:
@@ -1036,7 +1036,7 @@ translate spanish game_script_act4_8ca5e3f7:
 translate spanish game_script_act4_d98fa62b:
 
     # s "Be roommates, rent an apartment or a house or something together."
-    s "Compartir piso, alquilar un apartamento o una casa, lo que sea, juntos."
+    s "Ser compañeros de piso, alquilar un piso o una casa, lo que sea, juntos."
 
 # game/game_script_act4.rpy:320
 translate spanish game_script_act4_079b05f6:
@@ -1144,7 +1144,7 @@ translate spanish game_script_act4_c8a702f4:
 translate spanish game_script_act4_8e702d7e:
 
     # "Sayori turns away, a gut-wrenching sob coming from her."
-    "Sayori aparta la mirada y rompe en un sollozo desgarrador."
+    "Sayori aparta la mirada y se le escapa un sollozo desgarrador."
 
 # game/game_script_act4.rpy:354
 translate spanish game_script_act4_23d81314:
@@ -1444,7 +1444,7 @@ translate spanish game_script_act4_439f824f:
 translate spanish game_script_act4_cd1a5c07:
 
     # "I shove her off me hard enough that she loses her grip."
-    "La empujo con fuerza hasta que me suelta."
+    "La empujo con fuerza y consigo que me suelte."
 
 # game/game_script_act4.rpy:447
 translate spanish game_script_act4_5cdf9005:

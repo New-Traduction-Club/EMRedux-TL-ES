@@ -244,7 +244,7 @@ translate spanish game_script_chuckending_eb941eed:
 translate spanish game_script_chuckending_bf66e159:
 
     # "Hm…"
-    "Hm..."
+    "Mmm..."
 
 # game/game_script_chuck.rpy:87
 translate spanish game_script_chuckending_eff9b4f7:
@@ -682,7 +682,7 @@ translate spanish game_script_chuckending_cdec6e64:
 translate spanish game_script_chuckending_bb9680e1:
 
     # "Oh, shit."
-    "Oh, mierda."
+    "Mierda."
 
 # game/game_script_chuck.rpy:182
 translate spanish game_script_chuckending_097d0ec4:

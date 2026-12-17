@@ -350,7 +350,7 @@ translate spanish temp_label_1263e952:
 translate spanish temp_label_a88bf6c1:
 
     # mc "You...{w=0.7}sure you’re good to stay here?"
-    mc "¿Segura de que quieres quedarte aquí,{w=0.7} de verdad?"
+    mc "¿Segura de que estás bien quedándote aquí,{w=0.7} de verdad?"
 
 # game/game_script_act3.rpy:6748
 translate spanish temp_label_a2aa951b:
@@ -440,7 +440,7 @@ translate spanish temp_label_73a68d07:
 translate spanish temp_label_bb483705:
 
     # "Just as soon as she left, she’s back."
-    "Tan rápido como se fue, ha vuelto."
+    "Apenas se había ido y ya ha vuelto."
 
 # game/game_script_act3.rpy:6791
 translate spanish temp_label_0b2cbb6d:
@@ -518,7 +518,7 @@ translate spanish temp_label_0179476b:
 translate spanish temp_label_e9448d92:
 
     # "Ugh."
-    "Agh."
+    "Uf."
 
 # game/game_script_act3.rpy:6821
 translate spanish temp_label_e9d13918:
@@ -596,7 +596,7 @@ translate spanish temp_label_f726848b:
 translate spanish temp_label_bfd001b8:
 
     # "I know better than to try and initiate conversation."
-    "Sé que mejor no intento sacar conversación."
+    "Sé que es mejor que no me ponga a hablar."
 
 # game/game_script_act3.rpy:6843
 translate spanish temp_label_282a9fad:
@@ -842,7 +842,7 @@ translate spanish temp_label_f427354f:
 translate spanish temp_label_a23fe4ce:
 
     # "It doesn’t budge an inch over the doorframe."
-    "No avanza ni un centímetro por el marco de la puerta."
+    "No pasa ni un centímetro del marco de la puerta."
 
 # game/game_script_act3.rpy:6928
 translate spanish temp_label_9b99144b:
@@ -1010,7 +1010,7 @@ translate spanish temp_label_049c3d50:
 translate spanish temp_label_ab330d2b:
 
     # "My heart races and my breathing is paced as fast as a speeding train."
-    "El corazón me va a mil y respiro agitadísimo."
+    "El corazón me va a mil y respiro muy agitado."
 
 # game/game_script_act3.rpy:6996
 translate spanish temp_label_459d47d8:
@@ -1670,7 +1670,7 @@ translate spanish temp_label_cb64e404_2:
 translate spanish temp_label_5c1e9349:
 
     # "Even if I get back, and she tears into me..."
-    "Aunque cuando vuelva se me eche encima..."
+    "Aunque cuando vuelva me eche la bronca..."
 
 # game/game_script_act3.rpy:7188
 translate spanish temp_label_7662fe0a:
@@ -1814,7 +1814,7 @@ translate spanish temp_label_33b737ca:
 translate spanish temp_label_cd5c521b:
 
     # "The shelf feels lonely without it."
-    "La balda parece sola sin él."
+    "La balda parece sola sin ella."
 
 # game/game_script_act3.rpy:7233
 translate spanish temp_label_b5cf41e8:
@@ -1928,7 +1928,7 @@ translate spanish temp_label_196912b6:
 translate spanish temp_label_4a34935c:
 
     # "As my eyes try to adjust, I flip the switch and turn on the lig{nw}{done}maballs😂😂😂"
-    "Tal y como mis ojos tratan de acostumbrarse, pulso el interruptor para encender lo que alum{nw}{done}bramiscojones 😂😂😂"
+    "Mientras mis ojos intentan acostumbrarse a la oscuridad, pulso el interruptor para encender lo que alum{nw}{done}bramiscojones 😂😂😂"
 
 translate spanish strings:
 

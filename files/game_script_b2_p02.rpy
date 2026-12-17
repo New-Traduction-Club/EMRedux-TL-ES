@@ -188,7 +188,7 @@ translate spanish game_script_b2_dc1cd401:
 translate spanish game_script_b2_f2c81d4c:
 
     # "She waves a card in my direction."
-    "Agita una tarjeta en mi dirección."
+    "Agita una tarjeta hacia mí."
 
 # game/game_script_b2.rpy:739
 translate spanish game_script_b2_2c4499a9:
@@ -368,7 +368,7 @@ translate spanish game_script_b2_bbe6f5d4:
 translate spanish game_script_b2_f4bc11c5:
 
     # "She waves her arm about in the general direction of the snacks."
-    "Agita el brazo en dirección general de lo de picar."
+    "Señala más o menos con el brazo hacia lo de picar."
 
 # game/game_script_b2.rpy:798
 translate spanish game_script_b2_df60528e:
@@ -728,7 +728,7 @@ translate spanish game_script_b2_197e3643:
 translate spanish game_script_b2_661d9c3c:
 
     # "I can see that wince a mile away, Nats."
-    "Esa mueca se ve a kilómetros, Nat."
+    "Esa mueca se ve a kilómetros, Nats."
 
 # game/game_script_b2.rpy:923
 translate spanish game_script_b2_3eff91c0:
@@ -908,7 +908,7 @@ translate spanish game_script_b2_c6085030:
 translate spanish game_script_b2_7a8d8466:
 
     # "I make a faux-pleading face to Yuri."
-    "Pongo cara de súplica fingida a Yuri."
+    "Le pongo a Yuri cara de súplica fingida."
 
 # game/game_script_b2.rpy:995
 translate spanish game_script_b2_48268a0c:
@@ -962,7 +962,7 @@ translate spanish game_script_b2_c8a64454:
 translate spanish game_script_b2_082fffd9:
 
     # y e4a "This blend has organic rooibos, honeybush, and blueberries."
-    y e4a "Esta mezcla lleva rooibos orgánico, honeybush y arándanos."
+    y e4a "Esta mezcla lleva rooibos orgánico, arbusto de miel y arándanos."
 
 # game/game_script_b2.rpy:1014
 translate spanish game_script_b2_4e4db653:
@@ -1136,7 +1136,7 @@ translate spanish game_script_b2_d8a554bc:
 translate spanish game_script_b2_3a3d94ae:
 
     # y b1a e1c mh "That’s...correct."
-    y b1a e1c mh "Es... correcto."
+    y b1a e1c mh "Sí... es esa."
 
 # game/game_script_b2.rpy:1079
 translate spanish game_script_b2_603971fd:
@@ -1178,7 +1178,7 @@ translate spanish game_script_b2_299e4c03:
 translate spanish game_script_b2_a0695203:
 
     # n b1d mh e1c "‘Grats."
-    n b1d mh e1c "Felicidades."
+    n b1d mh e1c "Bien."
 
 # game/game_script_b2.rpy:1097
 translate spanish game_script_b2_8a3b64a7:
@@ -1334,7 +1334,7 @@ translate spanish game_script_b2_bbafadb4:
 translate spanish game_script_b2_85f4e878:
 
     # "Monika leaves to throw the snack wrappers in the hallway bin."
-    "Monika sale a tirar los envoltorios de lo de picar a la papelera del pasillo."
+    "Monika sale a tirar los envoltorios de los aperitivos a la papelera del pasillo."
 
 # game/game_script_b2.rpy:1146
 translate spanish game_script_b2_4cfefc07:
@@ -1406,7 +1406,7 @@ translate spanish game_script_b2_d11b6360:
 translate spanish game_script_b2_c43c2986:
 
     # "The atmosphere thickens as soon as she does."
-    "El ambiente se espesa en cuanto lo hace."
+    "El ambiente se tensa en cuanto entra."
 
 # game/game_script_b2.rpy:1165
 translate spanish game_script_b2_ebec5c76:

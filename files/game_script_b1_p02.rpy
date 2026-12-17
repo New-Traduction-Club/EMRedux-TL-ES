@@ -998,7 +998,7 @@ translate spanish game_script_b1_3094453b:
 translate spanish game_script_b1_26d06dd2:
 
     # "Socializing drains me like nothing else."
-    "Socializar me agota como nada."
+    "Socializar me agota como ninguna otra cosa."
 
 # game/game_script_b1.rpy:1030
 translate spanish game_script_b1_4d810949:
@@ -1148,7 +1148,7 @@ translate spanish game_script_b1_110f2b8c:
 translate spanish game_script_b1_be02b154:
 
     # "[player] seems to be included amongst that group too, judging by the fact that I haven't clammed up by now."
-    "Parece que [player] también forma parte de ese grupo, porque todavía no me he cerrado en banda."
+    "Parece que [player] también forma parte de ese grupo, porque todavía no me he bloqueado."
 
 # game/game_script_b1.rpy:1086
 translate spanish game_script_b1_5ab24883:

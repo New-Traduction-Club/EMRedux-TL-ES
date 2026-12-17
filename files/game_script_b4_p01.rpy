@@ -208,7 +208,7 @@ translate spanish game_script_b4_11183364:
 translate spanish game_script_b4_71d7315f:
 
     # m "Oof~! Looks like you're in a good mood today."
-    m "¡Uf! Parece que hoy estás de buen humor."
+    m "¡Ay! Parece que hoy estás de buen humor."
 
 # game/game_script_b4.rpy:78
 translate spanish game_script_b4_cc3db8cd:
@@ -436,7 +436,7 @@ translate spanish game_script_b4_21c41239:
 translate spanish game_script_b4_e1cf4130:
 
     # m "Coffee's coffee. I don't mind."
-    m "Mientras sea café, me da igual."
+    m "Mientras sea café, no me importa."
 
 # game/game_script_b4.rpy:151
 translate spanish game_script_b4_e043d770:
@@ -736,7 +736,7 @@ translate spanish game_script_b4_bd382ba6:
 translate spanish game_script_b4_6a66846a:
 
     # s mb "Monika...{w}t-that's amazing!"
-    s mb "Monika... {w}¡e-eso es increíble!"
+    s mb "Monika... {w}¡E-Eso es increíble!"
 
 # game/game_script_b4.rpy:245
 translate spanish game_script_b4_75cf2318:
@@ -1528,7 +1528,7 @@ translate spanish game_script_b4_ded39b44:
 translate spanish game_script_b4_2a5e4cb2:
 
     # m "So I'll be going to a really prestigious Comp Sci program."
-    m "Así que entraré en un programa de informática muy prestigioso."
+    m "Así que entraré en una carrera de informática muy prestigiosa."
 
 # game/game_script_b4.rpy:484
 translate spanish game_script_b4_399746d4:
@@ -1780,7 +1780,7 @@ translate spanish game_script_b4_31046327:
 translate spanish game_script_b4_de8fe6ab:
 
     # "I sniff and inconspicuously wipe my eyes before Sayori sees."
-    "Resoplo y me seco los ojos sin que se note, antes de que Sayori me vea."
+    "Sorbo por la nariz y me seco los ojos sin que se note, antes de que Sayori me vea."
 
 # game/game_script_b4.rpy:593
 translate spanish game_script_b4_28d3288b:

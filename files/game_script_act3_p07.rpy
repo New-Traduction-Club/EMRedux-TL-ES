@@ -44,7 +44,7 @@ translate spanish temp_label_86af385d:
 translate spanish temp_label_963ce3b1:
 
     # s "Didn’t you listen to anything Natsuki told you?"
-    s "¿No has oído nada de lo que te dijo Natsuki?"
+    s "¿Es que no has escuchado nada de lo que te dijo Natsuki?"
 
 # game/game_script_act3.rpy:5022
 translate spanish temp_label_8e7ff59b:
@@ -266,7 +266,7 @@ translate spanish temp_label_abd7b980:
 translate spanish temp_label_1c060b28:
 
     # "{i}'Oh, I understand fully. You can come to the station whenever you’re ready.'{/i}"
-    "'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando esté listo'."
+    "'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando quiera'."
 
 # game/game_script_act3.rpy:5147
 translate spanish temp_label_cd4a0e92:
@@ -596,7 +596,7 @@ translate spanish temp_label_5876d5a6:
 translate spanish temp_label_4828f3b3:
 
     # n "Te lo juro por Dios, [player], como tenga que oír eso una puta vez más..."
-    n "Te juro por Dios, [player], como tenga que oír eso una puta vez más..."
+    n "Te lo juro por Dios, [player], como tenga que oír eso una puta vez más..."
 
 # game/game_script_act3.rpy:5271
 translate spanish temp_label_7aa9d8d1:
@@ -626,7 +626,7 @@ translate spanish temp_label_cf496bfc:
 translate spanish temp_label_59e1aebe:
 
     # n "Pensaba que eso ya lo tenías claro, joder."
-    n "Pensaba que eso lo tenías claro, joder."
+    n "Pensaba que eso ya lo tenías claro, joder."
 
 # game/game_script_act3.rpy:5280
 translate spanish temp_label_19ea2074:
@@ -854,7 +854,7 @@ translate spanish temp_label_c9e39519:
 translate spanish temp_label_9e790b27:
 
     # n "{i}'Oh hey guys, come on in. By the way, this is all because I have an abuse victim in my house, {b}funny story{/b}!'{/i}"
-    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Qué historia tan divertida!'"
+    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Menuda historia!'"
 
 # game/game_script_act3.rpy:5372
 translate spanish temp_label_b5b6e98f:
@@ -908,7 +908,7 @@ translate spanish temp_label_c8da351a:
 translate spanish temp_label_7aec9b34:
 
     # n "Getting dragged through court, through questioning, through {i}what-the-fuck-ever{/i}, all of them seeing the 'helpless abused girl'..."
-    n "Me van a arrastrar por tribunales e interrogatorios, y lo que coño sea, con todo el mundo viendo a la 'pobre chica maltratada'..."
+    n "Me van a arrastrar por tribunales, interrogatorios y lo que coño sea, con todo el mundo viendo a la 'pobre chica maltratada'..."
 
 # game/game_script_act3.rpy:5390
 translate spanish temp_label_2f47f783:

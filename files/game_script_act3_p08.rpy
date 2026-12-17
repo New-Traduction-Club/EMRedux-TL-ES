@@ -50,7 +50,7 @@ translate spanish temp_label_bc5d8713:
 translate spanish temp_label_e11e1259:
 
     # "Rip two out."
-    "Me saco dos."
+    "Saco dos."
 
 # game/game_script_act3.rpy:5843
 translate spanish temp_label_65d59fcc:
@@ -956,7 +956,7 @@ translate spanish temp_label_2eab7ea5:
 translate spanish temp_label_dc1b5c60:
 
     # phone "Her voice wasn't natural. It's that same monotone I heard earlier."
-    phone "Su voz no sonaba natural. Es el mismo tono monótono de antes."
+    phone "Su voz no sonaba natural. Es la misma voz monótona de antes."
 
 # game/game_script_act3.rpy:6154
 translate spanish temp_label_c9790f25:
@@ -1052,7 +1052,7 @@ translate spanish temp_label_3761c0a5:
 translate spanish temp_label_665be903:
 
     # phone "Rustling of paper, maybe?"
-    phone "¿Papeles crujiendo, igual?"
+    phone "¿Crujido de papeles, quizá?"
 
 # game/game_script_act3.rpy:6182
 translate spanish temp_label_336a6e64:
@@ -1280,7 +1280,7 @@ translate spanish temp_label_63459a54:
 translate spanish temp_label_d25b4648:
 
     # phone "A strong pang of guilt strikes me."
-    phone "Me entra una culpa tremenda."
+    phone "Me invade una culpa tremenda."
 
 # game/game_script_act3.rpy:6244
 translate spanish temp_label_f265b594:
@@ -1472,7 +1472,7 @@ translate spanish temp_label_a4f20b8a:
 translate spanish temp_label_121479bd:
 
     # mc_phone "Not...that it matters anymore."
-    mc_phone "Aunque ya... no importe."
+    mc_phone "Aunque ya... no importa."
 
 # game/game_script_act3.rpy:6288
 translate spanish temp_label_c0ef8e12:

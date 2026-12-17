@@ -872,7 +872,7 @@ translate spanish test_82d5674a:
 translate spanish test_0b7964b1:
 
     # s "Natsuki, I really don’t like keeping your secrets from each other..."
-    s "Natsuki, no me gusta guardar secretos entre vosotros, de verdad..."
+    s "Natsuki, no me gusta tener que guardar secretos entre vosotros, de verdad..."
 
 # game/game_script_b3.rpy:1060
 translate spanish test_7d153f19:
@@ -1028,7 +1028,7 @@ translate spanish test_bf795920:
 translate spanish test_6666a5d0:
 
     # n "But it's either I leave without telling him and it destroys him..."
-    n "O me voy sin decírselo y lo destroza..."
+    n "O me voy sin decírselo y eso lo destroza..."
 
 # game/game_script_b3.rpy:1113
 translate spanish test_da5903a5:
@@ -1118,7 +1118,7 @@ translate spanish test_0dbaf013:
 translate spanish test_5408608a:
 
     # n "...wanna get back on track."
-    n "Quiero volver al tema."
+    n "quiero volver al tema."
 
 # game/game_script_b3.rpy:1144
 translate spanish test_a080e6a2:
@@ -1778,7 +1778,7 @@ translate spanish test_72dcabd5:
 translate spanish test_6be817f2:
 
     # s "And {i}I'll{/i} be the one picking up the pieces."
-    s "Y me tocará a mí recomponerlo."
+    s "Y seré yo quien tenga que recoger los pedazos."
 
 # game/game_script_b3.rpy:1351
 translate spanish test_15e2de9f:
@@ -1802,7 +1802,7 @@ translate spanish test_992c6eac:
 translate spanish test_c0d4f00c:
 
     # s "Why can’t you just be honest with each other?"
-    s "¿Por qué no podéis sinceraros el uno con el otro?"
+    s "¿Por qué no podéis sinceraros entre vosotros?"
 
 # game/game_script_b3.rpy:1361
 translate spanish test_892862bc:
@@ -1928,7 +1928,7 @@ translate spanish test_f238e087:
 translate spanish test_58e27d9f:
 
     # extend "yeah, even further than you."
-    extend " un sitio aún más lejos que el tuyo."
+    extend " un sitio aún más lejos que adonde vas tú."
 
 # game/game_script_b3.rpy:1412
 translate spanish test_ecc12dda:

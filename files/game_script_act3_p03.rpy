@@ -128,7 +128,7 @@ translate spanish game_script_act3_0912ad8f:
 translate spanish game_script_act3_4db70f32:
 
     # mc "Well, you know what this morning was like."
-    mc "Ya, pero tú sabes más que de sobra cómo ha ido todo esta mañana."
+    mc "Ya, pero sabes de sobra cómo ha ido esta mañana."
 
 # game/game_script_act3.rpy:1726
 translate spanish game_script_act3_12deb62c:

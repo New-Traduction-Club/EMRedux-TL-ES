@@ -1036,7 +1036,7 @@ translate spanish game_script_b1_9fe5dc31:
 translate spanish game_script_b1_a175465d:
 
     # "I can't let down my demeanor in front of her...in front of {i}anyone{/i}."
-    "No puedo perder la compostura delante de ella... delante de nadie."
+    "No puedo bajar la guardia delante de ella... delante de nadie."
 
 # game/game_script_b1.rpy:312
 translate spanish game_script_b1_74635fc4:

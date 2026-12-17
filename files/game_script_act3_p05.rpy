@@ -116,7 +116,7 @@ translate spanish game_script_act3_336fc677:
 translate spanish game_script_act3_23903496:
 
     # mc "Just get as far as you could with just that?"
-    mc "¿Irte hasta donde te llegara el dinero?"
+    mc "¿Irte lo más lejos que pudieras con eso?"
 
 # game/game_script_act3.rpy:3238
 translate spanish game_script_act3_76d09d84:
@@ -392,7 +392,7 @@ translate spanish game_script_act3_2b81b3b8:
 translate spanish game_script_act3_cdae8ce8:
 
     # s mg "That’ll at least cover a coach, then some extra money for food and stuff."
-    s mg "Con todo eso da para el autocar y sobra algo para comida y demás."
+    s mg "Con todo eso da para el billete y sobra algo para comida y demás."
 
 # game/game_script_act3.rpy:3344
 translate spanish game_script_act3_7204f0fa:
@@ -536,7 +536,7 @@ translate spanish temp_label_cf1adef2:
 translate spanish temp_label_9752d2fb:
 
     # mc "So we have some time we need to kill."
-    mc "Así que tenemos tiempo de sobra."
+    mc "Así que tenemos que hacer tiempo hasta entonces."
 
 # game/game_script_act3.rpy:3434
 translate spanish temp_label_b5956a32:
@@ -1250,7 +1250,7 @@ translate spanish temp_label_7b174436:
 translate spanish temp_label_2f81d4e6:
 
     # mc "So...we’ve got some time to kill."
-    mc "Así que... tenemos un rato libre."
+    mc "Así que... tenemos que hacer tiempo hasta las ocho y media."
 
 # game/game_script_act3.rpy:3693
 translate spanish temp_label_e1554201:

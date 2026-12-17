@@ -10,7 +10,7 @@ translate spanish game_script_b3_690fa28a:
 translate spanish game_script_b3_e0d66adb:
 
     # "H-huh?!"
-    "¿E-Eh?"
+    "¡¿E-Eh?!"
 
 # game/game_script_b3.rpy:29
 translate spanish game_script_b3_6b7cc668:
@@ -58,7 +58,7 @@ translate spanish game_script_b3_df92a0de:
 translate spanish game_script_b3_ca065f33:
 
     # n "[player], he isn’t here, okay?!"
-    n "¡[player], no está aquí, ¿vale?!"
+    n "¡[player], no está aquí! ¿Vale?"
 
 # game/game_script_b3.rpy:51
 translate spanish game_script_b3_26d35574:
@@ -364,13 +364,13 @@ translate spanish game_script_b3_0d7ed2cb:
 translate spanish game_script_b3_16b09f13:
 
     # n "You think maybe {i}now{/i} is the time to tell me what’s got you so..."
-    n "¿Y ahora sí me vas a decir qué te pasa?"
+    n "¿Me vas a decir de una vez qué te pasa?"
 
 # game/game_script_b3.rpy:157
 translate spanish game_script_b3_a9c65573:
 
     # n "Well, screaming bloody murder in your sleep, and staring out the window like a madman at 5 in the morning?"
-    n "¿Para estar gritando como si te estuvieran matando en sueños y mirando por la ventana como un loco a las cinco de la mañana?"
+    n "¿Qué te lleva a gritar como si te estuvieran matando en sueños y a mirar por la ventana como un loco a las cinco de la mañana?"
 
 # game/game_script_b3.rpy:159
 translate spanish game_script_b3_6f193734:
@@ -844,7 +844,7 @@ translate spanish game_script_b3_954e5ced:
 translate spanish game_script_b3_9a358393:
 
     # "Because he knows where you live, and it’s only a matter of time before he does a roll call."
-    "Porque sabe dónde vives y es solo cuestión de tiempo que venga a pasar lista."
+    "Porque sabe dónde vives y es solo cuestión de tiempo que se presente aquí a comprobar si estoy."
 
 # game/game_script_b3.rpy:325
 translate spanish game_script_b3_df52a259:
@@ -964,7 +964,7 @@ translate spanish game_script_b3_c7425139:
 translate spanish game_script_b3_fe105797:
 
     # "Add in the fact that the last time I saw them, they wanted absolutely nothing to do with me, Mum {i}or{/i} Dad, and..."
-    "Y eso que la última vez que los vi no querían saber nada de mí, de mamá ni de papá, y..."
+    "Y encima, la última vez que los vi no querían saber nada de mí, de mamá ni de papá, y..."
 
 # game/game_script_b3.rpy:371
 translate spanish game_script_b3_2fe1bf98:

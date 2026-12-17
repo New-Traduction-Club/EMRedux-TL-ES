@@ -92,7 +92,7 @@ translate spanish game_script_b1_4461f753:
 translate spanish game_script_b1_c63d5e17:
 
     # "We're both just as intimidated of each other."
-    "Los dos estamos igual de intimidados el uno con el otro."
+    "A los dos nos intimida el otro por igual."
 
 # game/game_script_b1.rpy:1402
 translate spanish game_script_b1_5a51ad87:
@@ -884,7 +884,7 @@ translate spanish game_script_b1_0c503785:
 translate spanish game_script_b1_8c4a0e2c:
 
     # y "And as you said, I'm really not in the mood for large crowds.{w} Especially right now."
-    y "Y, como has dicho, no me gustan las multitudes.{w} Sobre todo ahora."
+    y "Y, como has dicho, no me apetece estar entre mucha gente.{w} Sobre todo ahora."
 
 # game/game_script_b1.rpy:1647
 translate spanish game_script_b1_8da31f7c:

@@ -188,7 +188,7 @@ translate spanish game_script_act3_7bc7f6f2:
 translate spanish game_script_act3_573e9ef9:
 
     # mc "Either we wait it out until you turn eighteen, you try your best to travel 400 or so miles to get to your mum’s family, or..."
-    mc "O aguantamos hasta que cumplas los dieciocho, te haces 640 kilómetros hasta casa de la familia de tu madre, o..."
+    mc "O aguantamos hasta que cumplas los dieciocho, o te haces 640 kilómetros hasta casa de la familia de tu madre, o..."
 
 # game/game_script_act3.rpy:2515
 translate spanish game_script_act3_3f739ce1:
@@ -410,7 +410,7 @@ translate spanish game_script_act3_be93c990:
 translate spanish game_script_act3_3d64a724:
 
     # mc "There’s a charger cable down the back of the TV, somewhere."
-    mc "Hay un cable para cargar detrás de la tele, por algún sitio."
+    mc "Hay un cable de carga detrás de la tele, por algún sitio."
 
 # game/game_script_act3.rpy:2583
 translate spanish game_script_act3_3e8a7285:
@@ -776,7 +776,7 @@ translate spanish game_script_act3_04536883:
 translate spanish game_script_act3_0c841c95:
 
     # n "Err, looks like the first big chapter assessment."
-    n "Eh... parece que es la primera evaluación importante del tema."
+    n "Eh... parece que es la primera tarea importante del tema."
 
 # game/game_script_act3.rpy:2760
 translate spanish game_script_act3_c398e850:
@@ -800,7 +800,7 @@ translate spanish game_script_act3_f8179ace:
 translate spanish game_script_act3_c48d926f:
 
     # "And a hell of a lot less terrifying than what’s been running through my head all day."
-    "Y mucho menos da miedo que todo lo que me ha rondado la cabeza hoy."
+    "Y da mucho menos miedo que todo lo que me ha rondado la cabeza hoy."
 
 # game/game_script_act3.rpy:2776
 translate spanish game_script_act3_532ace41:
@@ -896,7 +896,7 @@ translate spanish game_script_act3_c1c815b0:
 translate spanish game_script_act3_f6debe42:
 
     # n b1d e1b mg "Anyway, the assessment, sorry."
-    n b1d e1b mg "Bueno, la evaluación, perdona."
+    n b1d e1b mg "Bueno, la tarea, perdona."
 
 # game/game_script_act3.rpy:2804
 translate spanish game_script_act3_35eaecd1:
@@ -1064,7 +1064,7 @@ translate spanish game_script_act3_7dc3561f:
 translate spanish game_script_act3_fb48db7c:
 
     # n mg "She doesn’t know your schedule all that well...and I’d only ever mentioned history to her in passing."
-    n mg "No conoce bien tu horario..., y yo solo le había hablado de historia de pasada."
+    n mg "No conoce bien tu horario... y yo solo le había hablado de historia de pasada."
 
 # game/game_script_act3.rpy:2861
 translate spanish game_script_act3_8c4de3aa:
@@ -1322,7 +1322,7 @@ translate spanish game_script_act3_e45cd792:
 translate spanish game_script_act3_112baa2a:
 
     # "Without a real distraction from her math assignment, Natsuki begins mindlessly channel-surfing."
-    "Como las mates ya no la distraen, Natsuki se pone a hacer zapping sin pensar."
+    "Sin nada que la distraiga de la ficha de mates, Natsuki se pone a hacer zapping sin pensar."
 
 # game/game_script_act3.rpy:2943
 translate spanish game_script_act3_ccd5b8a9:
@@ -1850,7 +1850,7 @@ translate spanish game_script_act3_84752a32:
 translate spanish game_script_act3_3e56e17c:
 
     # mc "She's either not awake yet, or on one of her early-morning walks."
-    mc "O aún no se ha despertado o está dando uno de sus paseos de primera hora."
+    mc "O aún no se ha despertado o está dando uno de sus paseos mañaneros."
 
 # game/game_script_act3.rpy:3148
 translate spanish game_script_act3_932650e6:
@@ -1862,7 +1862,7 @@ translate spanish game_script_act3_932650e6:
 translate spanish game_script_act3_62fe7ab4:
 
     # mc "Meanwhile, I’m gonna make some toast."
-    mc "Voy a hacer tostadas mientras."
+    mc "Mientras tanto, voy a hacer unas tostadas."
 
 # game/game_script_act3.rpy:3151
 translate spanish game_script_act3_5a37eeab:
@@ -1964,7 +1964,7 @@ translate spanish game_script_act3_719f7936:
 translate spanish game_script_act3_950a70d5:
 
     # "Both are dead ends."
-    "Ninguna de las dos sirve."
+    "Ninguno de los dos sirve."
 
 # game/game_script_act3.rpy:3183
 translate spanish game_script_act3_8f21254a:

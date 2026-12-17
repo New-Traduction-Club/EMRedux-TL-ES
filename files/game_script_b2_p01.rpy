@@ -1246,7 +1246,7 @@ translate spanish game_script_b2_85503a8c:
 translate spanish game_script_b2_60ccb89f:
 
     # extend "a-and a relaxant!"
-    extend " ¡y-y además relaja!"
+    extend " ¡Y-y además relaja!"
 
 # game/game_script_b2.rpy:400
 translate spanish game_script_b2_5fe4f4bf:
@@ -1426,7 +1426,7 @@ translate spanish game_script_b2_e0d862c9:
 translate spanish game_script_b2_8efe3ef3:
 
     # "I forgot about her...{w=0.5}{i}impairments{/i}."
-    "Se me habían olvidado sus...{w=0.5} impedimentos."
+    "Se me habían olvidado sus...{w=0.5} dificultades."
 
 # game/game_script_b2.rpy:453
 translate spanish game_script_b2_80f890f7:
@@ -1612,13 +1612,13 @@ translate spanish game_script_b2_e6ebb9d6:
 translate spanish game_script_b2_f64a77fd:
 
     # s "I think it was a clever subway to get me back to the club."
-    s "Creo que ha sido un astuto 'subway' para traerme de vuelta al club."
+    s "Creo que ha sido un astuto 'desenlace' para traerme de vuelta al club."
 
 # game/game_script_b2.rpy:505
 translate spanish game_script_b2_61881d5e:
 
     # y b1c e4a mi "...Sayori, it's {i}segue{/i}."
-    y b1c e4a mi "Sayori, se dice 'segue'."
+    y b1c e4a mi "Sayori, se dice 'enlace'."
 
 # game/game_script_b2.rpy:507
 translate spanish game_script_b2_ebaad6b7:
@@ -1684,7 +1684,7 @@ translate spanish game_script_b2_51721501:
 translate spanish game_script_b2_8af8e5c5:
 
     # "[player] looks as great as he usually does, but Natsuki..."
-    "[player] está tan bien como siempre, pero Natsuki..."
+    "[player] está tan guapo como siempre, pero Natsuki..."
 
 # game/game_script_b2.rpy:544
 translate spanish game_script_b2_9b8b878e:
@@ -1744,7 +1744,7 @@ translate spanish game_script_b2_7f45011a:
 translate spanish game_script_b2_df2399ee:
 
     # "{i}Wizard of the arcane junk food{/i}."
-    "Maga de la comida basura arcana."
+    "Maga arcana de la comida basura."
 
 # game/game_script_b2.rpy:565
 translate spanish game_script_b2_94528f35:

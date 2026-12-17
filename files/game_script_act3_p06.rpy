@@ -2,7 +2,7 @@
 translate spanish temp_label_90fab249:
 
     # m "I think I have something up my sleeve that I think you guys would {i}love{/i}!"
-    m "Tengo una en la manga que os va a encantar."
+    m "Tengo un as en la manga: una que os va a encantar."
 
 # game/game_script_act3.rpy:4156
 translate spanish temp_label_0900e556:
@@ -26,7 +26,7 @@ translate spanish temp_label_7b5c2e77:
 translate spanish temp_label_a449c555:
 
     # m e4b mb lpoint "Alright, I’ve got our movie!"
-    m e4b mb lpoint "¡Ya tengo película!"
+    m e4b mb lpoint "¡Ya tengo la película!"
 
 # game/game_script_act3.rpy:4171
 translate spanish temp_label_0be84b22:
@@ -68,7 +68,7 @@ translate spanish temp_label_b68d066d:
 translate spanish temp_label_25e19d54:
 
     # m b1b ma rhip "Anticipation is everything, [player]."
-    m b1b ma rhip "La espera es lo mejor, [player]."
+    m b1b ma rhip "La expectación lo es todo, [player]."
 
 # game/game_script_act3.rpy:4193
 translate spanish temp_label_80c88673:
@@ -134,7 +134,7 @@ translate spanish temp_label_a0241f40:
 translate spanish temp_label_3cd31024:
 
     # n b1b mb "You suffered through my ’garbage’ film taste without any trauma, so I’m sure you can suffer through hers."
-    n b1b mb "Sobreviviste a mis películas 'basura', así que sobrevivirás a las suyas."
+    n b1b mb "Sobreviviste a mi gusto 'basura' en películas, así que sobrevivirás al suyo."
 
 # game/game_script_act3.rpy:4220
 translate spanish temp_label_cc59fdae:
@@ -218,7 +218,7 @@ translate spanish temp_label_f5f45389:
 translate spanish temp_label_527d4ec9:
 
     # "A lone ceiling fan spins above."
-    "Un ventilador de techo gira sobre ellos."
+    "Un ventilador gira en el techo."
 
 # game/game_script_act3.rpy:4261
 translate spanish temp_label_df0b23f1:
@@ -746,7 +746,7 @@ translate spanish temp_label_8ee8b95d:
 translate spanish temp_label_ea5ae6e5:
 
     # n n2 lhip mi e1b b1d "Monika, if your therapy session is over, could ya put the film back on?"
-    n n2 lhip mi e1b b1d "Monika, si ya ha acabado la terapia, ¿pones la película otra vez?"
+    n n2 lhip mi e1b b1d "Monika, si ya ha acabado la sesión de terapia, ¿pones la película otra vez?"
 
 # game/game_script_act3.rpy:4524
 translate spanish temp_label_3b0779ca:
@@ -998,7 +998,7 @@ translate spanish temp_label_14ce5997:
 translate spanish temp_label_59d13a29:
 
     # mc "It {i}is{/i} next door..."
-    mc "Está aquí al lado..."
+    mc "Está justo al lado de mi casa..."
 
 # game/game_script_act3.rpy:4607
 translate spanish temp_label_f564a543:
@@ -1214,7 +1214,7 @@ translate spanish temp_label_3f739ce1:
 translate spanish temp_label_f9328827:
 
     # mc "One, she got the call in here."
-    mc "Uno: la han llamado aquí dentro."
+    mc "Uno: la llamada le ha entrado aquí, delante de mí."
 
 # game/game_script_act3.rpy:4674
 translate spanish temp_label_0f5439ba:
@@ -1448,7 +1448,7 @@ translate spanish temp_label_5b94e62f:
 translate spanish temp_label_4573a29b:
 
     # "Right where I be--{nw}"
-    "Justo donde tengo que es...{nw}"
+    "Justo donde tengo que est...{nw}"
 
 # game/game_script_act3.rpy:4765
 translate spanish temp_label_3bc2fa5d:
@@ -1502,7 +1502,7 @@ translate spanish temp_label_cde26d9f:
 translate spanish temp_label_6c9bf46d:
 
     # s_phone "Y-your front door’s wide open!"
-    s_phone "¡T-Tu puerta principal está abierta de par en par!"
+    s_phone "¡T-Tu puerta de entrada está abierta de par en par!"
 
 # game/game_script_act3.rpy:4782
 translate spanish temp_label_b5c3d58b:

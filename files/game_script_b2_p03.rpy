@@ -26,7 +26,7 @@ translate spanish game_script_b2_733af75c:
 translate spanish game_script_b2_d6756593:
 
     # "We've nothing but the muted sounds of the fountain and city outside."
-    "Solo se oye la fuente y la ciudad, ahí fuera."
+    "Solo se oyen la fuente y la ciudad, ahí fuera."
 
 # game/game_script_b2.rpy:1359
 translate spanish game_script_b2_0b892d79:
@@ -386,7 +386,7 @@ translate spanish game_script_b2_e5f66889:
 translate spanish game_script_b2_47ca6253:
 
     # s "Yuri, if my {i}best friends{/i} are just going to treat me like a four-year-old, I'd rather have strangled to death in my damn room."
-    s "Yuri, si mis mejores amigas van a tratarme como a una niña de cuatro años, preferiría haber muerto ahorcada en mi habitación."
+    s "Yuri, si mis mejores amigos van a tratarme como a una niña de cuatro años, preferiría haber muerto ahorcada en mi habitación."
 
 # game/game_script_b2.rpy:1455
 translate spanish game_script_b2_f3f84f4d:
@@ -980,7 +980,7 @@ translate spanish game_script_b2_b5d5ba8a:
 translate spanish game_script_b2_3e3d46e1:
 
     # y rup b1a e4a mb "No need."
-    y rup b1a e4a mb "No hace falta."
+    y rup b1a e4a mb "No hay de qué."
 
 # game/game_script_b2.rpy:1589
 translate spanish game_script_b2_7f82dacc:
@@ -1670,7 +1670,7 @@ translate spanish game_script_b2_0867b57a:
 translate spanish game_script_b2_a03338fa:
 
     # s "You won't be too..., uh, 'drained' for tomorrow, will you?"
-    s "No te habré dejado demasiado... eh, 'agotada' para mañana, ¿verdad?"
+    s "No estarás demasiado... eh, 'agotada' mañana, ¿verdad?"
 
 # game/game_script_b2.rpy:1779
 translate spanish game_script_b2_4b363496:
@@ -1820,7 +1820,7 @@ translate spanish game_script_b2_91963398:
 translate spanish game_script_b2_1b9fd91c:
 
     # "I can see them through his front window, talking to each other."
-    "Los veo a través de su ventana delantera, hablando entre ellos."
+    "Los veo a través de la ventana que da a la calle, hablando entre ellos."
 
 # game/game_script_b2.rpy:1833
 translate spanish game_script_b2_80bdeea1:

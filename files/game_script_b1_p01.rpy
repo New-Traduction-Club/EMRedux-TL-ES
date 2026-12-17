@@ -532,7 +532,7 @@ translate spanish game_script_b1_7df94504:
 translate spanish game_script_b1_d4825414:
 
     # y "I didn't want anybody to see them. I still don't."
-    y "No quería que nadie los viera. Y sigo sin querer."
+    y "No quería que nadie viera los cortes. Y sigo sin querer."
 
 # game/game_script_b1.rpy:176
 translate spanish game_script_b1_bbe2bfce:
@@ -844,7 +844,7 @@ translate spanish game_script_b1_9ec21d63:
 translate spanish game_script_b1_cac93fce:
 
     # y "I'll be there for you."
-    y "Estaré ahí para ti."
+    y "Estaré a tu lado."
 
 # game/game_script_b1.rpy:252
 translate spanish game_script_b1_7826c119:
@@ -1078,7 +1078,7 @@ translate spanish game_script_b1_42d07f6f:
 translate spanish game_script_b1_88d2e66b:
 
     # s "I still appreciate that letter you sent me, though!"
-    s "¡Aunque sigo muy agradecida por aquella carta!"
+    s "¡Aunque te agradezco mucho aquella carta!"
 
 # game/game_script_b1.rpy:323
 translate spanish game_script_b1_b34ab636:
@@ -1636,7 +1636,7 @@ translate spanish game_script_b1_6871df77:
 translate spanish game_script_b1_fc100711:
 
     # "Should I be up there?"
-    "¿Debería estar allí con ellas?"
+    "¿Debería estar allí con ellos?"
 
 # game/game_script_b1.rpy:547
 translate spanish game_script_b1_336d6b76:

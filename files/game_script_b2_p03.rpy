@@ -668,7 +668,7 @@ translate spanish game_script_b2_e87fe17f:
 translate spanish game_script_b2_38aa81a3:
 
     # s "About how she wanted to confess to him after the festival."
-    s "Me dijo que quería declararse a él después del festival."
+    s "Me dijo que quería declarársele después del festival."
 
 # game/game_script_b2.rpy:1522
 translate spanish game_script_b2_b3ae8a50:
@@ -824,7 +824,7 @@ translate spanish game_script_b2_ae8dbf4a:
 translate spanish game_script_b2_9fdbc4f7:
 
     # "I feel like I just confessed to him all over again."
-    "Siento como si acabara de declararme a él otra vez."
+    "Siento como si acabara de decirle lo que siento otra vez."
 
 # game/game_script_b2.rpy:1556
 translate spanish game_script_b2_96b7e51f:
@@ -1148,7 +1148,7 @@ translate spanish game_script_b2_820b7d25:
 translate spanish game_script_b2_c367660f:
 
     # y e1a "In fact, perhaps she views it as her fault in the first place."
-    y e1a "De hecho, quizá ella misma lo vea como culpa suya en primer lugar."
+    y e1a "De hecho, quizá ella misma crea que la culpa fue suya desde el principio."
 
 # game/game_script_b2.rpy:1625
 translate spanish game_script_b2_18fcd8a5:
@@ -1292,7 +1292,7 @@ translate spanish game_script_b2_c2b56b12:
 translate spanish game_script_b2_8ff41160:
 
     # s "He's a lovable moron, isn't he?"
-    s "Es un tonto adorable, ¿verdad?"
+    s "Es un idiota adorable, ¿verdad?"
 
 # game/game_script_b2.rpy:1670
 translate spanish game_script_b2_bffc53f4:
@@ -1490,7 +1490,7 @@ translate spanish game_script_b2_881b2a5d:
 translate spanish game_script_b2_473216d2:
 
     # "Having plans with friends again gives me something to look forward to."
-    "Volver a tener planes con amigos me da algo que esperar con ganas."
+    "Me hace ilusión volver a tener planes con amigos."
 
 # game/game_script_b2.rpy:1723
 translate spanish game_script_b2_4b076ceb:

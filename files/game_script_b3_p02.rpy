@@ -980,7 +980,7 @@ translate spanish test_27d8a32d:
 translate spanish test_fb7bfe31:
 
     # "This may be easier to sell to her than I thought."
-    "Igual convencerla sea más fácil de lo que pensaba."
+    "Igual convencerla es más fácil de lo que pensaba."
 
 # game/game_script_b3.rpy:1098
 translate spanish test_1a049939:
@@ -1964,7 +1964,7 @@ translate spanish test_0d3074ca:
 translate spanish test_4bb6ba3c:
 
     # n "Crap, I dunno..."
-    n "No sé..."
+    n "Mierda, no sé..."
 
 # game/game_script_b3.rpy:1424
 translate spanish test_dc394122:

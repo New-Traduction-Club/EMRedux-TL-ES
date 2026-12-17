@@ -920,7 +920,7 @@ translate spanish temp_label_ac11d94e:
 translate spanish temp_label_f64a697a:
 
     # m_phone "And I can't be sure that you will be invited back for the next one."
-    m_phone "Y no puedo garantizar que se te invite a la siguiente."
+    m_phone "Y no te puedo asegurar que te invitemos a la siguiente."
 
 # game/game_script_act3.rpy:6147
 translate spanish temp_label_4f7d6b83:
@@ -992,7 +992,7 @@ translate spanish temp_label_9f5074bf:
 translate spanish temp_label_4e1c8fb5:
 
     # mc_phone "I was just so stressed out, and I-I dunno, I just...blew up."
-    mc_phone "Estaba estresadísimo y, n-no sé, exploté sin más."
+    mc_phone "Estaba estresadísimo y, n-no sé, exploté."
 
 # game/game_script_act3.rpy:6165
 translate spanish temp_label_20b17a1a:
@@ -1010,7 +1010,7 @@ translate spanish temp_label_f74aac54:
 translate spanish temp_label_093f1782:
 
     # mc_phone "And I already figured the club wouldn’t want me back. Not after something like that."
-    mc_phone "Y ya contaba con que el club no me querría de vuelta. No después de algo así."
+    mc_phone "Y ya contaba con que el club no querría que volviera. No después de algo así."
 
 # game/game_script_act3.rpy:6168
 translate spanish temp_label_465d3e18:
@@ -1202,7 +1202,7 @@ translate spanish temp_label_5dece74d:
 translate spanish temp_label_15878fba:
 
     # m_phone "I feel like...like nobody wants me around anymore."
-    m_phone "Siento que... que ya nadie quiere tenerme cerca."
+    m_phone "Siento que... que ya nadie quiere estar conmigo."
 
 # game/game_script_act3.rpy:6224
 translate spanish temp_label_4793f72c:
@@ -1358,7 +1358,7 @@ translate spanish temp_label_c43c012e:
 translate spanish temp_label_5a397c90:
 
     # mc_phone "Look, I just...{w}I don’t know {i}how{/i} I’m supposed to be okay."
-    mc_phone "Mira, es que...{w} no sé cómo se supone que tengo que estar bien."
+    mc_phone "Mira, es que...{w} no sé cómo voy a estar bien."
 
 # game/game_script_act3.rpy:6261
 translate spanish temp_label_224a6202:
@@ -1400,7 +1400,7 @@ translate spanish temp_label_f325f292:
 translate spanish temp_label_42ea26f4:
 
     # mc_phone "Natsuki...said I needed help. Like, mental help."
-    mc_phone "Natsuki... dijo que necesitaba ayuda. De la psicológica, vaya."
+    mc_phone "Natsuki... dijo que necesitaba ayuda. Ayuda psicológica, vaya."
 
 # game/game_script_act3.rpy:6274
 translate spanish temp_label_7f5915dc:
@@ -1550,7 +1550,7 @@ translate spanish temp_label_e0067c0f:
 translate spanish temp_label_0ed5ad75:
 
     # mc_phone "This is what I get, I suppose."
-    mc_phone "Me lo merezco, supongo."
+    mc_phone "Es lo que me toca, supongo."
 
 # game/game_script_act3.rpy:6306
 translate spanish temp_label_32606b0b:

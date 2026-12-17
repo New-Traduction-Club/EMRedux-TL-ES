@@ -688,7 +688,7 @@ translate spanish game_script_b2_c1f4c134:
 translate spanish game_script_b2_b90f9b42:
 
     # s "Waiting? {w=0.3}For how long? {w=0.3}How did I not see you?"
-    s "¿Esperándome? {w=0.3}¿Cuánto tiempo? {w=0.3}¿Cómo no te he visto?"
+    s "¿Esperándome? {w=0.3}¿Desde cuándo? {w=0.3}¿Cómo no te he visto?"
 
 # game/game_script_b2.rpy:242
 translate spanish game_script_b2_ff9c3098:
@@ -826,7 +826,7 @@ translate spanish game_script_b2_767c3d4f:
 translate spanish game_script_b2_737fb9ad:
 
     # y e1a mb "...Shall we, uhm..."
-    y e1a mb "¿Vamos, eh...?"
+    y e1a mb "¿Vamos...?"
 
 # game/game_script_b2.rpy:290
 translate spanish game_script_b2_982dba6f:
@@ -940,7 +940,7 @@ translate spanish game_script_b2_c658697e:
 translate spanish game_script_b2_a0c8cb04:
 
     # s "I haven't been feeling very hungry lately."
-    s "Últimamente no he tenido mucha hambre."
+    s "Últimamente no tengo mucha hambre."
 
 # game/game_script_b2.rpy:319
 translate spanish game_script_b2_0a8866e3:
@@ -1108,7 +1108,7 @@ translate spanish game_script_b2_9e6d245c:
 translate spanish game_script_b2_c7b39ace:
 
     # s "I...thank you, Yuri."
-    s "Yo... gracias, Yuri."
+    s "Gracias, Yuri, de verdad."
 
 # game/game_script_b2.rpy:358
 translate spanish game_script_b2_de4cd5ab:
@@ -1204,7 +1204,7 @@ translate spanish game_script_b2_4271daed:
 translate spanish game_script_b2_a116b7fc:
 
     # y b1c e1a mb "On par with Natsuki, do you think?"
-    y b1c e1a mb "¿Crees que está a la altura de las de Natsuki?"
+    y b1c e1a mb "¿Crees que está a la altura de lo que hace Natsuki?"
 
 # game/game_script_b2.rpy:388
 translate spanish game_script_b2_8c8c5139:
@@ -1246,7 +1246,7 @@ translate spanish game_script_b2_85503a8c:
 translate spanish game_script_b2_60ccb89f:
 
     # extend "a-and a relaxant!"
-    extend " ¡Y-y además relaja!"
+    extend " ¡Y-Y además relaja!"
 
 # game/game_script_b2.rpy:400
 translate spanish game_script_b2_5fe4f4bf:
@@ -1264,7 +1264,7 @@ translate spanish game_script_b2_7b62cb8b:
 translate spanish game_script_b2_4ecaa647:
 
     # y e1d mb "Even I can’t deny that Natsuki's baking skills are...admittedly incomparable."
-    y e1d mb "Ni yo puedo negar que las dotes de repostería de Natsuki son... hay que reconocerlo, incomparables."
+    y e1d mb "Ni yo puedo negar que lo que hace Natsuki no tiene comparación."
 
 # game/game_script_b2.rpy:405
 translate spanish game_script_b2_9f9e7544:
@@ -1294,7 +1294,7 @@ translate spanish game_script_b2_bf4c79c0:
 translate spanish game_script_b2_6d6ec630:
 
     # s "You want to tell me the {i}real{/i} reason why we're here by the vending machines instead of at the club?"
-    s "¿Me vas a decir de verdad por qué estamos aquí, junto a las máquinas expendedoras, en vez de en el club?"
+    s "¿Me vas a decir la verdad? ¿Por qué estamos aquí, junto a las máquinas expendedoras, en vez de en el club?"
 
 # game/game_script_b2.rpy:414
 translate spanish game_script_b2_9f719d9d:
@@ -1360,7 +1360,7 @@ translate spanish game_script_b2_b7a50393:
 translate spanish game_script_b2_464f578f:
 
     # y e1a mi "I...probably shouldn’t have kept it a secret in the first place, but...{w=-0.5}I did give my word."
-    y e1a mi "Yo... probablemente no debería haberlo mantenido en secreto, pero...{w=-0.5} di mi palabra."
+    y e1a mi "Probablemente no debería habértelo ocultado, pero...{w=-0.5} se lo prometí."
 
 # game/game_script_b2.rpy:432
 translate spanish game_script_b2_68799444:
@@ -1378,7 +1378,7 @@ translate spanish game_script_b2_1d3eb177:
 translate spanish game_script_b2_b62e3ea8:
 
     # y mb "So...maybe it’s best I just show you...?"
-    y mb "Así que... ¿quizá sea mejor que te lo enseñe...?"
+    y mb "Así que... ¿mejor te lo enseño...?"
 
 # game/game_script_b2.rpy:437
 translate spanish game_script_b2_7bf444af:
@@ -1570,7 +1570,7 @@ translate spanish game_script_b2_cd564462:
 translate spanish game_script_b2_e6077970:
 
     # y b1e e4a mi "Still, Sayori...there isn't a birthday to---"
-    y b1e e4a mi "Aun así, Sayori... no hay ningún cumpleaños que..."
+    y b1e e4a mi "Aun así, Sayori... no es el cumpleaños de nadie..."
 
 # game/game_script_b2.rpy:493
 translate spanish game_script_b2_ef930878:
@@ -1678,7 +1678,7 @@ translate spanish game_script_b2_6664cc48:
 translate spanish game_script_b2_51721501:
 
     # "Yuri heads over to some desks that have been pushed together, where [player] and Natsuki sit."
-    "Yuri se dirige a unas mesas que han juntado, donde están sentados [player] y Natsuki."
+    "Yuri se dirige a unos pupitres que han juntado, donde están sentados [player] y Natsuki."
 
 # game/game_script_b2.rpy:543
 translate spanish game_script_b2_8af8e5c5:

@@ -1496,7 +1496,7 @@ translate spanish game_script_act3_19723aea:
 translate spanish game_script_act3_ca3b1e05:
 
     # extend "and when the hell were you planning on telling me?!"
-    extend " ¿y cuándo coño pensabas decírmelo?!"
+    extend " ¡¿y cuándo coño pensabas decírmelo?!"
 
 # game/game_script_act3.rpy:2274
 translate spanish game_script_act3_c133e7b3:
@@ -1832,7 +1832,7 @@ translate spanish game_script_act3_58fcd640:
 translate spanish game_script_act3_31f22ddf:
 
     # n "Oh, fuck you, [player]!"
-    n "¡Que te den, [player]!"
+    n "¡Vete a la mierda, [player]!"
 
 # game/game_script_act3.rpy:2378
 translate spanish game_script_act3_2b35b6fe:
@@ -1904,7 +1904,7 @@ translate spanish game_script_act3_26a0bcaf:
 translate spanish game_script_act3_5c0c9f6f:
 
     # n "I{w=0.5} {nw}"
-    n "No{w=0.5} {nw}"
+    n "¡No{w=0.5} {nw}"
 
 # game/game_script_act3.rpy:2407
 translate spanish game_script_act3_cf271be9:

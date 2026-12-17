@@ -2,7 +2,7 @@
 translate spanish game_script_b1_c4a5c3c9:
 
     # y "I...take it you're enjoying the walk?"
-    y "Estás disfrutando del paseo, ¿no?"
+    y "E-Estás disfrutando del paseo, ¿no?"
 
 # game/game_script_b1.rpy:1370
 translate spanish game_script_b1_eb53f4ae:
@@ -44,7 +44,7 @@ translate spanish game_script_b1_5e269a53:
 translate spanish game_script_b1_01726925:
 
     # y "Did you not think it was going to be nice?"
-    y "¿No creías que fuera a estar bien?"
+    y "¿Pensabas que no te iba a gustar?"
 
 # game/game_script_b1.rpy:1383
 translate spanish game_script_b1_766fbcc4:
@@ -62,7 +62,7 @@ translate spanish game_script_b1_cba18100:
 translate spanish game_script_b1_b09699a9:
 
     # mc "Well, I mean yes."
-    mc "Bueno, sí. Eso quería decir."
+    mc "Bueno, quiero decir que sí."
 
 # game/game_script_b1.rpy:1393
 translate spanish game_script_b1_959e67ea:
@@ -278,7 +278,7 @@ translate spanish game_script_b1_62b092b5:
 translate spanish game_script_b1_244796d9:
 
     # mc "She seems to just lighten up everything wherever she goes."
-    mc "Es como si iluminara todo allá donde va."
+    mc "Es como si iluminara todo por donde pasa."
 
 # game/game_script_b1.rpy:1465
 translate spanish game_script_b1_6e552f2b:
@@ -620,7 +620,7 @@ translate spanish game_script_b1_527c6003:
 translate spanish game_script_b1_1bcb410c:
 
     # y "I...am not sure if that's a healthy approach, [player]."
-    y "No estoy segura de que eso sea sano, [player]."
+    y "No estoy segura de que esa sea la mejor forma de llevarlo, [player]."
 
 # game/game_script_b1.rpy:1569
 translate spanish game_script_b1_6dfc141d:
@@ -650,7 +650,7 @@ translate spanish game_script_b1_e1665b45:
 translate spanish game_script_b1_3fb961d4:
 
     # y "I was just worried about her when she almost collapsed into her chair back in the club."
-    y "Solo estaba preocupada porque antes casi se desploma en la silla, en el club."
+    y "Solo estaba preocupada porque antes, en el club, casi se desplomó en la silla."
 
 # game/game_script_b1.rpy:1576
 translate spanish game_script_b1_cb12117e:
@@ -722,7 +722,7 @@ translate spanish game_script_b1_b4f68d86:
 translate spanish game_script_b1_8ccccb0e:
 
     # mc b1f mh rdown "Firstly, nonsense. You are a great listener."
-    mc b1f mh rdown "Primero: tonterías. Se te da muy bien escuchar."
+    mc b1f mh rdown "Para empezar, nada de tonterías. Se te da muy bien escuchar."
 
 # game/game_script_b1.rpy:1592
 translate spanish game_script_b1_777c3c56:
@@ -830,13 +830,13 @@ translate spanish game_script_b1_27cc6b39:
 translate spanish game_script_b1_356e9183:
 
     # mc e4b mb "It's just a joke,{w=0.8}{nw}{done} haha."
-    mc e4b mb "Es solo una broma,{w=0.8}{nw}{done} ja, ja."
+    mc e4b mb "Era broma,{w=0.8}{nw}{done} ja, ja."
 
 # game/game_script_b1.rpy:1627
 translate spanish game_script_b1_08b1a520:
 
     # mc ldown "It's just a joke,{fast} haha."
-    mc ldown "Es solo una broma,{fast} ja, ja."
+    mc ldown "Era broma,{fast} ja, ja."
 
 # game/game_script_b1.rpy:1628
 translate spanish game_script_b1_014ef3b1:
@@ -854,13 +854,13 @@ translate spanish game_script_b1_a6afb089:
 translate spanish game_script_b1_f3d2dc19:
 
     # "In which case, I see his house creeping into view."
-    "Entonces aquella de allí debe de ser su casa."
+    "Entonces aquella de allí debe de ser la de [player]."
 
 # game/game_script_b1.rpy:1640
 translate spanish game_script_b1_8a083324:
 
     # y "Thanks for suggesting the alternate route today."
-    y "Gracias por proponer venir por el otro camino hoy."
+    y "Gracias por proponer lo de venir por el otro camino."
 
 # game/game_script_b1.rpy:1641
 translate spanish game_script_b1_786c5db9:
@@ -878,7 +878,7 @@ translate spanish game_script_b1_076489e0:
 translate spanish game_script_b1_0c503785:
 
     # y "I think it really cleared my mind."
-    y "Me ha despejado mucho la cabeza, creo."
+    y "Creo que me ha despejado mucho la cabeza."
 
 # game/game_script_b1.rpy:1645
 translate spanish game_script_b1_8c4a0e2c:
@@ -1022,7 +1022,7 @@ translate spanish game_script_b1_f6e96d46:
 translate spanish game_script_b1_6590a13c:
 
     # mc "That’s all I really want to say right now."
-    mc "Eso es todo lo que quiero decir por ahora."
+    mc "No quiero decir nada más por ahora."
 
 # game/game_script_b1.rpy:1683
 translate spanish game_script_b1_4af5053a_1:
@@ -1286,7 +1286,7 @@ translate spanish game_script_b1_9de85d64:
 translate spanish game_script_b1_31240f41:
 
     # y "I-I'm..."
-    y "E-Estoy aquí..."
+    y "E-Estoy..."
 
 # game/game_script_b1.rpy:1748
 translate spanish game_script_b1_1fcb36b6:
@@ -1394,7 +1394,7 @@ translate spanish game_script_b1_5a8d491c:
 translate spanish game_script_b1_65bf4a3d:
 
     # y "T-today, I mean."
-    y "P-Por hoy, quiero decir."
+    y "P-Por lo de hoy."
 
 # game/game_script_b1.rpy:1778
 translate spanish game_script_b1_082335cd:
@@ -1406,7 +1406,7 @@ translate spanish game_script_b1_082335cd:
 translate spanish game_script_b1_398721e2:
 
     # y "It's getting late."
-    y "Ya es tarde."
+    y "Se está haciendo tarde."
 
 # game/game_script_b1.rpy:1782
 translate spanish game_script_b1_19f99473:

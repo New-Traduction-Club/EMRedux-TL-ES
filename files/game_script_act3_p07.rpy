@@ -86,7 +86,7 @@ translate spanish temp_label_a1b41e89:
 translate spanish temp_label_0252c2ee:
 
     # mc "But this is it! There is no other option!"
-    mc "¡Pero esto ya pasa de la raya! ¡No hay otra opción!"
+    mc "¡Pero ya está! ¡No hay otra opción!"
 
 # game/game_script_act3.rpy:5036
 translate spanish temp_label_45f6ef89:
@@ -548,13 +548,13 @@ translate spanish temp_label_c1b3b1d0:
 translate spanish temp_label_a9525067:
 
     # n "Trust you to do {b}one{/b} thing."
-    n "Para una sola cosa."
+    n "Confiar en ti para una sola cosa."
 
 # game/game_script_act3.rpy:5258
 translate spanish temp_label_cccc36f6:
 
     # n "How many times did I tell you about the police?"
-    n "¿Cuántas veces te hablé de la policía?"
+    n "¿Cuántas veces te dije que nada de policía?"
 
 # game/game_script_act3.rpy:5260
 translate spanish temp_label_c9412dee:
@@ -860,7 +860,7 @@ translate spanish temp_label_9e790b27:
 translate spanish temp_label_b5b6e98f:
 
     # n "You just went out...a-and told them."
-    n "Fuiste y s-se lo contaste, sin más."
+    n "Fuiste y s-se lo contaste."
 
 # game/game_script_act3.rpy:5374
 translate spanish temp_label_bb2cf764_2:
@@ -920,7 +920,7 @@ translate spanish temp_label_2f47f783:
 translate spanish temp_label_ce8ebb90:
 
     # n "Did you even think about how that would affect me?!"
-    n "¡¿Llegaste siquiera a pensar en cómo me afectaría a mí?!"
+    n "¡¿Pensaste siquiera en cómo me afectaría a mí?!"
 
 # game/game_script_act3.rpy:5394
 translate spanish temp_label_dfac3167:
@@ -1316,7 +1316,7 @@ translate spanish temp_label_cf1adef2_2:
 translate spanish temp_label_7fb20cbd:
 
     # mc "I’m not ready to go back home yet."
-    mc "Aún no me veo volviendo a casa."
+    mc "Todavía no estoy listo para volver a casa."
 
 # game/game_script_act3.rpy:5543
 translate spanish temp_label_9c7bc10a:
@@ -1406,7 +1406,7 @@ translate spanish temp_label_9baf5e9a:
 translate spanish temp_label_38eb1435:
 
     # s "I don’t know if this is something you can just {i}fix{/i}."
-    s "No sé si esto tiene arreglo sin más."
+    s "No sé si esto se puede arreglar así como así."
 
 # game/game_script_act3.rpy:5582
 translate spanish temp_label_10de8095:
@@ -1808,7 +1808,7 @@ translate spanish temp_label_49820624:
 translate spanish temp_label_5e5c04f4:
 
     # mc "She hates me for it, b-but she'll come to know that I did the right thing."
-    mc "Me odia por ello, p-pero acabará dándose cuenta de que hice lo correcto."
+    mc "Me odia por eso, p-pero acabará dándose cuenta de que hice lo correcto."
 
 # game/game_script_act3.rpy:5726
 translate spanish temp_label_2fbbbfcc:
@@ -1892,7 +1892,7 @@ translate spanish temp_label_61c1a4a9:
 translate spanish temp_label_5038b307:
 
     # mc "Because that’ll work out somehow, right?! Right?!!"
-    mc "¡¿Porque eso saldría bien de alguna forma, verdad?! ¡¿Verdad?!"
+    mc "¡¿Porque eso iba a salir bien, verdad?! ¡¿Verdad?!"
 
 # game/game_script_act3.rpy:5756
 translate spanish temp_label_4b9d5482:
@@ -1970,7 +1970,7 @@ translate spanish temp_label_8c3cf0cf:
 translate spanish temp_label_679edc87:
 
     # mc "Let that fucking psychopath loose, ready to kill us at any time?!!"
-    mc "¡¿Dejar suelto a ese puto psicópata para que nos mate en cualquier momento?!"
+    mc "¡¿Dejar suelto a ese puto psicópata y que nos mate en cualquier momento?!"
 
 # game/game_script_act3.rpy:5787
 translate spanish temp_label_1ff1abef:

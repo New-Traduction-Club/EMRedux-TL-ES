@@ -414,7 +414,7 @@
 
     # renpy/common/00iap.rpy:231
     old "Contacting App Store\nPlease Wait..."
-    new "Contactando con App Store\nUn momento..."
+    new "Conectando con App Store\nUn momento..."
 
     # renpy/common/00gallery.rpy:663
     old "prev"

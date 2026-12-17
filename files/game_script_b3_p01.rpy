@@ -394,7 +394,7 @@ translate spanish game_script_b3_ed7834df:
 translate spanish game_script_b3_7595e5a2:
 
     # extend "worse."
-    extend "Es peor."
+    extend " es peor."
 
 # game/game_script_b3.rpy:169
 translate spanish game_script_b3_a3e312f5:
@@ -1192,7 +1192,7 @@ translate spanish game_script_b3_58fcd640:
 translate spanish game_script_b3_31f22ddf:
 
     # n "Oh, fuck you, [player]!"
-    n "¡Que te den, [player]!"
+    n "¡Vete a la mierda, [player]!"
 
 # game/game_script_b3.rpy:452
 translate spanish game_script_b3_380d93e8:
@@ -1294,7 +1294,7 @@ translate spanish game_script_b3_fb734a2e:
 translate spanish game_script_b3_a6184185:
 
     # "I mean sure, they knew Dad was a thieving and cruel piece of filth that stole from them all..."
-    "A ver, sí, sabían que papá era un cabrón cruel que les había robado a todos..."
+    "A ver, sí, sabían que papá era un cabrón cruel que les había robado a todas..."
 
 # game/game_script_b3.rpy:482
 translate spanish game_script_b3_4e2afb2f:

@@ -98,7 +98,7 @@ translate spanish game_script_act3_3ec25323:
 translate spanish game_script_act3_5716ff21:
 
     # n b1d "If anything, we dragged each other into this, so don't try to put all the blame on yourself."
-    n b1d "Si acaso, nos hemos arrastrado el uno al otro a esto. No te eches toda la culpa, ¿vale?"
+    n b1d "Si acaso, nos hemos metido el uno al otro en esto. No te eches toda la culpa, ¿vale?"
 
 # game/game_script_act3.rpy:2483
 translate spanish game_script_act3_edf4b5b8:
@@ -278,7 +278,7 @@ translate spanish game_script_act3_d248b700:
 translate spanish game_script_act3_f4d59694:
 
     # mc "We’re gonna take a hit no matter what...but it might help."
-    mc "Nos va a perjudicar sí o sí, pero puede ayudar."
+    mc "Las notas lo van a notar sí o sí, pero puede ayudar."
 
 # game/game_script_act3.rpy:2536
 translate spanish game_script_act3_56001bcc:
@@ -770,13 +770,13 @@ translate spanish game_script_act3_e0b13ce3:
 translate spanish game_script_act3_04536883:
 
     # "She rifles through the notes on the coffee table, eventually spotting her page."
-    "Rebusca entre los apuntes de la mesita hasta dar con su ficha."
+    "Rebusca entre los apuntes de la mesita hasta dar con su hoja."
 
 # game/game_script_act3.rpy:2758
 translate spanish game_script_act3_0c841c95:
 
     # n "Err, looks like the first big chapter assessment."
-    n "Eh... parece que es la primera tarea importante del tema."
+    n "Eh... parece que es la primera evaluación del tema."
 
 # game/game_script_act3.rpy:2760
 translate spanish game_script_act3_c398e850:
@@ -1040,7 +1040,7 @@ translate spanish game_script_act3_e79f6286:
 translate spanish game_script_act3_d7cfcc65:
 
     # mc "I mean, we have all evening, and it’s just the math sheet now."
-    mc "Tenemos toda la tarde y ya solo queda la ficha de mates."
+    mc "Tenemos tiempo de sobra y ya solo queda la ficha de mates."
 
 # game/game_script_act3.rpy:2857
 translate spanish game_script_act3_b5e68bb3:

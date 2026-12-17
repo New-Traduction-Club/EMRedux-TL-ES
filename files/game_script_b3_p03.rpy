@@ -320,7 +320,7 @@ translate spanish test_ff796654:
 translate spanish test_e7cc692d:
 
     # s "He’d appreciate it more coming from you."
-    s "Le gustará más si se la dejas tú."
+    s "Significará más para él si se la dejas tú."
 
 # game/game_script_b3.rpy:1558
 translate spanish test_a34ec52c:
@@ -740,7 +740,7 @@ translate spanish test_9e17c1cb:
 translate spanish test_0c841c95:
 
     # n "Err, looks like the first big chapter assessment."
-    n "Eh... parece el primer trabajo importante del tema."
+    n "Eh... parece la primera evaluación importante del tema."
 
 # game/game_script_b3.rpy:1709
 translate spanish test_fe320f17:
@@ -866,7 +866,7 @@ translate spanish test_a40d531b:
 translate spanish test_59c7183a:
 
     # n "Anyway, the assessment, sorry."
-    n "En fin, perdona. El trabajo."
+    n "En fin, perdona. La evaluación."
 
 # game/game_script_b3.rpy:1756
 translate spanish test_98473214:
@@ -1154,7 +1154,7 @@ translate spanish test_8410e125:
 translate spanish test_8a4fcc67:
 
     # "I don’t believe for a second that he’s 'well enough'."
-    "No me creo ni un segundo lo de 'más o menos bien'."
+    "No me creo ni por un segundo lo de 'más o menos bien'."
 
 # game/game_script_b3.rpy:1869
 translate spanish test_ae9a5265:
@@ -1478,7 +1478,7 @@ translate spanish test_c7909039:
 translate spanish test_a774fc12:
 
     # "I quickly look out the window, to see it's still mostly dark outside."
-    "Miro por la ventana: fuera aún está casi oscuro del todo."
+    "Miro por la ventana: fuera aún está casi oscuro."
 
 # game/game_script_b3.rpy:1989
 translate spanish test_908c2305:

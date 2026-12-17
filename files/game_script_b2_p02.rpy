@@ -38,7 +38,7 @@ translate spanish game_script_b2_349bf337:
 translate spanish game_script_b2_e88400e4:
 
     # y "O-oh, it’s nothing..."
-    y "Oh, no es nada..."
+    y "O-Oh, no es nada..."
 
 # game/game_script_b2.rpy:676
 translate spanish game_script_b2_9b2a7504:
@@ -650,7 +650,7 @@ translate spanish game_script_b2_7227e9e8:
 translate spanish game_script_b2_0ef29b71:
 
     # "I just wanted to read books in peace and quiet, exchange poems, talk with my friends..."
-    "Solo quería leer libros en paz y tranquilidad, intercambiar poemas, hablar con mis amigas..."
+    "Solo quería leer libros en paz y tranquilidad, intercambiar poemas, hablar con mis amigos..."
 
 # game/game_script_b2.rpy:890
 translate spanish game_script_b2_bcb4ddda:
@@ -1220,7 +1220,7 @@ translate spanish game_script_b2_3610477e:
 translate spanish game_script_b2_52b38218:
 
     # "Hurting my own friends..."
-    "Hacer daño a mis propias amigas..."
+    "Hacer daño a mis propios amigos..."
 
 # game/game_script_b2.rpy:1105
 translate spanish game_script_b2_382a0b64:
@@ -1454,7 +1454,7 @@ translate spanish game_script_b2_83cd95db:
 translate spanish game_script_b2_10f49f10:
 
     # m b1a e4b n1 mb "O-okay, everyone!"
-    m b1a e4b n1 mb "¡V-Vale, chicos!"
+    m b1a e4b n1 mb "¡V-Vale, compis!"
 
 # game/game_script_b2.rpy:1182
 translate spanish game_script_b2_eec4e2e4:

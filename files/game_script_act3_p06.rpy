@@ -74,7 +74,7 @@ translate spanish temp_label_25e19d54:
 translate spanish temp_label_80c88673:
 
     # m b1a mg "You have to build the right mood for the right payoff, you know?"
-    m b1a mg "Hay que crear el ambiente justo para que el final merezca la pena, ¿sabes?"
+    m b1a mg "Hay que crear el ambiente adecuado para que merezca la pena, ¿sabes?"
 
 # game/game_script_act3.rpy:4195
 translate spanish temp_label_2298999b:
@@ -134,7 +134,7 @@ translate spanish temp_label_a0241f40:
 translate spanish temp_label_3cd31024:
 
     # n b1b mb "You suffered through my ’garbage’ film taste without any trauma, so I’m sure you can suffer through hers."
-    n b1b mb "Sobreviviste a mi gusto 'basura' en películas, así que sobrevivirás al suyo."
+    n b1b mb "Sobreviviste a mis películas 'basura', así que sobrevivirás a las suyas."
 
 # game/game_script_act3.rpy:4220
 translate spanish temp_label_cc59fdae:
@@ -188,7 +188,7 @@ translate spanish temp_label_a8c26bf8:
 translate spanish temp_label_04ef824c:
 
     # m "Y’know, of all the twenty-five or so movies this guy’s made...this is his favourite."
-    m "De las veinticinco películas que ha hecho este director, esta es su favorita."
+    m "Este director ha hecho unas veinticinco películas, y esta es su favorita."
 
 # game/game_script_act3.rpy:4249
 translate spanish temp_label_b357e009:
@@ -968,7 +968,7 @@ translate spanish temp_label_f3a9618d:
 translate spanish temp_label_18aabe62:
 
     # mc "Like, just don’t go. At least until Natsuki’s gone."
-    mc "No vayas, sin más. Al menos hasta que Natsuki se haya ido."
+    mc "Pues no vayas. Al menos hasta que Natsuki se haya ido."
 
 # game/game_script_act3.rpy:4599
 translate spanish temp_label_1b2c5d53:
@@ -1106,7 +1106,7 @@ translate spanish temp_label_52e5f0c5:
 translate spanish temp_label_2c3c59db:
 
     # mc "Something about not telling her about the sleepover."
-    mc "Algo de que no le había dicho que se quedaba a dormir."
+    mc "Algo de que no le había dicho lo de la fiesta de pijamas."
 
 # game/game_script_act3.rpy:4644
 translate spanish temp_label_70e71a32:
@@ -1136,7 +1136,7 @@ translate spanish temp_label_bf7430bb:
 translate spanish temp_label_8029891a:
 
     # n lhip mg e1d "Uh-uh, just a sec."
-    n lhip mg e1d "Eh, eh, un momento."
+    n lhip mg e1d "No, no. Un momento."
 
 # game/game_script_act3.rpy:4651
 translate spanish temp_label_71518ff4:
@@ -1166,7 +1166,7 @@ translate spanish temp_label_3aa42c3b:
 translate spanish temp_label_32e75dbd:
 
     # n e1b b1e mi "Monika, you keep pushing her away with your 'sad puppy' attitude, and one day she won’t be so polite."
-    n e1b b1e mi "Monika, sigues apartando a Sayori tratándola como a un perrito triste, y un día dejará de ser tan educada."
+    n e1b b1e mi "Monika, sigues apartando a Sayori con tu actitud de perrito triste, y un día dejará de ser tan educada."
 
 # game/game_script_act3.rpy:4657
 translate spanish temp_label_cbab3ec2:
@@ -1526,7 +1526,7 @@ translate spanish temp_label_3cbc0e43:
 translate spanish temp_label_cef93979:
 
     # s_phone "I-I think h-he’s broken in!"
-    s_phone "¡C-Creo que h-ha entrado él!"
+    s_phone "¡C-Creo que h-ha entrado a la fuerza!"
 
 # game/game_script_act3.rpy:4788
 translate spanish temp_label_b90c0fd5:
@@ -1544,7 +1544,7 @@ translate spanish temp_label_2bb97754:
 translate spanish temp_label_f83003e9:
 
     # s_phone "I’m h-hiding at home, but--{i}oh no{/i}--the door, it’s been like, kicked in."
-    s_phone "Estoy e-escondida en casa, pero... ¡ay, no! Parece que han echado la puerta abajo a patadas."
+    s_phone "Estoy e-escondida en casa, pero... ¡ay, no! Parece que ha echado la puerta abajo a patadas."
 
 # game/game_script_act3.rpy:4792
 translate spanish temp_label_3df95dab:

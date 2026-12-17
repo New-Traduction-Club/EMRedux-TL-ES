@@ -1336,7 +1336,7 @@ translate spanish game_script_act4_71a29fe7:
 translate spanish game_script_act4_177d7aee:
 
     # mc "And we can keep meeting like this, over and over, until something inevitably fucking happens."
-    mc "Y podemos seguir así, viéndonos una y otra vez, hasta que pase algo, que pasará."
+    mc "Y podemos seguir así, viéndonos una y otra vez, hasta que pase algo. Porque pasará."
 
 # game/game_script_act4.rpy:408
 translate spanish game_script_act4_05d7b1f1:

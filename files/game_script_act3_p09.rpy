@@ -350,7 +350,7 @@ translate spanish temp_label_1263e952:
 translate spanish temp_label_a88bf6c1:
 
     # mc "You...{w=0.7}sure you’re good to stay here?"
-    mc "¿Segura de que estás bien quedándote aquí,{w=0.7} de verdad?"
+    mc "¿Segura de que quieres quedarte aquí,{w=0.7} de verdad?"
 
 # game/game_script_act3.rpy:6748
 translate spanish temp_label_a2aa951b:
@@ -404,7 +404,7 @@ translate spanish temp_label_a2f6235d:
 translate spanish temp_label_c2f28058:
 
     # n mg "Cool."
-    n mg "Vale."
+    n mg "Bien."
 
 # game/game_script_act3.rpy:6775
 translate spanish temp_label_356e852a:
@@ -560,7 +560,7 @@ translate spanish temp_label_7f5929f4:
 translate spanish temp_label_3a77e088:
 
     # mc "Made you some, uh..."
-    mc "Te he hecho un poco de, eh..."
+    mc "Te he puesto unos cereales, eh..."
 
 # game/game_script_act3.rpy:6833
 translate spanish temp_label_dba54245:
@@ -1148,7 +1148,7 @@ translate spanish temp_label_02965daa:
 translate spanish temp_label_d91434d4:
 
     # n e2b rdown mk "Unreasonable."
-    n e2b rdown mk "Razonable."
+    n e2b rdown mk "Que no soy razonable."
 
 # game/game_script_act3.rpy:7058
 translate spanish temp_label_45d882bc:
@@ -1376,7 +1376,7 @@ translate spanish temp_label_30982144:
 translate spanish temp_label_59bedf0e:
 
     # n e4a "But honestly, I’m not sure which one is worse."
-    n e4a "Pero, sinceramente, no sé cuál de las tres es peor."
+    n e4a "Pero, sinceramente, no sé cuál de las tres opciones es peor."
 
 # game/game_script_act3.rpy:7112
 translate spanish temp_label_bf7430bb_1:
@@ -1814,7 +1814,7 @@ translate spanish temp_label_33b737ca:
 translate spanish temp_label_cd5c521b:
 
     # "The shelf feels lonely without it."
-    "La balda parece sola sin ella."
+    "La balda parece sola sin la taza."
 
 # game/game_script_act3.rpy:7233
 translate spanish temp_label_b5cf41e8:

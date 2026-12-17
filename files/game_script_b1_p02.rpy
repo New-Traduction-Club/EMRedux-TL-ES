@@ -134,7 +134,7 @@ translate spanish game_script_b1_b1edcb10:
 translate spanish game_script_b1_dc58868c:
 
     # y "I...take it the conversation didn't fare well?"
-    y "Entiendo que la conversación no ha ido bien, ¿no?"
+    y "E-Entonces... la conversación no ha ido bien, ¿no?"
 
 # game/game_script_b1.rpy:726
 translate spanish game_script_b1_d8f79889:
@@ -290,7 +290,7 @@ translate spanish game_script_b1_88379b7e:
 translate spanish game_script_b1_013af3c4:
 
     # s "I'll...need to be alone for a while."
-    s "Voy a... necesitar estar sola un rato."
+    s "Necesito... estar sola un rato."
 
 # game/game_script_b1.rpy:787
 translate spanish game_script_b1_a43e7428:
@@ -506,7 +506,7 @@ translate spanish game_script_b1_f47f3001:
 translate spanish game_script_b1_a2971fda:
 
     # "{i}And the fact that I'm attracted to him{/i}..."
-    "Y que encima me atraiga..."
+    "Y que encima me atraiga él..."
 
 # game/game_script_b1.rpy:857
 translate spanish game_script_b1_591e9253:
@@ -830,7 +830,7 @@ translate spanish game_script_b1_68271ed1:
 translate spanish game_script_b1_8daa7fe1:
 
     # y "M-maybe we should discuss earlier...?"
-    y "¿Q-Quizá deberíamos hablar de lo de antes?"
+    y "¿D-Deberíamos hablar de lo de antes...?"
 
 # game/game_script_b1.rpy:971
 translate spanish game_script_b1_7867a3b6:
@@ -1058,7 +1058,7 @@ translate spanish game_script_b1_262a0921:
 translate spanish game_script_b1_64ad413b:
 
     # y "Well, not really."
-    y "Bueno, en realidad no."
+    y "Bueno, no del todo."
 
 # game/game_script_b1.rpy:1050
 translate spanish game_script_b1_c5b40f6b:
@@ -1076,7 +1076,7 @@ translate spanish game_script_b1_a039274a:
 translate spanish game_script_b1_861968b1:
 
     # y "And that's deliberate."
-    y "Y es deliberado."
+    y "Y lo hago a propósito."
 
 # game/game_script_b1.rpy:1056
 translate spanish game_script_b1_6b2a4005:
@@ -1214,7 +1214,7 @@ translate spanish game_script_b1_03060c1b:
 translate spanish game_script_b1_178819b6:
 
     # mc "This is probably the most normal moment I've had."
-    mc "Este es el momento más normal que he tenido, probablemente."
+    mc "Probablemente es lo más normal que me ha pasado en toda la semana."
 
 # game/game_script_b1.rpy:1107
 translate spanish game_script_b1_00082275:
@@ -1514,7 +1514,7 @@ translate spanish game_script_b1_5c64ac92:
 translate spanish game_script_b1_972949f2:
 
     # mc "I guess she felt guilty. Thought you and Monika would be mad at her."
-    mc "Supongo que se sentía culpable. Pensaba que Monika y tú estaríais enfadadas."
+    mc "Supongo que se sentía culpable. Pensaba que os ibais a enfadar con ella."
 
 # game/game_script_b1.rpy:1207
 translate spanish game_script_b1_3572d586:
@@ -1700,7 +1700,7 @@ translate spanish game_script_b1_5ef4a511:
 translate spanish game_script_b1_86bc3bbc:
 
     # y "The only alternative route is to our left, and--"
-    y "El único camino alternativo está a la izquierda, y..."
+    y "La única alternativa es ir por la izquierda, y..."
 
 # game/game_script_b1.rpy:1281
 translate spanish game_script_b1_62bffd5d:
@@ -1742,7 +1742,7 @@ translate spanish game_script_b1_8a3c2f3f:
 translate spanish game_script_b1_67800bd6:
 
     # "I...{w}appreciate the suggestion."
-    "Te...{w} agradezco la sugerencia."
+    "Yo...{w} agradezco la sugerencia."
 
 # game/game_script_b1.rpy:1293
 translate spanish game_script_b1_f844b0d2:
@@ -1838,7 +1838,7 @@ translate spanish game_script_b1_210ace07:
 translate spanish game_script_b1_b535a342:
 
     # y "She does, in fact. I showed her this spot a long while ago."
-    y "Le encanta, de hecho. Se lo enseñé hace mucho."
+    y "Pues sí, le encanta. Se lo enseñé hace mucho."
 
 # game/game_script_b1.rpy:1331
 translate spanish game_script_b1_a9f66992:

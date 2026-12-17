@@ -1136,7 +1136,7 @@ translate spanish game_script_act2_5a88d39c:
 translate spanish game_script_act2_23943396:
 
     # "Into the spare room, I'm guessing."
-    "Inagino que irá a la habitación de invitados."
+    "Imagino que irá a la habitación de invitados."
 
 # game/game_script_act2.rpy:2371
 translate spanish game_script_act2_694ec753:
@@ -1310,7 +1310,7 @@ translate spanish game_script_act2_57656bcf:
 translate spanish game_script_act2_79325cff:
 
     # "But even so..."
-    "Aún así..."
+    "Aun así..."
 
 # game/game_script_act2.rpy:2407
 translate spanish game_script_act2_9f0d7230:

@@ -1214,7 +1214,7 @@ translate spanish game_script_act2_2d536cb4:
 translate spanish game_script_act2_7fe882fa:
 
     # "My first instinct is to call Natsuki, ask where she is...but she doesn’t have a phone."
-    "Lo primero que se me viene a la cabeza es llamar a Natsuki para saber dónde esta... si tuviese un móvil para coger mi llamada, claro."
+    "Lo primero que se me viene a la cabeza es llamar a Natsuki para saber dónde está... si tuviese un móvil para coger mi llamada, claro."
 
 # game/game_script_act2.rpy:6337
 translate spanish game_script_act2_f25ee3be_1:

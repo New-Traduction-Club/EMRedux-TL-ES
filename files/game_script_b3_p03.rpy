@@ -674,7 +674,7 @@ translate spanish test_cc761816:
 translate spanish test_edf440e0:
 
     # extend "okay, yeah."
-    extend "vale, sí."
+    extend " vale, sí."
 
 # game/game_script_b3.rpy:1684
 translate spanish test_9b27b81a:
@@ -746,7 +746,7 @@ translate spanish test_0c841c95:
 translate spanish test_fe320f17:
 
     # n "{i}'The Speed of Progress: The Industrial Revolution.'{/i}"
-    n "'La velocidad del progreso: la Revolución Industrial.'"
+    n "'La velocidad del progreso: la Revolución Industrial'."
 
 # game/game_script_b3.rpy:1712
 translate spanish test_2063aa8f:

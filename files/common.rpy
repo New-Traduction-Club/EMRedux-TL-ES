@@ -198,7 +198,7 @@
 
     # renpy/common/00action_file.rpy:888
     old "Previous file page."
-    new "Página anterior"
+    new "Página anterior."
 
     # renpy/common/00action_file.rpy:949
     old "Quick save complete."
@@ -342,7 +342,7 @@
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobreescribir tu partida?"
+    new "¿Estás seguro de sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"
@@ -394,7 +394,7 @@
 
     # renpy/common/00library.rpy:251
     old "Skip Mode"
-    new "Modo de skip"
+    new "Modo de salto"
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -446,7 +446,7 @@
 
     # renpy/common/_errorhandling.rpym:680
     old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
-    new "Copiar traceback.txt al portapapeles como BBcode para foros como https://lemmasoft.renai.us/."
+    new "Copiar traceback.txt al portapapeles como BBCode para foros como https://lemmasoft.renai.us/."
 
     # renpy/common/_errorhandling.rpym:682
     old "Copy Markdown"

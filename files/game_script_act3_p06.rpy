@@ -338,7 +338,7 @@ translate spanish temp_label_3b027e17:
 translate spanish temp_label_3edf0959:
 
     # n mh "You {i}better{/i} be sorry!"
-    n mh "¡Más te vale estarlo!"
+    n mh "¡Más te vale!"
 
 # game/game_script_act3.rpy:4323
 translate spanish temp_label_0016ac89:

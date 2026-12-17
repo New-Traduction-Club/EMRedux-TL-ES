@@ -962,7 +962,7 @@ translate spanish game_script_act2_2034c056_1:
 translate spanish game_script_act2_1a3da628:
 
     # mc "Am I wrong though?"
-    mc "Aún así, ¿me equivoco?"
+    mc "Aun así, ¿me equivoco?"
 
 # game/game_script_act2.rpy:6941
 translate spanish game_script_act2_aa0deb9c:
@@ -1406,7 +1406,7 @@ translate spanish game_script_act2_2133146e:
 translate spanish game_script_act2_07776a10:
 
     # s "And that was only for three days."
-    s "Y lo dicho: ni tres dias."
+    s "Y lo dicho: ni tres días."
 
 # game/game_script_act2.rpy:7096
 translate spanish game_script_act2_9ae7e608:

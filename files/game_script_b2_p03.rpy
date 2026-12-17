@@ -2,7 +2,7 @@
 translate spanish game_script_b2_e36836af:
 
     # n "{size=-6}Not like some...{size=-2}sick puppy {size=-2}you {size=-2}just {size=-2}{i}have{/i} {size=-2}to-...{/size}"
-    n "{size=-6}No como un...{size=-2}perrito enfermo {size=-2}al que {size=-2}simplemente {size=-2}tienes que {size=-2}cuid...{/size}"
+    n "{size=-6}No como un...{size=-2} perrito enfermo {size=-2}al que {size=-2}simplemente {size=-2}tienes que {size=-2}cuid...{/size}"
 
 # game/game_script_b2.rpy:1355
 translate spanish game_script_b2_346170c1:
@@ -422,7 +422,7 @@ translate spanish game_script_b2_841d326a:
 translate spanish game_script_b2_37eedd5f:
 
     # s "That's...{w}I didn't mean that. I'm sorry."
-    s "Eso...{w}no lo decía en serio. Lo siento."
+    s "Eso...{w} no lo decía en serio. Lo siento."
 
 # game/game_script_b2.rpy:1468
 translate spanish game_script_b2_150d0d26:
@@ -518,7 +518,7 @@ translate spanish game_script_b2_a9257b4f:
 translate spanish game_script_b2_ffc0f798:
 
     # "{i}'It's okay to need help.'{/i}"
-    "'No pasa nada por necesitar ayuda.'"
+    "'No pasa nada por necesitar ayuda'."
 
 # game/game_script_b2.rpy:1488
 translate spanish game_script_b2_3ac057a9:
@@ -842,7 +842,7 @@ translate spanish game_script_b2_e479150a:
 translate spanish game_script_b2_caba3d9e:
 
     # y rdown b1a e1d om "Love...{w=0.4}is a fickle feeling."
-    y rdown b1a e1d om "El amor...{w=0.4}es un sentimiento caprichoso."
+    y rdown b1a e1d om "El amor...{w=0.4} es un sentimiento caprichoso."
 
 # game/game_script_b2.rpy:1560
 translate spanish game_script_b2_16a7eb80:
@@ -944,7 +944,7 @@ translate spanish game_script_b2_5bb6080b:
 translate spanish game_script_b2_f2514e1a:
 
     # s "Yeah...{w}yeah, it does."
-    s "Sí...{w}sí, lo tiene."
+    s "Sí...{w} sí, lo tiene."
 
 # game/game_script_b2.rpy:1581
 translate spanish game_script_b2_ccfcafa8:
@@ -1424,7 +1424,7 @@ translate spanish game_script_b2_cb3db41c:
 translate spanish game_script_b2_df4dcdf9:
 
     # s "Why don't we...{w}do a study thing with [player] and Nats tomorrow?"
-    s "¿Por qué no...{w}quedamos para estudiar con [player] y Nats mañana?"
+    s "¿Por qué no...{w} quedamos para estudiar con [player] y Nats mañana?"
 
 # game/game_script_b2.rpy:1706
 translate spanish game_script_b2_359857d2:
@@ -1904,7 +1904,7 @@ translate spanish game_script_b2_e04f791e:
 translate spanish game_script_b2_b7fc1d4b:
 
     # "Microwave, I command you...{w}microwave {i}faster{/i}."
-    "Microondas, te lo ordeno...{w}calienta más rápido."
+    "Microondas, te lo ordeno...{w} calienta más rápido."
 
 # game/game_script_b2.rpy:1857
 translate spanish game_script_b2_9b1d69d3:

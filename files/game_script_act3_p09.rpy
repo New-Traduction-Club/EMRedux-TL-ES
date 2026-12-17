@@ -20,7 +20,7 @@ translate spanish temp_label_6245017d:
 translate spanish temp_label_af81973e:
 
     # mc "I’ve...{w=0.6}I’m getting to it,{w=0.7} okay?{w=0.4}{nw}"
-    mc "Es que...{w=0.6}estoy en ello,{w=0.7} ¿vale?{w=0.4}{nw}"
+    mc "Es que...{w=0.6} estoy en ello,{w=0.7} ¿vale?{w=0.4}{nw}"
 
 # game/game_script_act3.rpy:6448
 translate spanish temp_label_caad9c4b:
@@ -296,7 +296,7 @@ translate spanish temp_label_40dc19ac:
 translate spanish temp_label_fdad0f06:
 
     # n mh rhip lhip "Well...{w=0.8}shit."
-    n mh rhip lhip "Bueno...{w=0.8}mierda."
+    n mh rhip lhip "Bueno...{w=0.8} mierda."
 
 # game/game_script_act3.rpy:6729
 translate spanish temp_label_4bc641cc:
@@ -350,7 +350,7 @@ translate spanish temp_label_1263e952:
 translate spanish temp_label_a88bf6c1:
 
     # mc "You...{w=0.7}sure you’re good to stay here?"
-    mc "¿Seguro que...{w=0.7}te va bien quedarte aquí?"
+    mc "¿Seguro que...{w=0.7} te va bien quedarte aquí?"
 
 # game/game_script_act3.rpy:6748
 translate spanish temp_label_a2aa951b:
@@ -692,13 +692,13 @@ translate spanish temp_label_9c1b134c:
 translate spanish temp_label_e9109591:
 
     # n rhip mh "I guess...{w=0.5}{nw}{done}I’ll take this end."
-    n rhip mh "Supongo...{w=0.5}{nw}{done}Yo cojo este extremo."
+    n rhip mh "Supongo...{w=0.5}{nw}{done} Yo cojo este extremo."
 
 # game/game_script_act3.rpy:6881
 translate spanish temp_label_2a7cde84:
 
     # n e1b "I guess...{fast}I’ll take this end."
-    n e1b "Supongo...{fast}Yo cojo este extremo."
+    n e1b "Supongo...{fast} Yo cojo este extremo."
 
 # game/game_script_act3.rpy:6883
 translate spanish temp_label_d08ccb88:
@@ -728,13 +728,13 @@ translate spanish temp_label_6ee9635a:
 translate spanish temp_label_6a032860:
 
     # "We manage to bring it about a foot off the ground...{w}{nw}{done}but the effort is short-lived, as Natsuki lets go with a yelp, bringing her end back to the floor with a crash."
-    "Conseguimos levantarlo unos treinta centímetros del suelo...{w}{nw}{done}pero el esfuerzo dura poco, porque Natsuki lo suelta con un gritito y su extremo vuelve al suelo con un estrépito."
+    "Conseguimos levantarlo unos treinta centímetros del suelo...{w}{nw}{done} pero el esfuerzo dura poco, porque Natsuki lo suelta con un gritito y su extremo vuelve al suelo con un estrépito."
 
 # game/game_script_act3.rpy:6893
 translate spanish temp_label_400321d3:
 
     # "We manage to bring it about a foot off the ground...{fast}but the effort is short-lived, as Natsuki lets go with a yelp, bringing her end back to the floor with a crash."
-    "Conseguimos levantarlo unos treinta centímetros del suelo...{fast}pero el esfuerzo dura poco, porque Natsuki lo suelta con un gritito y su extremo vuelve al suelo con un estrépito."
+    "Conseguimos levantarlo unos treinta centímetros del suelo...{fast} pero el esfuerzo dura poco, porque Natsuki lo suelta con un gritito y su extremo vuelve al suelo con un estrépito."
 
 # game/game_script_act3.rpy:6896
 translate spanish temp_label_91d8a70c:
@@ -1196,13 +1196,13 @@ translate spanish temp_label_e3544d29:
 translate spanish temp_label_7e7051a3:
 
     # n b1a mg "But you...{w=0.6}{nw}{done}you told them all about me."
-    n b1a mg "Pero tú...{w=0.6}{nw}{done}les contaste todo sobre mí."
+    n b1a mg "Pero tú...{w=0.6}{nw}{done} les contaste todo sobre mí."
 
 # game/game_script_act3.rpy:7066
 translate spanish temp_label_abf46a0a:
 
     # n e2a mh "But you...{fast}you told them all about me."
-    n e2a mh "Pero tú...{fast}les contaste todo sobre mí."
+    n e2a mh "Pero tú...{fast} les contaste todo sobre mí."
 
 # game/game_script_act3.rpy:7067
 translate spanish temp_label_84b6b938:
@@ -1316,13 +1316,13 @@ translate spanish temp_label_2e62c469:
 translate spanish temp_label_ea5ad2ec:
 
     # n turned ff casual3 n3 ptsd dt b1d e1a mg "Don’t...{w=0.7}{nw}{done}don’t answer that."
-    n turned ff casual3 n3 ptsd dt b1d e1a mg "No...{w=0.7}{nw}{done}no respondas a eso."
+    n turned ff casual3 n3 ptsd dt b1d e1a mg "No...{w=0.7}{nw}{done} no respondas a eso."
 
 # game/game_script_act3.rpy:7098
 translate spanish temp_label_6c73525c:
 
     # n mh "Don’t...{fast}don’t answer that."
-    n mh "No...{fast}no respondas a eso."
+    n mh "No...{fast} no respondas a eso."
 
 # game/game_script_act3.rpy:7099
 translate spanish temp_label_331e31e2:
@@ -1400,7 +1400,7 @@ translate spanish temp_label_a85e37ee:
 translate spanish temp_label_30190217:
 
     # n mh "Just...{w=0.7}go."
-    n mh "Solo...{w=0.7}vete."
+    n mh "Solo...{w=0.7} vete."
 
 # game/game_script_act3.rpy:7116
 translate spanish temp_label_03eaf084:
@@ -1436,13 +1436,13 @@ translate spanish temp_label_58bf9103:
 translate spanish temp_label_94e1bee0:
 
     # n mh "Please...{w=0.6}{nw}{done}just go..."
-    n mh "Por favor...{w=0.6}{nw}{done}vete..."
+    n mh "Por favor...{w=0.6}{nw}{done} vete..."
 
 # game/game_script_act3.rpy:7125
 translate spanish temp_label_6fef9753:
 
     # n e4e mk "Please...{fast}just go..."
-    n e4e mk "Por favor...{fast}vete..."
+    n e4e mk "Por favor...{fast} vete..."
 
 # game/game_script_act3.rpy:7128
 translate spanish temp_label_841a0cf0:
@@ -1646,7 +1646,7 @@ translate spanish temp_label_8f754577:
 translate spanish temp_label_1041f27d:
 
     # "It...{w=0.5}it’s actually happening."
-    "Está...{w=0.5}está pasando de verdad."
+    "Está...{w=0.5} está pasando de verdad."
 
 # game/game_script_act3.rpy:7184
 translate spanish temp_label_9a4ee093:

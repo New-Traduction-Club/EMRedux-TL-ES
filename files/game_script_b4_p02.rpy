@@ -434,7 +434,7 @@ translate spanish game_script_b4_b9629171:
 translate spanish game_script_b4_94f7a13c:
 
     # extend "you'll be able to accept it."
-    extend "podrás aceptarlo."
+    extend " podrás aceptarlo."
 
 # game/game_script_b4.rpy:800
 translate spanish game_script_b4_3602aba8:

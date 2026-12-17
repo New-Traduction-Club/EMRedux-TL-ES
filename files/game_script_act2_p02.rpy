@@ -1065,7 +1065,7 @@ translate spanish game_script_act2_e9eb8473:
 translate spanish game_script_act2_f1367616:
 
     # mc "{cps=20}Hiiii...{/cps}Monika. {w=0.6}What’s going on?"
-    mc "{cps=20}Holaaa...{/cps} Monika.  {w=0.6}¿Qué pasa?"
+    mc "{cps=20}Holaaa...{/cps} Monika. {w=0.6}¿Qué pasa?"
 
 # game/game_script_act2.rpy:1008
 translate spanish game_script_act2_895b832a:

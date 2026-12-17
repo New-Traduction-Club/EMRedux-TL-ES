@@ -14,7 +14,7 @@ translate spanish temp_label_07bdde05:
 translate spanish temp_label_0e947f27:
 
     # mc "I-I’m...{w}I-I’m so sorry..."
-    mc "L-Lo...{w}L-Lo siento muchísimo..."
+    mc "L-Lo...{w} L-Lo siento muchísimo..."
 
 # game/game_script_act3.rpy:5818
 translate spanish temp_label_6278497b:
@@ -1286,7 +1286,7 @@ translate spanish temp_label_d25b4648:
 translate spanish temp_label_f265b594:
 
     # m_phone "I...{w}could go on."
-    m_phone "Yo...{w}podría seguir."
+    m_phone "Yo...{w} podría seguir."
 
 # game/game_script_act3.rpy:6245
 translate spanish temp_label_df11949d:
@@ -1304,7 +1304,7 @@ translate spanish temp_label_113a3dfb:
 translate spanish temp_label_d84a5356:
 
     # m_phone "I'm...{w}I'm really sorry."
-    m_phone "Yo...{w}lo siento mucho."
+    m_phone "Yo...{w} lo siento mucho."
 
 # game/game_script_act3.rpy:6250
 translate spanish temp_label_cac307e1:
@@ -1358,7 +1358,7 @@ translate spanish temp_label_c43c012e:
 translate spanish temp_label_5a397c90:
 
     # mc_phone "Look, I just...{w}I don’t know {i}how{/i} I’m supposed to be okay."
-    mc_phone "Mira, es que...{w}no sé cómo se supone que tengo que estar bien."
+    mc_phone "Mira, es que...{w} no sé cómo se supone que tengo que estar bien."
 
 # game/game_script_act3.rpy:6261
 translate spanish temp_label_224a6202:
@@ -1430,7 +1430,7 @@ translate spanish temp_label_7d592193:
 translate spanish temp_label_011ed47a:
 
     # m_phone "I...{w=1.0}think I need to do the same thing."
-    m_phone "Yo...{w=1.0}creo que necesito hacer lo mismo."
+    m_phone "Yo...{w=1.0} creo que necesito hacer lo mismo."
 
 # game/game_script_act3.rpy:6280
 translate spanish temp_label_0b190511:
@@ -1454,7 +1454,7 @@ translate spanish temp_label_120b92a9:
 translate spanish temp_label_823c64fc:
 
     # m_phone "That's...{w}pretty poignant, actually."
-    m_phone "Eso es...{w}bastante profundo, la verdad."
+    m_phone "Eso es...{w} bastante profundo, la verdad."
 
 # game/game_script_act3.rpy:6284
 translate spanish temp_label_87de568d:
@@ -1538,7 +1538,7 @@ translate spanish temp_label_04d82fc2:
 translate spanish temp_label_d25b1a0a:
 
     # mc_phone "It...{w}doesn’t matter."
-    mc_phone "Da...{w}igual."
+    mc_phone "Da...{w} igual."
 
 # game/game_script_act3.rpy:6304
 translate spanish temp_label_e0067c0f:
@@ -1856,7 +1856,7 @@ translate spanish temp_label_a0256d45:
 translate spanish temp_label_4afacb09:
 
     # mc "Sayo--{nw}"
-    mc "Sayo...{nw}"
+    mc "Sayo... {nw}"
 
 # game/game_script_act3.rpy:6389
 translate spanish temp_label_466712db:
@@ -1964,13 +1964,13 @@ translate spanish temp_label_fb227b5a:
 translate spanish temp_label_d7edd39b:
 
     # n mg "Look, this...{w=0.6}{nw}{done}is all just too much for me."
-    n mg "Mira, esto...{w=0.6}{nw}{done}es demasiado para mí."
+    n mg "Mira, esto...{w=0.6}{nw}{done} es demasiado para mí."
 
 # game/game_script_act3.rpy:6428
 translate spanish temp_label_733d47a4:
 
     # n "Look, this...{fast}is all just too much for me."
-    n "Mira, esto...{fast}es demasiado para mí."
+    n "Mira, esto...{fast} es demasiado para mí."
 
 # game/game_script_act3.rpy:6429
 translate spanish temp_label_cfa69c8a:

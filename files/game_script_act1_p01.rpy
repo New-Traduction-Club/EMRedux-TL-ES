@@ -196,7 +196,7 @@ translate spanish game_script_act1_4afacb09:
 translate spanish game_script_act1_6ac7589d:
 
     # mc "...ri?!"
-    mc "¡¿... ri?!"
+    mc "¡¿ri?!"
 
 # game/game_script_act1.rpy:86
 translate spanish game_script_act1_2d7cce6a:
@@ -256,7 +256,7 @@ translate spanish game_script_act1_f063fb7d:
 translate spanish game_script_act1_ed13f6ad:
 
     # "She breaks down into incoherent sobs."
-    "Se arrodilla, completamente inundada en  ininteligibles sollozos."
+    "Se arrodilla, completamente inundada en ininteligibles sollozos."
 
 # game/game_script_act1.rpy:108
 translate spanish game_script_act1_73ce31aa:
@@ -946,7 +946,7 @@ translate spanish game_script_act1_ef751428:
 translate spanish game_script_act1_8e9c953b:
 
     # mc "I'll be honest with you...{w}I don't know."
-    mc "Mira, Sayori, seré honesto contigo...:{w} no tengo ni idea."
+    mc "Mira, Sayori, seré honesto contigo:{w} no tengo ni idea."
 
 # game/game_script_act1.rpy:319
 translate spanish game_script_act1_8a1bf40e:
@@ -1384,7 +1384,7 @@ translate spanish game_script_act1_7f5f2951:
 translate spanish game_script_act1_a0892bb6:
 
     # "She backs out of the hug and opens her eyes, staring into mine once again."
-    "Se separa un poco y abre los ojos, mirándome fíjamente."
+    "Se separa un poco y abre los ojos, mirándome fijamente."
 
 # game/game_script_act1.rpy:505
 translate spanish game_script_act1_5542f90a:
@@ -1396,7 +1396,7 @@ translate spanish game_script_act1_5542f90a:
 translate spanish game_script_act1_f0467c22:
 
     # mc "They would understand why we weren’t at the club today."
-    mc "Seguro que comprenderán el por qué de no haber ido."
+    mc "Seguro que comprenderán el porqué de no haber ido."
 
 # game/game_script_act1.rpy:507
 translate spanish game_script_act1_5b23b109:

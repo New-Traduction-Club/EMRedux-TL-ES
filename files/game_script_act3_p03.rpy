@@ -86,7 +86,7 @@ translate spanish game_script_act3_cb486a77:
 translate spanish game_script_act3_885d8515:
 
     # n "What about you?"
-    n "Y tú qué."
+    n "¿Y tú qué?"
 
 # game/game_script_act3.rpy:1713
 translate spanish game_script_act3_38db3688:
@@ -1274,7 +1274,7 @@ translate spanish game_script_act3_721c25cc:
 translate spanish game_script_act3_353d1ebf:
 
     # extend "screaming bloody murder in your sleep, and staring out the window like a madman at 5 in the morning?"
-    extend "gritando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
+    extend "¿gritando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
 
 # game/game_script_act3.rpy:2196
 translate spanish game_script_act3_594140df:

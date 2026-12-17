@@ -68,7 +68,7 @@ translate spanish game_script_act1_5f9b0496:
 translate spanish game_script_act1_3f117a40:
 
     # "Natsuki continues onward, head down, clutching her backpack."
-    "Natsuki continua hacia delante, mochila en mano, con la cabeza gacha."
+    "Natsuki continúa hacia delante, mochila en mano, con la cabeza gacha."
 
 # game/game_script_act1.rpy:2188
 translate spanish game_script_act1_5d1ed70a:
@@ -614,7 +614,7 @@ translate spanish game_script_act1_86175e90:
 translate spanish game_script_act1_9f049f42:
 
     # "However, my eyes are drawn to our old text conversation, from when we were planning for her visit last Sunday."
-    "Aún así, no dejo de quitarle ojo a los mensajes más antiguos, donde hablábamos de vernos el domingo pasado."
+    "Aun así, no dejo de quitarle ojo a los mensajes más antiguos, donde hablábamos de vernos el domingo pasado."
 
 # game/game_script_act1.rpy:2316
 translate spanish game_script_act1_48b016d5:
@@ -782,7 +782,7 @@ translate spanish game_script_act1_5db406a9:
 translate spanish game_script_act1_73f094cf:
 
     # mc "It's good to see you."
-    mc "Ma alegro de verte."
+    mc "Me alegro de verte."
 
 # game/game_script_act1.rpy:2369
 translate spanish game_script_act1_478b9332:
@@ -920,7 +920,7 @@ translate spanish game_script_act1_fb1c5db2:
 translate spanish game_script_act1_f01d2128:
 
     # n e1a mh "[player], I got your messages..."
-    n e1a mh "Vi lo que me mandaste, [player]..., "
+    n e1a mh "Vi lo que me mandaste, [player]...,"
 
 # game/game_script_act1.rpy:2418
 translate spanish game_script_act1_f1a9f5ac:
@@ -1070,7 +1070,7 @@ translate spanish game_script_act1_9adb1f0c:
 translate spanish game_script_act1_a79adc45:
 
     # "But still, I'm not convinced."
-    "Aún así, sigue sin convencerme."
+    "Aun así, sigue sin convencerme."
 
 # game/game_script_act1.rpy:2470
 translate spanish game_script_act1_26fcfdac:
@@ -1904,7 +1904,7 @@ translate spanish game_script_act1_e2d9bd71:
 translate spanish game_script_act1_19e54bdc:
 
     # n "Where were we last?"
-    n "¿por qué pagina lo dejamos?"
+    n "¿por qué página lo dejamos?"
 
 # game/game_script_act1.rpy:2833
 translate spanish game_script_act1_12838ed0:

@@ -4,7 +4,7 @@
 translate spanish game_script_act3_ae996f98:
 
     # "Bleary-eyed, I shift around where I lay, trying to wake myself up."
-    "Aún con la vista borrosa, trato de moverme en el sitio en el que me hallo acostado."
+    "Aun con la vista borrosa, trato de moverme en el sitio en el que me hallo acostado."
 
 # game/game_script_act3.rpy:28
 translate spanish game_script_act3_cea3da37:
@@ -520,7 +520,7 @@ translate spanish game_script_act3_cfcc2293:
 translate spanish game_script_act3_3e070954:
 
     # n mh "...but I didn’t mean to push you that hard."
-    n mh "Aún así, no quería presionarte tanto con el tema."
+    n mh "Aun así, no quería presionarte tanto con el tema."
 
 # game/game_script_act3.rpy:231
 translate spanish game_script_act3_dd5d3625:
@@ -982,7 +982,7 @@ translate spanish game_script_act3_8959b999:
 translate spanish game_script_act3_ddec3088:
 
     # "Skimming through, I notice the likes of the Debate Club, the Chess Club, the Soccer Club - hell, even the Anime Club."
-    "Al hojearlo, veo clubes como el de Debate, el de Ajedrez, el de Fútbol..., ​​joder, si hasta está el de Anime."
+    "Al hojearlo, veo clubes como el de Debate, el de Ajedrez, el de Fútbol..., joder, si hasta está el de Anime."
 
 # game/game_script_act3.rpy:427
 translate spanish game_script_act3_06f41fa6:
@@ -1936,7 +1936,7 @@ translate spanish game_script_act3_efc36c50:
 translate spanish game_script_act3_c29fbc7f:
 
     # "Still holding Natsuki's hand in mine, I nearly break into a run."
-    "Aún con la mano de Natsuki entrelazada en la mía, casi me pongo a correr."
+    "Aun con la mano de Natsuki entrelazada en la mía, casi me pongo a correr."
 
 # game/game_script_act3.rpy:807
 translate spanish game_script_act3_2fdf73bf:

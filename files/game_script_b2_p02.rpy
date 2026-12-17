@@ -716,7 +716,7 @@ translate spanish game_script_b2_818a9dc6:
 translate spanish game_script_b2_5fc242ef:
 
     # "It would've been a nice gift...{w}if it wasn't staged like a public toast."
-    "Habría sido un bonito detalle...{w}si no estuviese escenificado como un brindis público."
+    "Habría sido un bonito detalle...{w} si no estuviese escenificado como un brindis público."
 
 # game/game_script_b2.rpy:920
 translate spanish game_script_b2_197e3643:
@@ -758,7 +758,7 @@ translate spanish game_script_b2_aa2fe1c8:
 translate spanish game_script_b2_354155fa:
 
     # n e2b b2c mb "Uh...{w}y-yeah, it's good."
-    n e2b b2c mb "Eh...{w}s-sí, está bueno."
+    n e2b b2c mb "Eh...{w} s-sí, está bueno."
 
 # game/game_script_b2.rpy:935
 translate spanish game_script_b2_dbd98751:
@@ -1022,7 +1022,7 @@ translate spanish game_script_b2_763aead9:
 translate spanish game_script_b2_02664c74:
 
     # "I think I go-{nw}"
-    "Creo que ya lo ten-{nw}"
+    "Creo que ya lo ten...{nw}"
 
 # game/game_script_b2.rpy:1051
 translate spanish game_script_b2_4361961f:
@@ -1304,7 +1304,7 @@ translate spanish game_script_b2_6acd752b:
 translate spanish game_script_b2_ea4e0bdb:
 
     # s "Oh, well...{w}alright."
-    s "Oh, bueno...{w}vale."
+    s "Oh, bueno...{w} vale."
 
 # game/game_script_b2.rpy:1129
 translate spanish game_script_b2_a51a0f48:
@@ -1730,7 +1730,7 @@ translate spanish game_script_b2_b9356fd5:
 translate spanish game_script_b2_c758a0a2:
 
     # "Sometimes...{w}you just have to walk away."
-    "A veces...{w}solo hay que alejarse."
+    "A veces...{w} solo hay que alejarse."
 
 # game/game_script_b2.rpy:1275
 translate spanish game_script_b2_f8ac1185:

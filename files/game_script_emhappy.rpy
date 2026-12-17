@@ -130,5 +130,5 @@ translate spanish happyending_009f7003:
 translate spanish happyending_2c2ce6b4:
 
     # lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Show less{/a}"
-    lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Show less{/a}"
+    lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Mostrar menos{/a}"
 

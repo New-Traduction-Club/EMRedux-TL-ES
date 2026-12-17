@@ -764,7 +764,7 @@ translate spanish game_script_act2_bb90114c:
 translate spanish game_script_act2_dd4567b8:
 
     # "Interesting that neither of us addressed the elephant in the room."
-    "Es curioso como no hemos sido capaces de hablar de lo que ya es obvio."
+    "Es curioso cómo no hemos sido capaces de hablar de lo que ya es obvio."
 
 # game/game_script_act2.rpy:5335
 translate spanish game_script_act2_9488a742:
@@ -1250,7 +1250,7 @@ translate spanish game_script_act2_8905aa84:
 translate spanish game_script_act2_9cce1bd6:
 
     # "Just as we find our page, {nw}"
-    "En el mismo instante en el que encontramos por donde nos quedamos, {nw}"
+    "En el mismo instante en el que encontramos por dónde nos quedamos, {nw}"
 
 # game/game_script_act2.rpy:5507
 translate spanish game_script_act2_5cf6ee91:
@@ -1592,7 +1592,7 @@ translate spanish game_script_act2_d2b281d8:
 translate spanish game_script_act2_c936e1d0:
 
     # "Natsuki takes notice that I'm motioning towards Parfait Girls, and {nw}"
-    "Natsuki se percata de que le estoy señalando hacia Parfait girls {nw}"
+    "Natsuki se percata de que le estoy señalando hacia Parfait Girls {nw}"
 
 # game/game_script_act2.rpy:5646
 translate spanish game_script_act2_eaed2f68:

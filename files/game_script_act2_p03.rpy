@@ -123,7 +123,7 @@ translate spanish game_script_act2_adb0d1cd:
 translate spanish game_script_act2_72280072:
 
     # "I grab the apron slung over the oven door’s handle, and tie it around my waist."
-    "Cojo el delantal colgado de la manecilla de la puerta del horno y lo anudo alrededor de mi cintura"
+    "Cojo el delantal colgado de la manecilla de la puerta del horno y lo anudo alrededor de mi cintura."
 
 # game/game_script_act2.rpy:1336
 translate spanish game_script_act2_8414bbd4:
@@ -1809,7 +1809,7 @@ translate spanish game_script_act2_f692aedc:
 translate spanish game_script_act2_2d593ffc:
 
     # n mb b2a "I always liked a sriarcha and sesame marinade, "
-    n mb b2a "Yo siempre aliño con sriarcha y sésamo, "
+    n mb b2a "Yo siempre aliño con sriracha y sésamo, "
 
 # game/game_script_act2.rpy:1923
 translate spanish game_script_act2_092ae8ff:

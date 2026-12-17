@@ -218,7 +218,7 @@ translate spanish game_script_act2_c20b1a05:
 translate spanish game_script_act2_f391f15c:
 
     # "I instinctively go to suck the blood drawn from my {i}horrific{/i} injury."
-    "Por instinto, me meto el dedo en la boca para chupar la sangre que proviene de la horripilante herida que acabo de hacerme.."
+    "Por instinto, me meto el dedo en la boca para chupar la sangre que proviene de la horripilante herida que acabo de hacerme..."
     
 # game/game_script_act2.rpy:2788
 translate spanish game_script_act2_885f29f8:
@@ -254,7 +254,7 @@ translate spanish game_script_act2_80d2c11f:
 translate spanish game_script_act2_9c168f72:
 
     # "I hand over the blazer and needle to Natsuki and she continues where I left off."
-    "Le doy la chaqueta y la aguja y continua desde donde lo dejé."
+    "Le doy la chaqueta y la aguja y continúa desde donde lo dejé."
 
 # game/game_script_act2.rpy:2806
 translate spanish game_script_act2_83e527c4:
@@ -674,7 +674,7 @@ translate spanish game_script_act2_b4304b2e:
 translate spanish game_script_act2_55296d20:
 
     # "I fake a hearty sigh."
-    "Finjo proferar un suspiro."
+    "Finjo proferir un suspiro."
 
 # game/game_script_act2.rpy:2977
 translate spanish game_script_act2_68408c40:
@@ -806,7 +806,7 @@ translate spanish game_script_act2_2c995e90:
 translate spanish game_script_act2_41e84c6b:
 
     # n cross b1f e1d mb "Like one of Pavlov's dogs?"
-    n cross b1f e1d mb "¿Como uno de los perros de Pavlov? (Nota del traductor: experimento de Ivan Pavlov para entrenar a los perros y enseñarles a salivar con estímulos)"
+    n cross b1f e1d mb "¿Como uno de los perros de Pavlov? (Nota del traductor: experimento de Iván Pávlov para entrenar a los perros y enseñarles a salivar con estímulos)"
 
 # game/game_script_act2.rpy:3009
 translate spanish game_script_act2_539280e9:
@@ -1916,7 +1916,7 @@ translate spanish game_script_act2_3f648349:
 translate spanish game_script_act2_da3da00f:
 
     # mc "What’s the time?"
-    mc "¿Que... hora es?"
+    mc "¿Qué hora es?"
 
 # game/game_script_act2.rpy:3371
 translate spanish game_script_act2_f7f91826:

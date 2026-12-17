@@ -356,7 +356,7 @@ translate spanish game_script_act2_94e64a54:
 translate spanish game_script_act2_28cdd0a7:
 
     # mc "Yuri runs?"
-    mc "Ah, pero... ¿Yuri corre!"
+    mc "Ah, pero... ¿Yuri corre?"
 
 # game/game_script_act2.rpy:4295
 translate spanish game_script_act2_7a41cedf:
@@ -1712,7 +1712,7 @@ translate spanish game_script_act2_83078e78:
 translate spanish game_script_act2_a2baaf17:
 
     # mc "{i}Too{/i}, I love you too."
-    mc "T-Tambien me gustas. Me gustas también."
+    mc "T-También me gustas. Me gustas también."
 
 # game/game_script_act2.rpy:4883
 translate spanish game_script_act2_7e0d6ffc:
@@ -1754,7 +1754,7 @@ translate spanish game_script_act2_81709362:
 translate spanish game_script_act2_eefa66cd:
 
     # n "Of course I do, I’ve said it twice now!"
-    n "¡Pues claro, idiota! Me has hecho decirlo dos veces "
+    n "¡Pues claro, idiota! Me has hecho decirlo dos veces!"
 
 # game/game_script_act2.rpy:4894
 translate spanish game_script_act2_cd421601:

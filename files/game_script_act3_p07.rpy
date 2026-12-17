@@ -158,13 +158,13 @@ translate spanish temp_label_66bc8ffd:
 translate spanish temp_label_3cec1dd0:
 
     # s mh "Speaking of...{w=0.5}{nw}{done}I tried to tell you."
-    s mh "Hablando de eso...{w=0.5}{nw}{done}intenté decírtelo."
+    s mh "Hablando de eso...{w=0.5}{nw}{done} intenté decírtelo."
 
 # game/game_script_act3.rpy:5065
 translate spanish temp_label_f2578ce2:
 
     # s "Speaking of...{fast}I tried to tell you."
-    s "Hablando de eso...{fast}intenté decírtelo."
+    s "Hablando de eso...{fast} intenté decírtelo."
 
 # game/game_script_act3.rpy:5067
 translate spanish temp_label_05500ff6:
@@ -248,31 +248,31 @@ translate spanish temp_label_e1554201_1:
 translate spanish temp_label_f3cc4b1e:
 
     # "{i}'You...may want to stay in the area if you plan on pressing charges.'{/i}"
-    "'Quizá debería quedarse por la zona si piensa presentar cargos.'"
+    "'Quizá debería quedarse por la zona si piensa presentar cargos'."
 
 # game/game_script_act3.rpy:5144
 translate spanish temp_label_48c3f5f4:
 
     # "{i}'Sorry to have taken up so much of your time. We just needed to ensure your safety.'{/i}"
-    "'Sentimos haberle quitado tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo.'"
+    "'Sentimos haberle quitado tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo'."
 
 # game/game_script_act3.rpy:5145
 translate spanish temp_label_abd7b980:
 
     # "{i}'We’re gonna have to ask for an official statement from both of you, and this ’Natsuki’.'{/i}"
-    "'Tendremos que pedir una declaración oficial a ambos, y también a esta «Natsuki».'"
+    "'Tendremos que pedir una declaración oficial a ambos, y también a esta «Natsuki»'."
 
 # game/game_script_act3.rpy:5146
 translate spanish temp_label_1c060b28:
 
     # "{i}'Oh, I understand fully. You can come to the station whenever you’re ready.'{/i}"
-    "'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando esté listo.'"
+    "'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando esté listo'."
 
 # game/game_script_act3.rpy:5147
 translate spanish temp_label_cd4a0e92:
 
     # "{i}'If what you’re saying is accurate, we’re gonna need one hell of a statement.'{/i}"
-    "'Si lo que nos cuenta es cierto, vamos a necesitar una declaración en condiciones.'"
+    "'Si lo que nos cuenta es cierto, vamos a necesitar una declaración en condiciones'."
 
 # game/game_script_act3.rpy:5148
 translate spanish temp_label_4448bdb4:
@@ -854,7 +854,7 @@ translate spanish temp_label_c9e39519:
 translate spanish temp_label_9e790b27:
 
     # n "{i}'Oh hey guys, come on in. By the way, this is all because I have an abuse victim in my house, {b}funny story{/b}!'{/i}"
-    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Una historia divertidísima!'"
+    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Una historia divertidísima!'."
 
 # game/game_script_act3.rpy:5372
 translate spanish temp_label_b5b6e98f:
@@ -1226,7 +1226,7 @@ translate spanish temp_label_5a6c2418:
 translate spanish temp_label_ac7f986c:
 
     # "Alone, I trek to school."
-    "Solo, voy caminando al insti."
+    "Solo voy caminando al insti."
 
 # game/game_script_act3.rpy:5509
 translate spanish temp_label_39e9cb61:
@@ -1946,7 +1946,7 @@ translate spanish temp_label_7c0f997e:
 translate spanish temp_label_5def76b9:
 
     # mc "Gasoline on the fucking carpet-- he nearly burnt the fucking place down!!"
-    mc "¡Gasolina por la puta alfombra... casi quema la puta casa!!"
+    mc "¡¡Gasolina por la puta alfombra... casi quema la puta casa!!"
 
 # game/game_script_act3.rpy:5781
 translate spanish temp_label_afaf446e:

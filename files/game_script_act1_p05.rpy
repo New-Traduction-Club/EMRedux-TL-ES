@@ -776,7 +776,7 @@ translate spanish game_script_act1_c3ec95ce:
 translate spanish game_script_act1_f4cd2ace:
 
     # "But still, the fact they've been this close and Yuri is still so secretive..."
-    "Pero, aún así, me pone los pelos de punta que lleven tantos años relacionándose y ella siga siendo tan reservada..."
+    "Pero, aun así, me pone los pelos de punta que lleven tantos años relacionándose y ella siga siendo tan reservada..."
 
 # game/game_script_act1.rpy:3170
 translate spanish game_script_act1_aa841983:
@@ -1088,7 +1088,7 @@ translate spanish game_script_act1_312a241f:
 translate spanish game_script_act1_c4a7365b:
 
     # y lup ml e2a "I-I didn't know it was both of you...!"
-    y lup ml e2a "¡E-Es que no sabía que estábais los dos...!"
+    y lup ml e2a "¡E-Es que no sabía que estabais los dos...!"
 
 # game/game_script_act1.rpy:3262
 translate spanish game_script_act1_94004a03:

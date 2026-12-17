@@ -370,7 +370,7 @@ translate spanish game_script_b3_16b09f13:
 translate spanish game_script_b3_a9c65573:
 
     # n "Well, screaming bloody murder in your sleep, and staring out the window like a madman at 5 in the morning?"
-    n "bueno, gritando como si te estuvieran matando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
+    n "¿bueno, gritando como si te estuvieran matando mientras duermes y mirando por la ventana como un loco a las cinco de la mañana?"
 
 # game/game_script_b3.rpy:159
 translate spanish game_script_b3_6f193734:
@@ -1168,7 +1168,7 @@ translate spanish game_script_b3_c41bf4ad:
 translate spanish game_script_b3_d2f00921:
 
     # mc "-and I'm scared that you're not getting the help you need because you're afraid of actually making him face the consequences of his actions!"
-    mc "y me da miedo que no estés recibiendo la ayuda que necesitas porque te da miedo que tenga que pagar por lo que ha hecho!"
+    mc "¡y me da miedo que no estés recibiendo la ayuda que necesitas porque te da miedo que tenga que pagar por lo que ha hecho!"
 
 # game/game_script_b3.rpy:443
 translate spanish game_script_b3_86b90ea8:
@@ -1942,7 +1942,7 @@ translate spanish game_script_b3_a4ea137b:
 translate spanish game_script_b3_02fdfdbb:
 
     # "Maybe...{w}maybe he would be okay with it."
-    "Quizá...{w}quizá le parecería bien."
+    "Quizá...{w} quizá le parecería bien."
 
 # game/game_script_b3.rpy:690
 translate spanish game_script_b3_0d1f193c:

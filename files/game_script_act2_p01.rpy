@@ -1354,13 +1354,13 @@ translate spanish game_script_act2_ed431a4d:
 translate spanish game_script_act2_cc9648f5:
 
     # mc "Did she happen to tell you {i}why{/i} I was scared?"
-    mc "¿Llegó a decirte el por qué de ese miedo?"
+    mc "¿Llegó a decirte el porqué de ese miedo?"
 
 # game/game_script_act2.rpy:460
 translate spanish game_script_act2_ea23ff3d:
 
     # n "I dunno."
-    n "Ni idea. "
+    n Ni idea."
 
 # game/game_script_act2.rpy:462
 translate spanish game_script_act2_dd148d71:
@@ -1540,7 +1540,7 @@ translate spanish game_script_act2_b51cadce:
 translate spanish game_script_act2_d57f7fd7:
 
     # mc "We agreed that I wasn't gonna do all the work for her, and that she had to put in most of the effort. However, I promised I would always be there for when she needs it."
-    mc "Quedamos en que no haría todo el trabajo y que ella tenía que poner un gran porcentaje de su esfuerzo. Aún así, le dije que estaba ahí para lo que necesitase."
+    mc "Quedamos en que no haría todo el trabajo y que ella tenía que poner un gran porcentaje de su esfuerzo. Aun así, le dije que estaba ahí para lo que necesitase."
 
 # game/game_script_act2.rpy:508
 translate spanish game_script_act2_3568b85a:

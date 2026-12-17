@@ -764,7 +764,7 @@ translate spanish game_script_act1_ae4b72c8:
 translate spanish game_script_act1_a2d5b650:
 
     # m "I was in a panic and everyone was staring at us."
-    m "Era un un momento crítico y todo el mundo nos enfilaba con la mirada."
+    m "Era un momento crítico y todo el mundo nos enfilaba con la mirada."
 
 # game/game_script_act1.rpy:938
 translate spanish game_script_act1_378074a4:
@@ -908,7 +908,7 @@ translate spanish game_script_act1_155fd8c4:
 translate spanish game_script_act1_4cf05e0b:
 
     # "It's not like her to skip like this..."
-    "No le pega mucho desparecer sin avisar."
+    "No le pega mucho desaparecer sin avisar."
 
 # game/game_script_act1.rpy:978
 translate spanish game_script_act1_ff83d10f:
@@ -1010,7 +1010,7 @@ translate spanish game_script_act1_e7bbab77:
 translate spanish game_script_act1_e0c0d21d:
 
     # "Am I just seeing things?"
-    "¿... o es que estoy empezando a imaginarme cosas?"
+    "¿O es que estoy empezando a imaginarme cosas?"
 
 # game/game_script_act1.rpy:1013
 translate spanish game_script_act1_a20cefa7_3:
@@ -1298,7 +1298,7 @@ translate spanish game_script_act1_9c91b823:
 translate spanish game_script_act1_6a2d4946:
 
     # mc "That's all I can say for now."
-    mc "Hasta aqui puedo leer."
+    mc "Hasta aquí puedo leer."
 
 # game/game_script_act1.rpy:1125
 translate spanish game_script_act1_058853c8:
@@ -1376,7 +1376,7 @@ translate spanish game_script_act1_87362667:
 translate spanish game_script_act1_ad10452e:
 
     # "However, if {i}she{/i} is lying to me, of all people..."
-    "Aún así: si ha decidido mentirme a mí, de todas las personas que conoce...,"
+    "Aun así: si ha decidido mentirme a mí, de todas las personas que conoce...,"
 
 # game/game_script_act1.rpy:1145
 translate spanish game_script_act1_2906ece8:
@@ -1634,7 +1634,7 @@ translate spanish game_script_act1_9dd235a7:
 translate spanish game_script_act1_3b85e247:
 
     # m "Just in case the others show up tomorrow, I’d like you two to write poems, if you can."
-    m "Si, por lo que sea, las otras dos deciden aparecer mañana..., me gustaría que Yuri y tú tuviéseis un poema preparado."
+    m "Si, por lo que sea, las otras dos deciden aparecer mañana..., me gustaría que Yuri y tú tuvieseis un poema preparado."
 
 # game/game_script_act1.rpy:1243
 translate spanish game_script_act1_9e46a18f:

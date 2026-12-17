@@ -1246,7 +1246,7 @@ translate spanish game_script_b2_85503a8c:
 translate spanish game_script_b2_60ccb89f:
 
     # extend "a-and a relaxant!"
-    extend "¡y-y relajante!"
+    extend " ¡y-y relajante!"
 
 # game/game_script_b2.rpy:400
 translate spanish game_script_b2_5fe4f4bf:

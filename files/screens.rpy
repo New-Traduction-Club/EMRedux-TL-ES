@@ -84,7 +84,7 @@ translate spanish strings:
 
     # game/screens.rpy:931
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new "{#file_time}%A, %B %d %Y, %H:%M"
+    new "{#file_time}%A, %d de %B de %Y, %H:%M"
 
     # game/screens.rpy:931
     old "empty slot"
@@ -116,7 +116,7 @@ translate spanish strings:
 
     # game/screens.rpy:1048
     old "Ultra Wide Resolution (21:9)"
-    new "Resolución Ultraancha (21:9)"
+    new "Resolución ultraancha (21:9)"
 
     # game/screens.rpy:1056
     old "Rollback Side"

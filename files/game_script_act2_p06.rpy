@@ -314,7 +314,7 @@ translate spanish game_script_act2_59d413f0:
 translate spanish game_script_act2_3b24dde0:
 
     # "Hanging my coat back up, I waltz straight into the kitchen and begin digging through the cupboards."
-    "Cuelgo la chaqueta y, en la cocina, empiezo a hurgar en los armarios"
+    "Cuelgo la chaqueta y, en la cocina, empiezo a hurgar en los armarios."
 
 # game/game_script_act2.rpy:3535
 translate spanish game_script_act2_fbe91647:
@@ -608,7 +608,7 @@ translate spanish game_script_act2_0c46a54d:
 translate spanish game_script_act2_7e00e9ab:
 
     # mc "Anyway..."
-    mc "Aún así...,"
+    mc "Aun así...,"
 
 # game/game_script_act2.rpy:3621
 translate spanish game_script_act2_ab433a9b:
@@ -1346,7 +1346,7 @@ translate spanish game_script_act2_01a16d39:
 translate spanish game_script_act2_89ef88f1:
 
     # n b1c mb "D-don't be such a worrywort, [player]."
-    n b1c mb "¡No seas tan desosegado, [player]!"
+    n b1c mb "¡No seas tan desasosegado, [player]!"
 
 # game/game_script_act2.rpy:3948
 translate spanish game_script_act2_5e0d92de:

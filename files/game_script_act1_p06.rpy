@@ -8,7 +8,7 @@ translate spanish game_script_act1_14fd31ad:
 translate spanish game_script_act1_3f741664:
 
     # y mg e1d b2a "I...think the best you can do is to be supportive, in a {i}laissiez-faire{/i} fashion."
-    y mg e1d b2a "Creo que lo mejor es... ayudarlas sin ayudar. Hacerlo a modo 'laissiez-faire'."
+    y mg e1d b2a "Creo que lo mejor es... ayudarlas sin ayudar. Hacerlo a modo 'laissez-faire'."
 
 # game/game_script_act1.rpy:3507
 translate spanish game_script_act1_a99bda82:
@@ -368,7 +368,7 @@ translate spanish game_script_act1_82a9bf46:
 translate spanish game_script_act1_a0bbf6ac:
 
     # "I give her the short version."
-    "Voy a contarle la versión súperreducida."
+    "Voy a contarle la versión superreducida."
 
 # game/game_script_act1.rpy:3610
 translate spanish game_script_act1_983f2d16:
@@ -566,7 +566,7 @@ translate spanish game_script_act1_33e00a6d:
 translate spanish game_script_act1_aa69468d:
 
     # "But...{w}I do want to encourage her in this."
-    "Pero me gustaria...{w} animarla."
+    "Pero me gustaría...{w} animarla."
 
 # game/game_script_act1.rpy:3668
 translate spanish game_script_act1_d190f190:
@@ -758,7 +758,7 @@ translate spanish game_script_act1_b4945f8c:
 translate spanish game_script_act1_4c59a11a:
 
     # "Christ, I look like a home invader."
-    "Dios, parezco un asalta casas."
+    "Dios, parezco un asaltacasas."
 
 # game/game_script_act1.rpy:3724
 translate spanish game_script_act1_f5db54fb:
@@ -1184,7 +1184,7 @@ translate spanish game_script_act1_bd480219:
 translate spanish game_script_act1_cee23ae9:
 
     # "But, I don’t exactly have many options here."
-    "Pero claro, no tengo nucho donde elegir."
+    "Pero claro, no tengo mucho donde elegir."
 
 # game/game_script_act1.rpy:3814
 translate spanish game_script_act1_aeedfacb:

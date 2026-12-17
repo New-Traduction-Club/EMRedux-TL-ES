@@ -832,7 +832,7 @@ translate spanish game_script_b1_b7d3d1f7:
 translate spanish game_script_b1_16a857bb:
 
     # s e1b mg b2b "Even though I know people like you and [player] are gonna be supportive of it, none of that makes me any less worried."
-    s e1b mg b2b "Aunque sé que gente como tú y [player] me vais a apoyar, eso no hace que esté menos preocupada."
+    s e1b mg b2b "Aunque sé que tú y [player] me vais a apoyar, eso no hace que esté menos preocupada."
 
 # game/game_script_b1.rpy:248
 translate spanish game_script_b1_9ec21d63:

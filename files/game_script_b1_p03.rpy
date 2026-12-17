@@ -698,13 +698,13 @@ translate spanish game_script_b1_70b8db6e:
 translate spanish game_script_b1_c46e6dbd:
 
     # y "That was different. She seemed...{w}{nw}{done}{i}to be a little sus.{/i}"
-    y "Eso fue distinto. Parecía...{w}{nw}{done}asustada."
+    y "Eso fue distinto. Parecía...{w}{nw}{done} asustada."
 
 # game/game_script_b1.rpy:1587
 translate spanish game_script_b1_521ac714:
 
     # y "That was different. She seemed...{fast}{i}scared{/i}."
-    y "Eso fue distinto. Parecía...{fast}asustada."
+    y "Eso fue distinto. Parecía...{fast} asustada."
 
 # game/game_script_b1.rpy:1588
 translate spanish game_script_b1_aa7371b8:
@@ -728,13 +728,13 @@ translate spanish game_script_b1_8ccccb0e:
 translate spanish game_script_b1_777c3c56:
 
     # mc e1b "Secondly...{w=0.8}{nw}{done}yeah, she's plenty scared."
-    mc e1b "En segundo lugar...{w=0.8}{nw}{done}sí, está muy asustada."
+    mc e1b "En segundo lugar...{w=0.8}{nw}{done} sí, está muy asustada."
 
 # game/game_script_b1.rpy:1594
 translate spanish game_script_b1_8bee54f3:
 
     # mc "Secondly...{fast}yeah, she's plenty scared."
-    mc "En segundo lugar...{fast}sí, está muy asustada."
+    mc "En segundo lugar...{fast} sí, está muy asustada."
 
 # game/game_script_b1.rpy:1595
 translate spanish game_script_b1_99c1c7e3:
@@ -950,7 +950,7 @@ translate spanish game_script_b1_d1d4f63d:
 translate spanish game_script_b1_dcda5c63:
 
     # mc ldown b1e "I...{w}found Sayori when she..."
-    mc ldown b1e "Yo...{w}encontré a Sayori cuando ella..."
+    mc ldown b1e "Yo...{w} encontré a Sayori cuando ella..."
 
 # game/game_script_b1.rpy:1668
 translate spanish game_script_b1_94004a03:
@@ -1124,7 +1124,7 @@ translate spanish game_script_b1_84b14200:
 translate spanish game_script_b1_ac74e6f6:
 
     # "I like [player], but...{w}I hope this ends soon."
-    "Me gusta [player], pero...{w}espero que esto termine pronto."
+    "Me gusta [player], pero...{w} espero que esto termine pronto."
 
 # game/game_script_b1.rpy:1702
 translate spanish game_script_b1_5c074ee7:
@@ -1274,7 +1274,7 @@ translate spanish game_script_b1_67c564ff:
 translate spanish game_script_b1_e57a8ed5:
 
     # y "Uhm...{w}just to let you know..."
-    y "Ehm...{w}solo para que lo sepas..."
+    y "Ehm...{w} solo para que lo sepas..."
 
 # game/game_script_b1.rpy:1744
 translate spanish game_script_b1_9de85d64:

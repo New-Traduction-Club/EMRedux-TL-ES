@@ -1216,7 +1216,7 @@ translate spanish game_script_b1_b6578333:
 translate spanish game_script_b1_21f73cfe:
 
     # "I do nothing but simply tap my open bag, where the black cover of {i}The Portrait of Markov{/i} protrudes."
-    "Me limito a dar unos golpecitos en mi mochila abierta, de la que sobresale la cubierta negra de {i}El retrato de Markov{/i}."
+    "Me limito a dar unos golpecitos en mi mochila abierta, de la que sobresale la cubierta negra de El retrato de Markov."
 
 # game/game_script_b1.rpy:372
 translate spanish game_script_b1_06141107:
@@ -1390,7 +1390,7 @@ translate spanish game_script_b1_28ccbab3:
 translate spanish game_script_b1_ac216193:
 
     # "I don't dare to look back, instead pulling out {i}The Portrait of Markov{/i} from my bag."
-    "No me atrevo a devolver la mirada; en su lugar, saco {i}El retrato de Markov{/i} de la mochila."
+    "No me atrevo a devolver la mirada; en su lugar, saco El retrato de Markov de la mochila."
 
 # game/game_script_b1.rpy:432
 translate spanish game_script_b1_071bbf06:

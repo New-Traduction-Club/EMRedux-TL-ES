@@ -1084,7 +1084,7 @@ translate spanish game_script_b3_7e373ab0:
 translate spanish game_script_b3_b972d184:
 
     # n "{b}They. {w}Will. {w}Not. {w}Do. {w}A. {w}Damn. {w}Thing.{/b}"
-    n "{b}No. {w}Van. {w}A. {w}Hacer. {w}Una. {w}Puta. {w}Mierda.{/b}"
+    n "No. {w}Van. {w}A. {w}Hacer. {w}Una. {w}Puta. {w}Mierda."
 
 # game/game_script_b3.rpy:411
 translate spanish game_script_b3_a871be81:

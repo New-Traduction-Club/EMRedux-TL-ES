@@ -518,7 +518,7 @@ translate spanish game_script_b1_14fd31ad:
 translate spanish game_script_b1_7d50a264:
 
     # y "I...think the best you can do is to be supportive, in a {i}laissiez-faire{/i} fashion."
-    y "Creo que lo mejor que puedes hacer es apoyarlas, de una forma {i}laissez-faire{/i}."
+    y "Creo que lo mejor que puedes hacer es apoyarlas, de una forma laissez-faire."
 
 # game/game_script_b1.rpy:1541
 translate spanish game_script_b1_a99bda82:

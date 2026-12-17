@@ -518,7 +518,7 @@ translate spanish game_script_b2_a9257b4f:
 translate spanish game_script_b2_ffc0f798:
 
     # "{i}'It's okay to need help.'{/i}"
-    "{i}'No pasa nada por necesitar ayuda.'{/i}"
+    "'No pasa nada por necesitar ayuda.'"
 
 # game/game_script_b2.rpy:1488
 translate spanish game_script_b2_3ac057a9:

@@ -746,7 +746,7 @@ translate spanish test_0c841c95:
 translate spanish test_fe320f17:
 
     # n "{i}'The Speed of Progress: The Industrial Revolution.'{/i}"
-    n "{i}'La velocidad del progreso: la Revolución Industrial.'{/i}"
+    n "'La velocidad del progreso: la Revolución Industrial.'"
 
 # game/game_script_b3.rpy:1712
 translate spanish test_2063aa8f:
@@ -890,7 +890,7 @@ translate spanish test_54bff56d:
 translate spanish test_6001df7e:
 
     # n "{i}'Where can we still see the impacts of the Industrial Revolution today?'{/i}"
-    n "{i}'¿Dónde podemos seguir viendo hoy el impacto de la Revolución Industrial?'{/i}"
+    n "'¿Dónde podemos seguir viendo hoy el impacto de la Revolución Industrial?'"
 
 # game/game_script_b3.rpy:1764
 translate spanish test_3b03af52:
@@ -1790,37 +1790,37 @@ translate spanish test_d6667573:
 translate spanish test_a55d02cc:
 
     # "{i}'I’m sorry for running...'{/i}"
-    "{i}'Siento haberme ido...'{/i}"
+    "'Siento haberme ido...'"
 
 # game/game_script_b3.rpy:2051
 translate spanish test_42118a79:
 
     # "{i}'...eating away at me...'{/i}"
-    "{i}'me está carcomiendo por dentro...'{/i}"
+    "'me está carcomiendo por dentro...'"
 
 # game/game_script_b3.rpy:2053
 translate spanish test_011a9796:
 
     # "{i}'...Dad has your address'{/i}"
-    "{i}'mi padre tiene tu dirección'{/i}"
+    "'mi padre tiene tu dirección'"
 
 # game/game_script_b3.rpy:2055
 translate spanish test_4a011956:
 
     # "{i}'...so fucking dumb...'{/i}"
-    "{i}'he sido tan jodidamente idiota...'{/i}"
+    "'he sido tan jodidamente idiota...'"
 
 # game/game_script_b3.rpy:2057
 translate spanish test_b1c4102b:
 
     # "{i}'I really do love you...'{/i}"
-    "{i}'Te quiero de verdad...'{/i}"
+    "'Te quiero de verdad...'"
 
 # game/game_script_b3.rpy:2059
 translate spanish test_67748cd8:
 
     # "{i}'...but I can’t stay here.'{/i}"
-    "{i}'pero no puedo quedarme aquí.'{/i}"
+    "'pero no puedo quedarme aquí.'"
 
 # game/game_script_b3.rpy:2061
 translate spanish test_9ca40255:

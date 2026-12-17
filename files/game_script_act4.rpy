@@ -622,19 +622,19 @@ translate spanish game_script_act4_63deea70:
 translate spanish game_script_act4_02252170:
 
     # "{i}There's nothing for you here.{/i}"
-    "{i}Aquí no te queda nada.{/i}"
+    "Aquí no te queda nada."
 
 # game/game_script_act4.rpy:180
 translate spanish game_script_act4_2d8bad8d:
 
     # "{i}Not anymore.{/i}"
-    "{i}Ya no.{/i}"
+    "Ya no."
 
 # game/game_script_act4.rpy:181
 translate spanish game_script_act4_5d5da67e:
 
     # "{i}Because of you.{/i}"
-    "{i}Por tu culpa.{/i}"
+    "Por tu culpa."
 
 # game/game_script_act4.rpy:183
 translate spanish game_script_act4_35322e45:
@@ -646,19 +646,19 @@ translate spanish game_script_act4_35322e45:
 translate spanish game_script_act4_3b08dd71:
 
     # "{i}It's your own fucking fault.{/i}"
-    "{i}Es tu puta culpa.{/i}"
+    "Es tu puta culpa."
 
 # game/game_script_act4.rpy:186
 translate spanish game_script_act4_b862f49d:
 
     # "{i}You're just delaying the inevitable.{/i}"
-    "{i}Solo estás retrasando lo inevitable.{/i}"
+    "Solo estás retrasando lo inevitable."
 
 # game/game_script_act4.rpy:187
 translate spanish game_script_act4_be2e6900:
 
     # "{i}So get it over with.{/i}."
-    "{i}Así que acaba de una vez.{/i}"
+    "Así que acaba de una vez."
 
 # game/game_script_act4.rpy:189
 translate spanish game_script_act4_05bcf7d2:
@@ -682,31 +682,31 @@ translate spanish game_script_act4_7480d9a0:
 translate spanish game_script_act4_3332b6cc:
 
     # "{i}Stop stalling it.{/i}"
-    "{i}Deja de dar largas.{/i}"
+    "Deja de dar largas."
 
 # game/game_script_act4.rpy:194
 translate spanish game_script_act4_290a9ab8:
 
     # "{i}Just a couple of terrifying seconds in exchange for an eternity of bliss.{/i}"
-    "{i}Solo un par de segundos aterradores a cambio de una eternidad de dicha.{/i}"
+    "Solo un par de segundos aterradores a cambio de una eternidad de dicha."
 
 # game/game_script_act4.rpy:195
 translate spanish game_script_act4_23bc9ae0:
 
     # "{i}Don’t think about it, do it.{/i}"
-    "{i}No lo pienses, hazlo.{/i}"
+    "No lo pienses, hazlo."
 
 # game/game_script_act4.rpy:196
 translate spanish game_script_act4_3194c0ac:
 
     # "{i}Fucking do it.{/i}"
-    "{i}Hazlo de una puta vez.{/i}"
+    "Hazlo de una puta vez."
 
 # game/game_script_act4.rpy:197
 translate spanish game_script_act4_cdec6e64:
 
     # "{i}Now.{/i}"
-    "{i}Ahora.{/i}"
+    "Ahora."
 
 # game/game_script_act4.rpy:202
 translate spanish game_script_act4_101e1af4:
@@ -1438,7 +1438,7 @@ translate spanish game_script_act4_e1554201_1:
 translate spanish game_script_act4_439f824f:
 
     # s "{b}NO!{/b}"
-    s "{b}¡NO!{/b}"
+    s "¡NO!"
 
 # game/game_script_act4.rpy:446
 translate spanish game_script_act4_cd1a5c07:

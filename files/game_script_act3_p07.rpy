@@ -248,49 +248,49 @@ translate spanish temp_label_e1554201_1:
 translate spanish temp_label_f3cc4b1e:
 
     # "{i}'You...may want to stay in the area if you plan on pressing charges.'{/i}"
-    "{i}'Quizá debería quedarse por la zona si piensa presentar cargos.'{/i}"
+    "'Quizá debería quedarse por la zona si piensa presentar cargos.'"
 
 # game/game_script_act3.rpy:5144
 translate spanish temp_label_48c3f5f4:
 
     # "{i}'Sorry to have taken up so much of your time. We just needed to ensure your safety.'{/i}"
-    "{i}'Sentimos haberle quitado tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo.'{/i}"
+    "'Sentimos haberle quitado tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo.'"
 
 # game/game_script_act3.rpy:5145
 translate spanish temp_label_abd7b980:
 
     # "{i}'We’re gonna have to ask for an official statement from both of you, and this ’Natsuki’.'{/i}"
-    "{i}'Tendremos que pedir una declaración oficial a ambos, y también a esta «Natsuki».'{/i}"
+    "'Tendremos que pedir una declaración oficial a ambos, y también a esta «Natsuki».'"
 
 # game/game_script_act3.rpy:5146
 translate spanish temp_label_1c060b28:
 
     # "{i}'Oh, I understand fully. You can come to the station whenever you’re ready.'{/i}"
-    "{i}'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando esté listo.'{/i}"
+    "'Ah, lo entiendo perfectamente. Puede pasarse por comisaría cuando esté listo.'"
 
 # game/game_script_act3.rpy:5147
 translate spanish temp_label_cd4a0e92:
 
     # "{i}'If what you’re saying is accurate, we’re gonna need one hell of a statement.'{/i}"
-    "{i}'Si lo que nos cuenta es cierto, vamos a necesitar una declaración en condiciones.'{/i}"
+    "'Si lo que nos cuenta es cierto, vamos a necesitar una declaración en condiciones.'"
 
 # game/game_script_act3.rpy:5148
 translate spanish temp_label_4448bdb4:
 
     # "{i}'You think you can get in touch with her?'{/i}"
-    "{i}'¿Cree que puede ponerse en contacto con ella?'{/i}"
+    "'¿Cree que puede ponerse en contacto con ella?'"
 
 # game/game_script_act3.rpy:5150
 translate spanish temp_label_4448bdb4_1:
 
     # "{i}'You think you can get in touch with her?'{/i}"
-    "{i}'¿Cree que puede ponerse en contacto con ella?'{/i}"
+    "'¿Cree que puede ponerse en contacto con ella?'"
 
 # game/game_script_act3.rpy:5151
 translate spanish temp_label_24b3dcb5:
 
     # "{i}'You think you can--'{/i}{nw}"
-    "{i}'¿Cree que puede...'{/i}{nw}"
+    "'¿Cree que puede...'{nw}"
 
 # game/game_script_act3.rpy:5167
 translate spanish temp_label_1eb3ebe0:
@@ -548,7 +548,7 @@ translate spanish temp_label_c1b3b1d0:
 translate spanish temp_label_a9525067:
 
     # n "Trust you to do {b}one{/b} thing."
-    n "Confiar en ti para hacer {b}una{/b} cosa."
+    n "Confiar en ti para hacer una cosa."
 
 # game/game_script_act3.rpy:5258
 translate spanish temp_label_cccc36f6:
@@ -848,13 +848,13 @@ translate spanish temp_label_fb6c426e:
 translate spanish temp_label_c9e39519:
 
     # n "{b}What the fuck is wrong with you?!{/b}"
-    n "{b}¡¿Qué coño te pasa?!{/b}"
+    n "¡¿Qué coño te pasa?!"
 
 # game/game_script_act3.rpy:5370
 translate spanish temp_label_9e790b27:
 
     # n "{i}'Oh hey guys, come on in. By the way, this is all because I have an abuse victim in my house, {b}funny story{/b}!'{/i}"
-    n "{i}'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. {b}¡Una historia divertidísima!{/b}'{/i}"
+    n "'Ah, hola, chicos, pasad. Por cierto, todo esto es porque tengo a una víctima de maltrato en casa. ¡Una historia divertidísima!'"
 
 # game/game_script_act3.rpy:5372
 translate spanish temp_label_b5b6e98f:
@@ -1844,7 +1844,7 @@ translate spanish temp_label_d2e3c4c2:
 translate spanish temp_label_39c3c378:
 
     # mc "{b}Oh, don’t you fucking go there.{/b}"
-    mc "{b}Ah, ni se te ocurra ir por ahí, joder.{/b}"
+    mc "Ah, ni se te ocurra ir por ahí, joder."
 
 # game/game_script_act3.rpy:5739
 translate spanish temp_label_c1fec242:
@@ -1922,7 +1922,7 @@ translate spanish temp_label_e5d1b4c7:
 translate spanish temp_label_28697548:
 
     # mc "She {i}knew{/i}!! She fucking {b}{i}knew{/i}{/b}!!!"
-    mc "¡¡Lo sabía!! ¡¡¡Ella lo {b}sabía{/b}, joder!!!"
+    mc "¡¡Lo sabía!! ¡¡¡Ella lo sabía, joder!!!"
 
 # game/game_script_act3.rpy:5768
 translate spanish temp_label_9f6824ea:

@@ -350,7 +350,7 @@ translate spanish game_script_b1_ec5f56eb:
 translate spanish game_script_b1_df0ad732:
 
     # mc "And Natsuki and I got really close too."
-    mc "Y con Natsuki también nos hemos hecho muy cercanos."
+    mc "Y con Natsuki también nos hemos acercado mucho."
 
 # game/game_script_b1.rpy:1488
 translate spanish game_script_b1_c22b9563:
@@ -866,7 +866,7 @@ translate spanish game_script_b1_8a083324:
 translate spanish game_script_b1_786c5db9:
 
     # mc e1b rup mb "Yeah, it's no problem."
-    mc e1b rup mb "No hay de qué."
+    mc e1b rup mb "No pasa nada."
 
 # game/game_script_b1.rpy:1642
 translate spanish game_script_b1_076489e0:
@@ -1556,7 +1556,7 @@ translate spanish game_script_b1_26b8e979:
 translate spanish game_script_b1_0870a246:
 
     # "How I could have reached out to [player] beyond a token attempt...if I wasn't such an idiot."
-    "Cómo podría haber estado ahí para [player] de verdad, y no solo de boquilla... si no fuera tan idiota."
+    "Cómo podría haberle ofrecido a [player] un apoyo de verdad, y no solo de compromiso... si no fuera tan idiota."
 
 # game/game_script_b1.rpy:1828
 translate spanish game_script_b1_7e37daca:

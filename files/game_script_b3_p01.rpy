@@ -364,13 +364,13 @@ translate spanish game_script_b3_0d7ed2cb:
 translate spanish game_script_b3_16b09f13:
 
     # n "You think maybe {i}now{/i} is the time to tell me what’s got you so..."
-    n "¿Y ahora sí me vas a decir qué te pasa para estar...?"
+    n "¿Y ahora sí me vas a decir qué te pasa?"
 
 # game/game_script_b3.rpy:157
 translate spanish game_script_b3_a9c65573:
 
     # n "Well, screaming bloody murder in your sleep, and staring out the window like a madman at 5 in the morning?"
-    n "¿Gritando como si te estuvieran matando en sueños y mirando por la ventana como un loco a las cinco de la mañana?"
+    n "¿Para estar gritando como si te estuvieran matando en sueños y mirando por la ventana como un loco a las cinco de la mañana?"
 
 # game/game_script_b3.rpy:159
 translate spanish game_script_b3_6f193734:
@@ -862,7 +862,7 @@ translate spanish game_script_b3_0c60958b:
 translate spanish game_script_b3_982f4a5e:
 
     # n "[player], if I stay, you’ll be in as much danger as I am!"
-    n "¡[player], si me quedo, estarás en tanto peligro como yo!"
+    n "¡[player], si me quedo, correrás tanto peligro como yo!"
 
 # game/game_script_b3.rpy:333
 translate spanish game_script_b3_81ba91d9:
@@ -1060,7 +1060,7 @@ translate spanish game_script_b3_195f691e:
 translate spanish game_script_b3_389c36d9:
 
     # "...and he'd be right."
-    "Y tendrá razón."
+    "Y tendría razón."
 
 # game/game_script_b3.rpy:402
 translate spanish game_script_b3_91ca9fc2:
@@ -1126,7 +1126,7 @@ translate spanish game_script_b3_c8a37af1:
 translate spanish game_script_b3_4d8b0e9a:
 
     # mc "But it’s this or he finds us, right?"
-    mc "Pero o es esto o nos encuentra, ¿no?"
+    mc "Pero o hacemos esto o nos encuentra, ¿no?"
 
 # game/game_script_b3.rpy:427
 translate spanish game_script_b3_129cd421:
@@ -1696,7 +1696,7 @@ translate spanish game_script_b3_688f52e6:
 translate spanish game_script_b3_16ea4cd1:
 
     # mc "But now it's like I can't go a second without imagining how everything will go wrong."
-    mc "Pero ahora no puedo pasar ni un segundo sin imaginarme todo saliendo mal."
+    mc "Pero ahora no puedo pasar ni un segundo sin pensar que todo va a salir mal."
 
 # game/game_script_b3.rpy:604
 translate spanish game_script_b3_9a208ddd:
@@ -1738,7 +1738,7 @@ translate spanish game_script_b3_5f7a2d89:
 translate spanish game_script_b3_4f966f07:
 
     # n "If anything, we dragged each other into this, so don't try to put all the blame on yourself."
-    n "Si acaso, nos hemos metido el uno al otro en esto, así que no intentes cargar con toda la culpa."
+    n "Si acaso, los dos nos hemos metido en esto, así que no intentes cargar con toda la culpa."
 
 # game/game_script_b3.rpy:620
 translate spanish game_script_b3_940107bb:

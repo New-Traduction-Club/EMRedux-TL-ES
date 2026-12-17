@@ -116,7 +116,7 @@ translate spanish game_script_b4_2b8a6016:
 translate spanish game_script_b4_bf275ae7:
 
     # s ce "I went into protection mode and never left."
-    s ce "Me puse en modo protectora y ya no salí de ahí."
+    s ce "Me puse a protegerlo y ya no salí de ahí."
 
 # game/game_script_b4.rpy:691
 translate spanish game_script_b4_4d63ddd3:
@@ -296,7 +296,7 @@ translate spanish game_script_b4_3c8e055f:
 translate spanish game_script_b4_7be16535:
 
     # s "Hey, it's okay."
-    s "Eh, no pasa nada."
+    s "Ya está, no pasa nada."
 
 # game/game_script_b4.rpy:751
 translate spanish game_script_b4_6fe078d4:
@@ -356,7 +356,7 @@ translate spanish game_script_b4_f7a8aa50:
 translate spanish game_script_b4_e25fd5ce:
 
     # s "Hey, hey..."
-    s "Eh, eh..."
+    s "Ya, ya..."
 
 # game/game_script_b4.rpy:772
 translate spanish game_script_b4_f227cebd:
@@ -392,7 +392,7 @@ translate spanish game_script_b4_8b27d5b9:
 translate spanish game_script_b4_dde9de25:
 
     # s "Hey, Monika?"
-    s "Oye, ¿Monika?"
+    s "Oye, Monika..."
 
 # game/game_script_b4.rpy:786
 translate spanish game_script_b4_cf9f876e:
@@ -422,7 +422,7 @@ translate spanish game_script_b4_9a046062:
 translate spanish game_script_b4_cbb946a8:
 
     # s "Even if it sounds wrong right now..."
-    s "Aunque ahora no te lo parezca..."
+    s "Aunque ahora no lo veas así..."
 
 # game/game_script_b4.rpy:796
 translate spanish game_script_b4_b9629171:
@@ -446,7 +446,7 @@ translate spanish game_script_b4_3602aba8:
 translate spanish game_script_b4_a68d7fd4:
 
     # m "I'll keep it in mind."
-    m "Me acordaré."
+    m "Lo tendré en cuenta."
 
 # game/game_script_b4.rpy:803
 translate spanish game_script_b4_06af509a:
@@ -836,7 +836,7 @@ translate spanish game_script_b4_7c524bf8:
 translate spanish game_script_b4_a6d6ad04:
 
     # s "Wish she was here?"
-    s "¿Ojalá estuviera aquí, no?"
+    s "¿Que ojalá estuviera aquí?"
 
 # game/game_script_b4.rpy:944
 translate spanish game_script_b4_befad206_1:
@@ -1124,7 +1124,7 @@ translate spanish game_script_b4_fc4d7c9b:
 translate spanish game_script_b4_d4fce0ea:
 
     # s "We...{w}could always do that if you want."
-    s "Podríamos...{w} hacerlo, si quieres."
+    s "Podríamos...{w} vernos, si quieres."
 
 # game/game_script_b4.rpy:1062
 translate spanish game_script_b4_ce2d1b99:

@@ -98,7 +98,7 @@ translate spanish game_script_act3_3ec25323:
 translate spanish game_script_act3_5716ff21:
 
     # n b1d "If anything, we dragged each other into this, so don't try to put all the blame on yourself."
-    n b1d "Si acaso, nos hemos metido los dos en esto. No te eches toda la culpa, ¿vale?"
+    n b1d "Si acaso, nos hemos arrastrado el uno al otro a esto. No te eches toda la culpa, ¿vale?"
 
 # game/game_script_act3.rpy:2483
 translate spanish game_script_act3_edf4b5b8:
@@ -242,7 +242,7 @@ translate spanish game_script_act3_b2fd5399:
 translate spanish game_script_act3_fc39726b:
 
     # mc "So we just have to keep our heads down until November."
-    mc "Solo tenemos que no llamar la atención hasta noviembre."
+    mc "Solo tenemos que pasar desapercibidos hasta noviembre."
 
 # game/game_script_act3.rpy:2529
 translate spanish game_script_act3_93fffb3b:
@@ -350,7 +350,7 @@ translate spanish game_script_act3_9302b213:
 translate spanish game_script_act3_b87fb7f5:
 
     # n b2a mb "You look pretty desperate for it."
-    n b2a mb "Tienes cara de no poder con el sueño."
+    n b2a mb "Se te cierran los ojos."
 
 # game/game_script_act3.rpy:2565
 translate spanish game_script_act3_3656a527:
@@ -512,7 +512,7 @@ translate spanish game_script_act3_746f59d1:
 translate spanish game_script_act3_9690e0e7:
 
     # n cross mh "How’re you feeling?"
-    n cross mh "¿Cómo te encuentras?"
+    n cross mh "¿Cómo estás?"
 
 # game/game_script_act3.rpy:2678
 translate spanish game_script_act3_f41bf4e6:
@@ -662,7 +662,7 @@ translate spanish game_script_act3_f59cb702:
 translate spanish game_script_act3_f7baf8b4:
 
     # mc "Ugh."
-    mc "Puaj."
+    mc "Uf."
 
 # game/game_script_act3.rpy:2723
 translate spanish game_script_act3_1bb96717:
@@ -692,7 +692,7 @@ translate spanish game_script_act3_8cc105c3:
 translate spanish game_script_act3_f16a939e:
 
     # mc "Still...it’s just, ugh."
-    mc "Pero aun así... puaj."
+    mc "Pero aun así... uf."
 
 # game/game_script_act3.rpy:2733
 translate spanish game_script_act3_969db15a:
@@ -1196,7 +1196,7 @@ translate spanish game_script_act3_882a1eb0:
 translate spanish game_script_act3_c785ac34:
 
     # n b1f e1b mg "I’m not sure I’d call it ’funny’..."
-    n b1f e1b mg "Yo no lo llamaría 'curioso'..."
+    n b1f e1b mg "Yo no le veo la gracia..."
 
 # game/game_script_act3.rpy:2894
 translate spanish game_script_act3_aa78d68c:
@@ -1268,7 +1268,7 @@ translate spanish game_script_act3_3a7a09ad:
 translate spanish game_script_act3_afed5fa2:
 
     # mc "Ugh, really?"
-    mc "Puaj, ¿en serio?"
+    mc "Uf, ¿en serio?"
 
 # game/game_script_act3.rpy:2917
 translate spanish game_script_act3_228e3b68:
@@ -1826,7 +1826,7 @@ translate spanish game_script_act3_491e2105:
 translate spanish game_script_act3_110874df:
 
     # n cross e1b mg "In fact, maybe it’d be better if she was here."
-    n cross e1b mg "A lo mejor es mejor que esté ella también."
+    n cross e1b mg "A lo mejor debería estar ella también."
 
 # game/game_script_act3.rpy:3142
 translate spanish game_script_act3_a05ab2c1:

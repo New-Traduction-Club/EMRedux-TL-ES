@@ -10,7 +10,7 @@ translate spanish firstrun_warning_22efec36:
 translate spanish firstrun_warning_a00105fa:
 
     # "[config.name] is a submod of Exit Music Redux, a Doki Doki Literature Club fan mod that is not affiliated in any way with Team Salvato."
-    "[config.name] es un submod de Exit Music Redux, un mod hecho por fans de Doki Doki Literature Club y sin afiliación con Team Salvato."
+    "[config.name] es un submod de Exit Music Redux, un mod hecho por fans de Doki Doki Literature Club que no está afiliado a Team Salvato."
 
 # game/splash.rpy:171
 translate spanish firstrun_warning_12775544:

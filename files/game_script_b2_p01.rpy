@@ -298,7 +298,7 @@ translate spanish game_script_b2_a07dcfac:
 translate spanish game_script_b2_9db75738:
 
     # "Another {i}‘please be home by 4:30, there’s a microwave lasagne in the fridge’{/i}."
-    "Otro 'vuelve a casa antes de las cuatro y media, hay lasaña precocinada en la nevera'."
+    "Otra de 'vuelve a casa antes de las cuatro y media, hay lasaña precocinada en la nevera'."
 
 # game/game_script_b2.rpy:100
 translate spanish game_script_b2_f5de9cf4:
@@ -502,7 +502,7 @@ translate spanish game_script_b2_dba1a4c1:
 translate spanish game_script_b2_d0a8854c:
 
     # "Kind of shot myself in the foot there."
-    "Me puse la zancadilla yo sola, vamos."
+    "Me salió el tiro por la culata, vamos."
 
 # game/game_script_b2.rpy:157
 translate spanish game_script_b2_8f7fddbb:
@@ -1264,7 +1264,7 @@ translate spanish game_script_b2_7b62cb8b:
 translate spanish game_script_b2_4ecaa647:
 
     # y e1d mb "Even I can’t deny that Natsuki's baking skills are...admittedly incomparable."
-    y e1d mb "Ni yo puedo negar que las dotes de repostería de Natsuki son... reconozcámoslo, incomparables."
+    y e1d mb "Ni yo puedo negar que las dotes de repostería de Natsuki son... hay que reconocerlo, incomparables."
 
 # game/game_script_b2.rpy:405
 translate spanish game_script_b2_9f9e7544:
@@ -1318,7 +1318,7 @@ translate spanish game_script_b2_07a3216a:
 translate spanish game_script_b2_cfdf3a16:
 
     # s "But I'm just saying...I've got a lie detector built-in."
-    s "Pero es que... tengo incorporado un detector de mentiras."
+    s "Pero es que... llevo un detector de mentiras incorporado."
 
 # game/game_script_b2.rpy:422
 translate spanish game_script_b2_bdc6236b:
@@ -1342,7 +1342,7 @@ translate spanish game_script_b2_d24f4c1e:
 translate spanish game_script_b2_90c717cc:
 
     # s "Ha! Knew it!"
-    s "¡Ja! ¡Lo sabía!"
+    s "¡Ajá! ¡Lo sabía!"
 
 # game/game_script_b2.rpy:428
 translate spanish game_script_b2_e5507e65:
@@ -1498,7 +1498,7 @@ translate spanish game_script_b2_bbed7fce:
 translate spanish game_script_b2_b89a01dc:
 
     # s "I should cut down on the sweets, really."
-    s "Debería reducir los dulces, la verdad."
+    s "Debería comer menos dulces, la verdad."
 
 # game/game_script_b2.rpy:476
 translate spanish game_script_b2_f0ae6324:
@@ -1768,7 +1768,7 @@ translate spanish game_script_b2_284c2e9c:
 translate spanish game_script_b2_1a159820:
 
     # y mh "O-oh, wow..."
-    y mh "A-Ah, guau..."
+    y mh "A-Ah, vaya..."
 
 # game/game_script_b2.rpy:571
 translate spanish game_script_b2_87fd0eb0:
@@ -1816,7 +1816,7 @@ translate spanish game_script_b2_9840dc8f:
 translate spanish game_script_b2_cff49ecb:
 
     # "Suddenly, the allure of all that yummy goodness is stripped, and only the bitter taste of deceit is left behind."
-    "De repente, el atractivo de toda esa delicia desaparece y solo queda el sabor amargo del engaño."
+    "De repente, todo eso tan rico deja de apetecerme y solo me queda el sabor amargo del engaño."
 
 # game/game_script_b2.rpy:583
 translate spanish game_script_b2_4f8f992a:

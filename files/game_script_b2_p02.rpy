@@ -26,7 +26,7 @@ translate spanish game_script_b2_cebe4372:
 translate spanish game_script_b2_f21a3ab9:
 
     # mc mh "This must have taken a lot of preparation."
-    mc mh "Debe de haber llevado mucha preparación."
+    mc mh "Debe de haberte llevado mucho prepararlo."
 
 # game/game_script_b2.rpy:668
 translate spanish game_script_b2_349bf337:
@@ -158,7 +158,7 @@ translate spanish game_script_b2_6a0f38b8:
 translate spanish game_script_b2_a0cdfd13:
 
     # "Noting the reception, Yuri whisks the new teapot away."
-    "Como ha gustado, Yuri se lleva la tetera nueva a toda prisa."
+    "Viendo que todos quieren, Yuri se lleva la tetera nueva a toda prisa."
 
 # game/game_script_b2.rpy:728
 translate spanish game_script_b2_edccf1e0:
@@ -614,7 +614,7 @@ translate spanish game_script_b2_dee4df1c:
 translate spanish game_script_b2_27a85725:
 
     # "She places four more tea bags into each cup and passes them around."
-    "Pone cuatro bolsitas más, una en cada taza, y las reparte."
+    "Pone las otras cuatro bolsitas, una en cada una de las demás tazas, y las reparte."
 
 # game/game_script_b2.rpy:878
 translate spanish game_script_b2_6f3260f5:
@@ -824,7 +824,7 @@ translate spanish game_script_b2_66f151ed:
 translate spanish game_script_b2_84547b41:
 
     # y "Why don't you all guess a flavor, and I'll let you know if you get it?"
-    y "¿Por qué no adivináis un sabor cada uno y os digo si acertáis?"
+    y "¿Por qué no decís un sabor cada uno y os digo si acertáis?"
 
 # game/game_script_b2.rpy:965
 translate spanish game_script_b2_38c1e422:
@@ -914,7 +914,7 @@ translate spanish game_script_b2_7a8d8466:
 translate spanish game_script_b2_48268a0c:
 
     # y "Huhu..."
-    y "Je, je..."
+    y "Ju, ju..."
 
 # game/game_script_b2.rpy:997
 translate spanish game_script_b2_7c38300f:
@@ -1454,7 +1454,7 @@ translate spanish game_script_b2_83cd95db:
 translate spanish game_script_b2_10f49f10:
 
     # m b1a e4b n1 mb "O-okay, everyone!"
-    m b1a e4b n1 mb "¡V-Vale, todo el mundo!"
+    m b1a e4b n1 mb "¡V-Vale, chicos!"
 
 # game/game_script_b2.rpy:1182
 translate spanish game_script_b2_eec4e2e4:
@@ -1472,7 +1472,7 @@ translate spanish game_script_b2_71489a70:
 translate spanish game_script_b2_cd03fcd3:
 
     # m lean "If you’d like to get yours ready, then we can pass them amongst each other, and..."
-    m lean "Si queréis preparar los vuestros, luego podemos pasárnoslos entre nosotros, y..."
+    m lean "Si queréis preparar los vuestros, luego nos los vamos pasando, y..."
 
 # game/game_script_b2.rpy:1190
 translate spanish game_script_b2_9f4d9c7f:
@@ -1514,7 +1514,7 @@ translate spanish game_script_b2_86caff0a:
 translate spanish game_script_b2_6459380b:
 
     # "{i}Low priority{/i}?"
-    "¿Prioridad baja?"
+    "¿Que no ha sido mi prioridad?"
 
 # game/game_script_b2.rpy:1204
 translate spanish game_script_b2_0b70e782:
@@ -1532,7 +1532,7 @@ translate spanish game_script_b2_51943f6f:
 translate spanish game_script_b2_6e8bef21:
 
     # s "Guys, you haven’t been low priority."
-    s "Chicos, no es que no hayáis sido mi prioridad."
+    s "Chicos, no es que no me importéis."
 
 # game/game_script_b2.rpy:1208
 translate spanish game_script_b2_b3ccfdd9:
@@ -1640,7 +1640,7 @@ translate spanish game_script_b2_d76a2d53:
 translate spanish game_script_b2_537e82a4:
 
     # m mi "I’m sure they don’t mind holding their poems back until---"
-    m mi "Estoy segura de que no les importa guardarse los poemas hasta..."
+    m mi "Estoy segura de que no les importa esperar con los poemas hasta..."
 
 # game/game_script_b2.rpy:1245
 translate spanish game_script_b2_d7b7cd4c:

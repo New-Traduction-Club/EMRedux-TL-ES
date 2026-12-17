@@ -898,7 +898,7 @@ translate spanish game_script_chuckending_90366fba:
 translate spanish game_script_chuckending_ed27cc34:
 
     # s "I know her 18th was...{w=0.6}{nw}"
-    s "Sé que cuando cumplió dieciocho fue... {w=0.6}{nw}"
+    s "Sé que el día que habría cumplido los 18 fue... {w=0.6}{nw}"
 
 # game/game_script_chuck.rpy:261
 translate spanish game_script_chuckending_5cf51962:
@@ -1000,7 +1000,7 @@ translate spanish game_script_chuckending_48778521:
 translate spanish game_script_chuckending_77ddfd15:
 
     # s "[player], the stove!"
-    s "¡[player], los fogones!"
+    s "¡[player], el fogón!"
 
 # game/game_script_chuck.rpy:300
 translate spanish game_script_chuckending_0cfde7a2:
@@ -1060,13 +1060,13 @@ translate spanish game_script_chuckending_20b61850:
 translate spanish game_script_chuckending_ea3cad20:
 
     # s "It’s...well, it’s got history now."
-    s "Es que... bueno, esta casa ya tiene una historia."
+    s "Es que... bueno, aquí ha pasado demasiado."
 
 # game/game_script_chuck.rpy:329
 translate spanish game_script_chuckending_fd60998e:
 
     # s "I know how hard you’re trying to get better, but I don’t imagine sleeping under the same roof as...y’know...is helping much."
-    s "Sé que te estás esforzando mucho por estar mejor, pero no creo que dormir bajo el mismo techo que... ya sabes, te ayude."
+    s "Sé que te estás esforzando mucho por estar mejor, pero no creo que dormir bajo el mismo techo que... ya sabes... te ayude mucho."
 
 # game/game_script_chuck.rpy:332
 translate spanish game_script_chuckending_92fa526a:
@@ -1264,7 +1264,7 @@ translate spanish game_script_chuckending_954c6461:
 translate spanish game_script_chuckending_7f895345:
 
     # s "How’s the arcade sound?"
-    s "¿Qué te parece ir a los recreativos?"
+    s "¿Qué te parece ir a las recreativas?"
 
 # game/game_script_chuck.rpy:406
 translate spanish game_script_chuckending_7c1d6d79:

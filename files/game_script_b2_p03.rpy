@@ -2,7 +2,7 @@
 translate spanish game_script_b2_e36836af:
 
     # n "{size=-6}Not like some...{size=-2}sick puppy {size=-2}you {size=-2}just {size=-2}{i}have{/i} {size=-2}to-...{/size}"
-    n "{size=-6}No como a un...{size=-2} perrito enfermo {size=-2}al que {size=-2}simplemente {size=-2}tienes que {size=-2}cuid...{/size}"
+    n "{size=-6}No como a un...{size=-2} cachorro enfermo {size=-2}al que {size=-2}sí o sí {size=-2}tienes que {size=-2}cuid...{/size}"
 
 # game/game_script_b2.rpy:1355
 translate spanish game_script_b2_346170c1:
@@ -122,7 +122,7 @@ translate spanish game_script_b2_e7ad241a:
 translate spanish game_script_b2_9a8fb0c3:
 
     # y e1a mb "I don't have to be home for a while, we can do that."
-    y e1a mb "No tengo que estar en casa hasta dentro de un rato. Podemos ir."
+    y e1a mb "No tengo que volver a casa hasta dentro de un rato. Podemos ir."
 
 # game/game_script_b2.rpy:1384
 translate spanish game_script_b2_25e3affa:
@@ -362,7 +362,7 @@ translate spanish game_script_b2_569246d0:
 translate spanish game_script_b2_ea68b608:
 
     # y "That's why I helped us leave as soon as possible."
-    y "Por eso he ayudado a que nos fuésemos lo antes posible."
+    y "Por eso te he ayudado a salir de allí lo antes posible."
 
 # game/game_script_b2.rpy:1450
 translate spanish game_script_b2_4e1e49cf:
@@ -1034,7 +1034,7 @@ translate spanish game_script_b2_722ed750:
 translate spanish game_script_b2_00c0f46d:
 
     # y b1b e1b n4 mk "I m-mean, like a therapist."
-    y b1b e1b n4 mk "Q-Quiero decir, una terapeuta."
+    y b1b e1b n4 mk "Q-Quiero decir, si vas a un terapeuta."
 
 # game/game_script_b2.rpy:1604
 translate spanish game_script_b2_4451a77a:
@@ -1202,7 +1202,7 @@ translate spanish game_script_b2_8bd99204:
 translate spanish game_script_b2_e2fcd9fe:
 
     # s "They didn't do anything to stop it."
-    s "No hicieron nada por detenerla."
+    s "No hicieron nada por pararlo."
 
 # game/game_script_b2.rpy:1639
 translate spanish game_script_b2_9edf9272:
@@ -1244,13 +1244,13 @@ translate spanish game_script_b2_84e7e934:
 translate spanish game_script_b2_c50e2bd1:
 
     # y b1a mg "As for [player], he might've been trapped in the middle."
-    y b1a mg "En cuanto a [player], puede que estuviese atrapado en medio."
+    y b1a mg "En cuanto a [player], puede que estuviese atrapado en medio de todo esto."
 
 # game/game_script_b2.rpy:1652
 translate spanish game_script_b2_2c29fc7e:
 
     # y b3c "Or maybe he was just confused, lost in what was going on."
-    y b3c "O quizá solo estaba confundido, perdido con todo lo que pasaba."
+    y b3c "O quizá solo estaba confundido, sin enterarse de lo que pasaba."
 
 # game/game_script_b2.rpy:1653
 translate spanish game_script_b2_753ed196:
@@ -1268,7 +1268,7 @@ translate spanish game_script_b2_d09561a9:
 translate spanish game_script_b2_5f1f8e7c:
 
     # y "...{i}Socially adept{/i}..."
-    y "hábil socialmente..."
+    y "sociable..."
 
 # game/game_script_b2.rpy:1661
 translate spanish game_script_b2_71ec04f4:
@@ -1454,7 +1454,7 @@ translate spanish game_script_b2_43ee7482:
 translate spanish game_script_b2_1ab1dd47:
 
     # y b1b "As long as Natsuki is accomodating..."
-    y b1b "Siempre que Natsuki se muestre receptiva..."
+    y b1b "Siempre que Natsuki esté de acuerdo..."
 
 # game/game_script_b2.rpy:1712
 translate spanish game_script_b2_34f89ea5:
@@ -1472,7 +1472,7 @@ translate spanish game_script_b2_036bd57a_1:
 translate spanish game_script_b2_424b9d2a:
 
     # y b2b e1b mg rup "I wouldn't be expected home until sunset..."
-    y b2b e1b mg rup "No tengo que estar en casa hasta el atardecer..."
+    y b2b e1b mg rup "No me esperan en casa hasta el atardecer..."
 
 # game/game_script_b2.rpy:1716
 translate spanish game_script_b2_221dd735:
@@ -1556,7 +1556,7 @@ translate spanish game_script_b2_f3eec696:
 translate spanish game_script_b2_884b9153:
 
     # y "Perhaps you should've worn your coat today?"
-    y "¿Quizá deberías haberte puesto el abrigo hoy?"
+    y "Quizá deberías haberte puesto el abrigo hoy, ¿no?"
 
 # game/game_script_b2.rpy:1743
 translate spanish game_script_b2_3e7f721c:

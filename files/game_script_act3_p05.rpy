@@ -140,7 +140,7 @@ translate spanish game_script_act3_7a538690:
 translate spanish game_script_act3_f835a42e:
 
     # n b1d e1c mg "Just no way to pay for it."
-    n b1d e1c mg "Solo que no tengo con qué pagarla."
+    n b1d e1c mg "Solo que no tengo dinero para hacerlo."
 
 # game/game_script_act3.rpy:3245
 translate spanish game_script_act3_a3e3e316:
@@ -920,7 +920,7 @@ translate spanish temp_label_eeddde0c:
 translate spanish temp_label_95b0c594:
 
     # m_phone "Ah, it's just a math test!"
-    m_phone "¡Bah, solo es un examen de mates!"
+    m_phone "¡Solo es un examen de mates!"
 
 # game/game_script_act3.rpy:3569
 translate spanish temp_label_d3f1a110:
@@ -1706,7 +1706,7 @@ translate spanish temp_label_c97fe112:
 translate spanish temp_label_d29501f6:
 
     # mc "Seeing how tonight’s going so far, I can’t be too sure."
-    mc "Con cómo va la noche, no estoy tan seguro."
+    mc "Tal y como va la noche, no estoy tan seguro."
 
 # game/game_script_act3.rpy:3967
 translate spanish temp_label_8619f2c6:

@@ -56,7 +56,7 @@ translate spanish test_d4d112c3:
 translate spanish test_ee99fb8c:
 
     # s "Since they don’t, y’know..."
-    s "Como ellas no, ya sabes..."
+    s "Como ellas no lo saben, ya sabes..."
 
 # game/game_script_b3.rpy:1451
 translate spanish test_ea23ff3d:
@@ -602,7 +602,7 @@ translate spanish test_bccbd589:
 translate spanish test_2eb30291:
 
     # n "I’ve got some history to catch up on, and we’ve both got the same math worksheet."
-    n "Yo tengo historia que recuperar y los dos tenemos la misma ficha de mates."
+    n "Yo tengo que ponerme al día con historia y los dos tenemos la misma ficha de mates."
 
 # game/game_script_b3.rpy:1654
 translate spanish test_f7baf8b4:
@@ -626,7 +626,7 @@ translate spanish test_dda309cb:
 translate spanish test_916a2364:
 
     # n "At least we’re kinda prepared for the math, right?"
-    n "Al menos las mates las llevamos medio preparadas, ¿no?"
+    n "Al menos en mates vamos medio preparados, ¿no?"
 
 # game/game_script_b3.rpy:1663
 translate spanish test_8cc105c3:
@@ -740,7 +740,7 @@ translate spanish test_9e17c1cb:
 translate spanish test_0c841c95:
 
     # n "Err, looks like the first big chapter assessment."
-    n "Eh... parece la primera evaluación gorda del tema."
+    n "Eh... parece el primer trabajo importante del tema."
 
 # game/game_script_b3.rpy:1709
 translate spanish test_fe320f17:
@@ -866,7 +866,7 @@ translate spanish test_a40d531b:
 translate spanish test_59c7183a:
 
     # n "Anyway, the assessment, sorry."
-    n "En fin, perdona. La evaluación."
+    n "En fin, perdona. El trabajo."
 
 # game/game_script_b3.rpy:1756
 translate spanish test_98473214:

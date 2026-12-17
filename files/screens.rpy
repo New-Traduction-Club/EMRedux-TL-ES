@@ -112,7 +112,7 @@ translate spanish strings:
 
     # game/screens.rpy:1043
     old "It is recommended to restart to apply the changes."
-    new "Reinicia el juego para aplicar los cambios."
+    new "Se recomienda reiniciar el juego para aplicar los cambios."
 
     # game/screens.rpy:1048
     old "Ultra Wide Resolution (21:9)"
@@ -120,7 +120,7 @@ translate spanish strings:
 
     # game/screens.rpy:1056
     old "Rollback Side"
-    new "Lado de retroceso"
+    new "Lado para retroceder"
 
     # game/screens.rpy:1057
     old "Disable"
@@ -136,11 +136,11 @@ translate spanish strings:
 
     # game/screens.rpy:1064
     old "Unseen Text"
-    new "Texto sin ver"
+    new "Texto no leído"
 
     # game/screens.rpy:1065
     old "After Choices"
-    new "Después de elegir"
+    new "Tras las elecciones"
 
     # game/screens.rpy:1071
     old "Discord Presence"

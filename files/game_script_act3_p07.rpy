@@ -254,7 +254,7 @@ translate spanish temp_label_f3cc4b1e:
 translate spanish temp_label_48c3f5f4:
 
     # "{i}'Sorry to have taken up so much of your time. We just needed to ensure your safety.'{/i}"
-    "'Sentimos haberle quitado tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo'."
+    "'Sentimos haberle hecho perder tanto tiempo. Solo teníamos que asegurarnos de que estuviera a salvo'."
 
 # game/game_script_act3.rpy:5145
 translate spanish temp_label_abd7b980:
@@ -614,7 +614,7 @@ translate spanish temp_label_d74d6e17:
 translate spanish temp_label_2ab2fc20:
 
     # n e1b "I had my feelings handled, I had a plan, I wanted to move on, and now you..."
-    n e1b "Tenía lo que sentía bajo control, tenía un plan, quería pasar página, y ahora tú..."
+    n e1b "Tenía mis sentimientos bajo control, tenía un plan, quería pasar página, y ahora tú..."
 
 # game/game_script_act3.rpy:5276
 translate spanish temp_label_cf496bfc:
@@ -656,7 +656,7 @@ translate spanish temp_label_cbf98268:
 translate spanish temp_label_3c56c4fb:
 
     # n "Even when I’m trying to talk to you."
-    n "Ni siquiera cuando estoy intentando hablar contigo."
+    n "Incluso cuando estoy intentando hablar contigo."
 
 # game/game_script_act3.rpy:5313
 translate spanish temp_label_3afdd85f:
@@ -878,7 +878,7 @@ translate spanish temp_label_65468d94:
 translate spanish temp_label_5296247d:
 
     # n "{i}This{/i} is the real reason why I didn't want anyone else knowing."
-    n "Por eso, de verdad, no quería que nadie más lo supiera."
+    n "Esa es la verdadera razón por la que no quería que nadie más lo supiera."
 
 # game/game_script_act3.rpy:5380
 translate spanish temp_label_48e3671c:
@@ -1076,7 +1076,7 @@ translate spanish temp_label_dc69cff3:
 translate spanish temp_label_a005c8ee:
 
     # "Pushing the door to, it doesn’t close."
-    "Intento entornar la puerta, pero no cierra."
+    "Empujo la puerta para cerrarla, pero no cierra."
 
 # game/game_script_act3.rpy:5455
 translate spanish temp_label_a8527d8d:
@@ -1466,7 +1466,7 @@ translate spanish temp_label_1e05850a:
 translate spanish temp_label_0dcad8ee:
 
     # "I’ve clearly stepped into something...horrible."
-    "Se respira algo... horrible."
+    "Está claro que he entrado en algo... horrible."
 
 # game/game_script_act3.rpy:5615
 translate spanish temp_label_6fff6079:

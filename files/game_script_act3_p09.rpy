@@ -20,13 +20,13 @@ translate spanish temp_label_6245017d:
 translate spanish temp_label_af81973e:
 
     # mc "I’ve...{w=0.6}I’m getting to it,{w=0.7} okay?{w=0.4}{nw}"
-    mc "Es que...{w=0.6} estoy en ello,{w=0.7} ¿vale?{w=0.4}{nw}"
+    mc "Es que...{w=0.6} ya me pongo,{w=0.7} ¿vale?{w=0.4}{nw}"
 
 # game/game_script_act3.rpy:6448
 translate spanish temp_label_caad9c4b:
 
     # n "{i}Getting to it?{/i}"
-    n "¿En ello?"
+    n "¿Que ya te pones?"
 
 # game/game_script_act3.rpy:6449
 translate spanish temp_label_9ecd17d3:
@@ -68,7 +68,7 @@ translate spanish temp_label_2b35b6fe_2:
 translate spanish temp_label_f4a6c10f:
 
     # n e4a b1d mi "Thought not."
-    n e4a b1d mi "Ya me lo imaginaba."
+    n e4a b1d mi "Ya decía yo que no."
 
 # game/game_script_act3.rpy:6460
 translate spanish temp_label_2b570630:
@@ -92,7 +92,7 @@ translate spanish temp_label_672d1c92:
 translate spanish temp_label_b7badd54:
 
     # n cross b2a e1a me "And hey, I may as well clean up after Dad."
-    n cross b2a e1a me "Y oye, ya puestos, puedo limpiar los destrozos de papá."
+    n cross b2a e1a me "Y oye, ya puestos, puedo limpiar los destrozos de mi padre."
 
 # game/game_script_act3.rpy:6467
 translate spanish temp_label_eca6d455:
@@ -794,7 +794,7 @@ translate spanish temp_label_744ce86b:
 translate spanish temp_label_c251eafb:
 
     # n e1a "Okay. You push it towards the door, I’ll stay around the sides to course-correct it."
-    n e1a "Vale. Tú empújalo hacia la puerta y yo me pongo a los lados para que no se tuerza."
+    n e1a "Vale. Tú empújalo hacia la puerta y yo voy por los lados para que no se tuerza."
 
 # game/game_script_act3.rpy:6917
 translate spanish temp_label_6651ab87_1:
@@ -1172,13 +1172,13 @@ translate spanish temp_label_4a523794:
 translate spanish temp_label_b15e33fc:
 
     # n rhip e2b "But if you just left me out of it, I would’ve already been apologizing."
-    n rhip e2b "Pero si me hubieras dejado fuera, ya te estaría pidiendo perdón."
+    n rhip e2b "Pero si me hubieras dejado fuera, ya te habría pedido perdón."
 
 # game/game_script_act3.rpy:7062
 translate spanish temp_label_bd94916d:
 
     # n mg "Y'know, 'home invasion committed by a mystery man you definitely do {i}not{/i} know'."
-    n mg "Ya sabes, 'que entró un desconocido en casa, uno al que, claro, no conoces de nada'."
+    n mg "Ya sabes, 'Entró un desconocido en casa, uno al que tú no conoces de nada, claro'."
 
 # game/game_script_act3.rpy:7063
 translate spanish temp_label_78fb228a:
@@ -1214,19 +1214,19 @@ translate spanish temp_label_84b6b938:
 translate spanish temp_label_9e368978:
 
     # n rdown mh "You put an impossible choice in front of me."
-    n rdown mh "Me pusiste en una situación imposible."
+    n rdown mh "Me pusiste ante una elección imposible."
 
 # game/game_script_act3.rpy:7070
 translate spanish temp_label_f33f1adc:
 
     # n e2b me "Having to relive every second of my abuse,{w=0.8}{nw}{done} or having my dad back on the streets..."
-    n e2b me "O revivir cada segundo de maltrato,{w=0.8}{nw}{done} o que mi padre volviera a la calle..."
+    n e2b me "O revivir cada segundo de maltrato,{w=0.8}{nw}{done} o ver a mi padre otra vez en la calle..."
 
 # game/game_script_act3.rpy:7071
 translate spanish temp_label_4ec118ac:
 
     # n e1a b1d mg "Having to relive every second of my abuse,{fast} or having my dad back on the streets..."
-    n e1a b1d mg "O revivir cada segundo de maltrato,{fast} o que mi padre volviera a la calle..."
+    n e1a b1d mg "O revivir cada segundo de maltrato,{fast} o ver a mi padre otra vez en la calle..."
 
 # game/game_script_act3.rpy:7072
 translate spanish temp_label_05a27bce:

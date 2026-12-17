@@ -610,7 +610,7 @@ translate spanish game_script_act4_51f5cf8d:
 translate spanish game_script_act4_97237a58:
 
     # "{i}End of the line.{/i}"
-    "Hasta aquí hemos llegado."
+    "Hasta aquí."
 
 # game/game_script_act4.rpy:177
 translate spanish game_script_act4_63deea70:
@@ -832,7 +832,7 @@ translate spanish game_script_act4_3bd7eefd:
 translate spanish game_script_act4_4dc29229:
 
     # s "I don’t want to push, but..."
-    s "No quiero agobiarte, pero..."
+    s "No quiero presionarte, pero..."
 
 # game/game_script_act4.rpy:246
 translate spanish game_script_act4_51e9847d:
@@ -970,7 +970,7 @@ translate spanish game_script_act4_69d777d6:
 translate spanish game_script_act4_7e4e7e09:
 
     # mc "And a visit to the hospital."
-    mc "Y eso que acabé en el hospital."
+    mc "Y acabé en el hospital."
 
 # game/game_script_act4.rpy:296
 translate spanish game_script_act4_c316e2d3:
@@ -1396,7 +1396,7 @@ translate spanish game_script_act4_05a45f2d:
 translate spanish game_script_act4_b1d8510d:
 
     # "My heart slows to a crawl."
-    "El corazón se me va parando."
+    "El corazón me late cada vez más despacio."
 
 # game/game_script_act4.rpy:426
 translate spanish game_script_act4_1aab66cb:

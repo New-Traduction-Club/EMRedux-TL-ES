@@ -306,7 +306,7 @@
 
     # renpy/common/00director.rpy:1800
     old "Click to set, right click to add to behind list."
-    new "Haz clic para elegirlo; clic derecho para añadirlo a la lista de detrás."
+    new "Haz clic para elegirlo; clic derecho para añadirlo a la lista «Detrás»."
 
     # renpy/common/00director.rpy:1812
     old "Transition:"
@@ -314,7 +314,7 @@
 
     # renpy/common/00director.rpy:1822
     old "Click to set."
-    new "Haz clic para establecer."
+    new "Haz clic para elegirla."
 
     # renpy/common/00director.rpy:1823
     old "Customize director.transitions to add more transitions."
@@ -374,11 +374,11 @@
 
     # renpy/common/00gui.rpy:458
     old "Are you sure you want to skip unseen dialogue to the next choice?"
-    new "¿Seguro que quieres saltar el diálogo sin ver hasta la siguiente elección?"
+    new "¿Seguro que quieres saltar el diálogo no leído hasta la siguiente elección?"
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "Esta partida se creó en otro dispositivo. Un archivo guardado malicioso puede dañar tu ordenador. ¿Confías en quien creó esta partida y en cualquiera que haya podido modificarla?"
+    new "Esta partida se creó en otro dispositivo. Los archivos de partida creados con mala intención pueden dañar tu ordenador. ¿Confías en quien creó esta partida y en cualquiera que haya podido modificarla?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
@@ -502,7 +502,7 @@
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "Error al compilar el script."
+    new "Error al analizar el script."
     
     old "Return"
     new "Volver"

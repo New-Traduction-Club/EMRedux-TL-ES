@@ -398,7 +398,7 @@ translate spanish game_script_b1_eb1e3ccc:
 translate spanish game_script_b1_8712312e:
 
     # s "Thanks Yuri, I'll owe you a big one."
-    s "Gracias, Yuri, te debo una bien grande."
+    s "Gracias, Yuri. Te debo una enorme."
 
 # game/game_script_b1.rpy:822
 translate spanish game_script_b1_c0cf8692:
@@ -446,7 +446,7 @@ translate spanish game_script_b1_12b11b6d:
 translate spanish game_script_b1_ea5797a1:
 
     # y "O-okay. Take care, won’t you?"
-    y "V-Vale. Cuídate, ¿vale?"
+    y "V-Vale. Cuídate, por favor."
 
 # game/game_script_b1.rpy:841
 translate spanish game_script_b1_9ed05079:
@@ -662,7 +662,7 @@ translate spanish game_script_b1_516789d7:
 translate spanish game_script_b1_a746543e:
 
     # y "Well...I was just wondering if..."
-    y "Bueno... me preguntaba si..."
+    y "Bueno... me preguntaba..."
 
 # game/game_script_b1.rpy:908
 translate spanish game_script_b1_1bda49c4:

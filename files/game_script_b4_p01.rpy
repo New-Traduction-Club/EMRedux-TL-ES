@@ -436,7 +436,7 @@ translate spanish game_script_b4_21c41239:
 translate spanish game_script_b4_e1cf4130:
 
     # m "Coffee's coffee. I don't mind."
-    m "Café es café, me da igual."
+    m "Mientras sea café, me da igual."
 
 # game/game_script_b4.rpy:151
 translate spanish game_script_b4_e043d770:
@@ -484,7 +484,7 @@ translate spanish game_script_b4_0a0c8bdf:
 translate spanish game_script_b4_0e6390f5:
 
     # "The very thing I've been trying my hardest to not acknowledge yet."
-    "Justo en lo que llevo todo el día intentando no pensar."
+    "Justo lo que llevo todo el día intentando no pensar."
 
 # game/game_script_b4.rpy:162
 translate spanish game_script_b4_0afa90c0:
@@ -820,13 +820,13 @@ translate spanish game_script_b4_48cf8b65:
 translate spanish game_script_b4_9d83ce5e:
 
     # m "It's effective immediately, so I have to start packing soon."
-    m "Empieza ya mismo, así que tengo que ponerme a hacer las maletas pronto."
+    m "Empieza ya, así que tengo que ponerme a hacer las maletas pronto."
 
 # game/game_script_b4.rpy:266
 translate spanish game_script_b4_2611124b:
 
     # m "With any luck, I can get there in time for the summer semester, get a head start."
-    m "Con un poco de suerte, llegaré a tiempo para el semestre de verano y podré adelantar trabajo."
+    m "Con un poco de suerte, llegaré a tiempo para el semestre de verano y empezaré con ventaja."
 
 # game/game_script_b4.rpy:267
 translate spanish game_script_b4_96bff523:
@@ -1078,7 +1078,7 @@ translate spanish game_script_b4_d89683c3:
 translate spanish game_script_b4_8e85b1e4:
 
     # s "And don't mind the mess."
-    s "Y no hagas caso del desorden."
+    s "Y no te fijes en el desorden."
 
 # game/game_script_b4.rpy:328
 translate spanish game_script_b4_1e93eb3b:
@@ -1528,7 +1528,7 @@ translate spanish game_script_b4_ded39b44:
 translate spanish game_script_b4_2a5e4cb2:
 
     # m "So I'll be going to a really prestigious Comp Sci program."
-    m "Así que voy a estudiar en un programa de informática muy prestigioso."
+    m "Así que entraré en un programa de informática muy prestigioso."
 
 # game/game_script_b4.rpy:484
 translate spanish game_script_b4_399746d4:
@@ -1600,13 +1600,13 @@ translate spanish game_script_b4_36f55fb1:
 translate spanish game_script_b4_18d5f4e5:
 
     # s "Isn't that exciting?"
-    s "¿No es emocionante?"
+    s "¿No te hace ilusión?"
 
 # game/game_script_b4.rpy:510
 translate spanish game_script_b4_42dbe257:
 
     # s "Our club president, moving up in the world."
-    s "Nuestra presidenta del club, llegando lejos."
+    s "Nuestra presidenta del club, triunfando."
 
 # game/game_script_b4.rpy:513
 translate spanish game_script_b4_fef68606:

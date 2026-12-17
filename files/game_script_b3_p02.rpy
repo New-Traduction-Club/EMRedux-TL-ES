@@ -164,7 +164,7 @@ translate spanish game_script_b3_9ae668fb:
 translate spanish game_script_b3_9293f255:
 
     # n "Tell her we won’t be going into school for...the foreseeable future."
-    n "Decirle que no vamos a ir al insti en... un tiempo."
+    n "Decirle que no vamos a ir al insti durante... una temporada."
 
 # game/game_script_b3.rpy:786
 translate spanish game_script_b3_599093e2:
@@ -602,7 +602,7 @@ translate spanish test_b8fd2bb8:
 translate spanish test_6542fba8:
 
     # n "Did...{w}did you and [player] see my dad on Monday?"
-    n "¿Visteis...{w} visteis tú y [player] a mi padre el lunes?"
+    n "¿Visteis a mi padre...{w} el lunes, tú y [player]?"
 
 # game/game_script_b3.rpy:972
 translate spanish test_661c2339:
@@ -1046,7 +1046,7 @@ translate spanish test_d65f184e:
 translate spanish test_79625147:
 
     # n "I just need you to...I need you to be there for him when I'm gone."
-    n "Solo necesito que... estés ahí para él cuando me vaya."
+    n "Solo necesito que... lo apoyes cuando me vaya."
 
 # game/game_script_b3.rpy:1118
 translate spanish test_3a8e8c99:
@@ -1328,7 +1328,7 @@ translate spanish test_20af2f83:
 translate spanish test_7fa5c734:
 
     # n "Like an audit."
-    n "Como si fuera una auditoría."
+    n "Como en un interrogatorio."
 
 # game/game_script_b3.rpy:1214
 translate spanish test_4bdce9cb:
@@ -1346,7 +1346,7 @@ translate spanish test_36e157aa:
 translate spanish test_e6467ddf:
 
     # n "Now, in my utter...{w}I don’t think there are even words to describe it."
-    n "Y ahora, con mi absoluta...{w} ni creo que haya palabras para describirlo."
+    n "Y ahora...{w} es que ni hay palabras para describir lo que hice."
 
 # game/game_script_b3.rpy:1219
 translate spanish test_fd7112fd:
@@ -1370,7 +1370,7 @@ translate spanish test_92b8ae03:
 translate spanish test_a03bcad5:
 
     # n "And even then, up until...Dad showing up in {i}fucking town{/i}..."
-    n "Y ni siquiera entonces, hasta que... papá apareció por la puta ciudad..."
+    n "Y aun así, hasta que... papá apareció por la puta ciudad..."
 
 # game/game_script_b3.rpy:1225
 translate spanish test_78cf9ba1:
@@ -1388,7 +1388,7 @@ translate spanish test_7b200c60:
 translate spanish test_5a33c176:
 
     # n "It’s...it's only a matter of time before he checks here."
-    n "Es... solo cuestión de tiempo que se pase por aquí a comprobarlo."
+    n "Es... solo cuestión de tiempo que venga aquí a comprobar si estoy."
 
 # game/game_script_b3.rpy:1229
 translate spanish test_d9645d62:
@@ -1778,7 +1778,7 @@ translate spanish test_72dcabd5:
 translate spanish test_6be817f2:
 
     # s "And {i}I'll{/i} be the one picking up the pieces."
-    s "Y me tocará a mí recoger los pedazos."
+    s "Y me tocará a mí recomponerlo."
 
 # game/game_script_b3.rpy:1351
 translate spanish test_15e2de9f:
@@ -1808,7 +1808,7 @@ translate spanish test_c0d4f00c:
 translate spanish test_892862bc:
 
     # n "Sayori, you and I both know how...messed up...[player] is from all this."
-    n "Sayori, las dos sabemos lo... mal... que está [player] con todo esto."
+    n "Sayori, las dos sabemos lo... mal... que lo está pasando [player] con todo esto."
 
 # game/game_script_b3.rpy:1363
 translate spanish test_5b8205ab:
@@ -1886,7 +1886,7 @@ translate spanish test_2246fc14:
 translate spanish test_c48ba4f9:
 
     # n "Any kind of transport I can think of is pretty much out of the question."
-    n "Todo el transporte que se me ocurre está descartado."
+    n "Cualquier transporte que se me ocurre está descartado."
 
 # game/game_script_b3.rpy:1394
 translate spanish test_40be92da:

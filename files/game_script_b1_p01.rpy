@@ -100,7 +100,7 @@ translate spanish game_script_b1_2293b91e:
 translate spanish game_script_b1_5f597872:
 
     # "Sayori looks at me blankly, for but a moment..."
-    "Sayori me mira en blanco un instante..."
+    "Sayori me mira con la mirada vacía un instante..."
 
 # game/game_script_b1.rpy:69
 translate spanish game_script_b1_93af470b:
@@ -142,13 +142,13 @@ translate spanish game_script_b1_25b82461:
 translate spanish game_script_b1_6ef248da:
 
     # s b2b mb "Blunt?{w}{nw}{done} Haha..."
-    s b2b mb "¿Así, sin rodeos?{w}{nw}{done} Ja, ja..."
+    s b2b mb "¿Brusca?{w}{nw}{done} Je, je..."
 
 # game/game_script_b1.rpy:79
 translate spanish game_script_b1_95d1c8e8:
 
     # s e4a "Blunt?{fast} Haha..."
-    s e4a "¿Así, sin rodeos?{fast} Ja, ja..."
+    s e4a "¿Brusca?{fast} Je, je..."
 
 # game/game_script_b1.rpy:80
 translate spanish game_script_b1_32be0c2d:
@@ -640,7 +640,7 @@ translate spanish game_script_b1_f01f2090:
 translate spanish game_script_b1_aae8f903:
 
     # y "A-and it's something to look forward to."
-    y "Y-Y es algo que esperar con ilusión."
+    y "Y-Y tienes algo bueno por delante."
 
 # game/game_script_b1.rpy:202
 translate spanish game_script_b1_cfd97422:
@@ -832,7 +832,7 @@ translate spanish game_script_b1_b7d3d1f7:
 translate spanish game_script_b1_16a857bb:
 
     # s e1b mg b2b "Even though I know people like you and [player] are gonna be supportive of it, none of that makes me any less worried."
-    s e1b mg b2b "Aunque sé que me vais a apoyar, tú y [player], no estoy menos preocupada."
+    s e1b mg b2b "Aunque sé que me vais a apoyar, tú y [player], sigo igual de preocupada."
 
 # game/game_script_b1.rpy:248
 translate spanish game_script_b1_9ec21d63:
@@ -1030,7 +1030,7 @@ translate spanish game_script_b1_2757c9bd:
 translate spanish game_script_b1_9fe5dc31:
 
     # "But I swallow it back down."
-    "Pero me la trago."
+    "Pero me lo trago."
 
 # game/game_script_b1.rpy:311
 translate spanish game_script_b1_a175465d:
@@ -1882,7 +1882,7 @@ translate spanish game_script_b1_db34e086:
 translate spanish game_script_b1_8ebfbdd8:
 
     # n "I mean it. It’s nice of you."
-    n "Lo digo en serio. Es un detalle por tu parte."
+    n "Lo digo en serio. Es... un detalle."
 
 # game/game_script_b1.rpy:644
 translate spanish game_script_b1_bcf1322a:

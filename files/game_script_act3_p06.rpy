@@ -2,7 +2,7 @@
 translate spanish temp_label_90fab249:
 
     # m "I think I have something up my sleeve that I think you guys would {i}love{/i}!"
-    m "Tengo una guardada que os va a encantar."
+    m "Tengo una en la manga que os va a encantar."
 
 # game/game_script_act3.rpy:4156
 translate spanish temp_label_0900e556:
@@ -158,7 +158,7 @@ translate spanish temp_label_2519db9f:
 translate spanish temp_label_d07105c9:
 
     # "Just like that, the tension caused by Natsuki's combative nature slowly dissolves as we all draw our attention to the movie."
-    "La tensión de Natsuki se va disipando mientras todos miramos la película."
+    "El ambiente se relaja un poco mientras todos miramos la película."
 
 # game/game_script_act3.rpy:4236
 translate spanish temp_label_b4acda1a:
@@ -290,7 +290,7 @@ translate spanish temp_label_0834e9c9:
 translate spanish temp_label_cb2b45b7:
 
     # "And then, when I know she’s on her way to her mum’s, safe and sound..."
-    "Y cuando sepa que va de camino a casa de su madre, a salvo..."
+    "Y cuando sepa que va de camino a casa de la familia de su madre, a salvo..."
 
 # game/game_script_act3.rpy:4297
 translate spanish temp_label_371c68bb:
@@ -368,7 +368,7 @@ translate spanish temp_label_492f260a:
 translate spanish temp_label_f42a1cc0:
 
     # n b3b e4a mh "It’s fine, sorry."
-    n b3b e4a mh "Perdón, no pasa nada."
+    n b3b e4a mh "Vale... perdón."
 
 # game/game_script_act3.rpy:4339
 translate spanish temp_label_fe756960:
@@ -488,7 +488,7 @@ translate spanish temp_label_a89ed211:
 translate spanish temp_label_b933016f:
 
     # m b2c mb "I am here if you need me...but I trust that you know to manage yourself more than I do."
-    m b2c mb "Estoy aquí si me necesitas, pero confío en que sabes cuidarte mejor de lo que yo podría cuidarte."
+    m b2c mb "Estoy aquí si me necesitas, pero confío en que tú sabes mejor que yo cómo cuidarte."
 
 # game/game_script_act3.rpy:4421
 translate spanish temp_label_0993b79e:
@@ -584,7 +584,7 @@ translate spanish temp_label_a17bb50a:
 translate spanish temp_label_da8e1a56:
 
     # "Having only had toast to eat, I graciously take it."
-    "Solo he comido una tostada, así que lo acepto agradecido."
+    "Solo he comido una tostada, así que lo cojo encantado."
 
 # game/game_script_act3.rpy:4464
 translate spanish temp_label_184f46fe:
@@ -1058,7 +1058,7 @@ translate spanish temp_label_07fddc25:
 translate spanish temp_label_d991f06a:
 
     # s e1b "Mum’ll probably be out by then, so..."
-    s e1b "Para entonces mamá ya se habrá ido, así que..."
+    s e1b "Para entonces mamá ya estará dormida, así que..."
 
 # game/game_script_act3.rpy:4625
 translate spanish temp_label_84f16542:
@@ -1166,7 +1166,7 @@ translate spanish temp_label_3aa42c3b:
 translate spanish temp_label_32e75dbd:
 
     # n e1b b1e mi "Monika, you keep pushing her away with your 'sad puppy' attitude, and one day she won’t be so polite."
-    n e1b b1e mi "Monika, sigues apartando a Sayori con tu actitud de perrito triste, y un día dejará de ser tan educada."
+    n e1b b1e mi "Monika, sigues apartando a Sayori tratándola como a un perrito triste, y un día dejará de ser tan educada."
 
 # game/game_script_act3.rpy:4657
 translate spanish temp_label_cbab3ec2:

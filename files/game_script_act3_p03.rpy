@@ -38,7 +38,7 @@ translate spanish game_script_act3_3e2dbd7e:
 translate spanish game_script_act3_506126ca:
 
     # mc "Happy to accommodate."
-    mc "El placer es mío, Yuri."
+    mc "Me alegro de que hayáis venido, Yuri."
 
 # game/game_script_act3.rpy:1695
 translate spanish game_script_act3_54e9d265:
@@ -152,7 +152,7 @@ translate spanish game_script_act3_5c79e51c:
 translate spanish game_script_act3_78b852b9:
 
     # n "Well, either way, I trust you."
-    n "Bueno, en cualquier caso, confío en ti."
+    n "Bueno, da igual. Confío en ti."
 
 # game/game_script_act3.rpy:1735
 translate spanish game_script_act3_13f1415e:
@@ -542,7 +542,7 @@ translate spanish game_script_act3_72591710:
 translate spanish game_script_act3_81adcd7e:
 
     # n "I don’t have a problem with something being long unless it’s done for the sake of it, or to look smarter than it is."
-    n "No me molesta que sea largo, salvo que lo sea por rellenar o para parecer más listo de lo que es."
+    n "No me molesta que sea largo, salvo que lo sea por rellenar o para parecer más inteligente de lo que es."
     
 # game/game_script_act3.rpy:1863
 translate spanish game_script_act3_78308ef1:
@@ -752,7 +752,7 @@ translate spanish game_script_act3_5b1408be:
 translate spanish game_script_act3_f5006d10:
 
     # n "I, uh...I ripped it up in Monika’s face."
-    n "Pues... lo rompí delante de Monika."
+    n "Pues... se lo rompí en la cara a Monika."
 
 # game/game_script_act3.rpy:1934
 translate spanish game_script_act3_4c65cf67:
@@ -1382,7 +1382,7 @@ translate spanish game_script_act3_dea14845:
 translate spanish game_script_act3_9624afbe:
 
     # mc "And he just...drove past us."
-    mc "Y pasó por delante en coche, sin más."
+    mc "Y pasó en coche por delante de nosotros, sin más."
 
 # game/game_script_act3.rpy:2234
 translate spanish game_script_act3_75ca06ab:
@@ -1502,7 +1502,7 @@ translate spanish game_script_act3_ca3b1e05:
 translate spanish game_script_act3_c133e7b3:
 
     # mc "I-I was working on it!"
-    mc "¡E-Estaba en ello!"
+    mc "¡I-Iba a decírtelo!"
 
 # game/game_script_act3.rpy:2275
 translate spanish game_script_act3_e756f842:

@@ -662,7 +662,7 @@ translate spanish temp_label_68b56d7b:
 translate spanish temp_label_5e897da2:
 
     # "My head feels like it's ready to cave in."
-    "Siento como si se me fuera a hundir la cabeza."
+    "Siento que la cabeza me va a estallar."
 
 # game/game_script_act3.rpy:6079
 translate spanish temp_label_9085d8d8:
@@ -872,7 +872,7 @@ translate spanish temp_label_ddabaa31:
 translate spanish temp_label_4b149159:
 
     # m_phone "[player], do you...mind if I lead the discussion for a bit?"
-    m_phone "[player], ¿te... importa si llevo yo la conversación un rato?"
+    m_phone "[player], ¿te... importa si hablo yo primero un rato?"
 
 # game/game_script_act3.rpy:6135
 translate spanish temp_label_f0e471f8:
@@ -1214,7 +1214,7 @@ translate spanish temp_label_4793f72c:
 translate spanish temp_label_6996cf5a:
 
     # m_phone "But when everyone's in on them except for me..."
-    m_phone "Pero cuando todo el mundo lo sabe menos yo..."
+    m_phone "Pero cuando todo el mundo está enterado menos yo..."
 
 # game/game_script_act3.rpy:6226
 translate spanish temp_label_8dc8756f:
@@ -1310,13 +1310,13 @@ translate spanish temp_label_d84a5356:
 translate spanish temp_label_cac307e1:
 
     # m_phone "I sound pathetic, making this all about me."
-    m_phone "Suena patético que esté hablando solo de mí."
+    m_phone "Qué patética sueno, hablando solo de mí."
 
 # game/game_script_act3.rpy:6251
 translate spanish temp_label_34da5ba5:
 
     # m_phone "This is about you, and your health."
-    m_phone "Estamos hablando de ti y de tu salud."
+    m_phone "Esto va de ti y de tu salud."
 
 # game/game_script_act3.rpy:6252
 translate spanish temp_label_c3462a48:
@@ -1370,7 +1370,7 @@ translate spanish temp_label_224a6202:
 translate spanish temp_label_9e054e97:
 
     # mc_phone "Everything's got to be so overwhelming..."
-    mc_phone "Todo se me hace demasiado..."
+    mc_phone "Todo me supera..."
 
 # game/game_script_act3.rpy:6264
 translate spanish temp_label_92089651:
@@ -1586,7 +1586,7 @@ translate spanish temp_label_41d4a717:
 translate spanish temp_label_cb38f7f9:
 
     # m_phone "And the battleground between her and Yuri was bad enough, frankly."
-    m_phone "Y las peleas entre ella y Yuri ya eran bastante malas, la verdad."
+    m_phone "Y ya había bastantes peleas entre ella y Yuri, la verdad."
 
 # game/game_script_act3.rpy:6316
 translate spanish temp_label_6f5942ab:
@@ -1874,13 +1874,13 @@ translate spanish temp_label_e8536dd7:
 translate spanish temp_label_3c28ea12:
 
     # n "Look, it’s not like I want to be back here,{w=0.6} and trust me,{w=0.5}{nw}{done} I don’t."
-    n "Mira, no es que me apetezca volver aquí,{w=0.6} y créeme,{w=0.5}{nw}{done} no quiero."
+    n "Mira, no es que quiera volver aquí,{w=0.6} y créeme,{w=0.5}{nw}{done} no quiero."
 
 # game/game_script_act3.rpy:6397
 translate spanish temp_label_4ee4a6d7:
 
     # n "Look, it’s not like I want to be back here,{w=0.6} and trust me,{fast} I don’t."
-    n "Mira, no es que me apetezca volver aquí,{w=0.6} y créeme,{fast} no quiero."
+    n "Mira, no es que quiera volver aquí,{w=0.6} y créeme,{fast} no quiero."
 
 # game/game_script_act3.rpy:6400
 translate spanish temp_label_b2e1e27e:

@@ -1802,7 +1802,7 @@ translate spanish game_script_act3_53e1ebcc:
 translate spanish game_script_act3_90b30597:
 
     # mc "What, she knew too? That's...{nw}"
-    mc "¿Qué, ella también lo sabía? Eso es...{nw}"
+    mc "¿Qué, ella también lo sabía? Eso...{nw}"
 
 # game/game_script_act3.rpy:3136
 translate spanish game_script_act3_8831a381:

@@ -808,7 +808,7 @@ translate spanish game_script_b3_7a49714a:
 translate spanish game_script_b3_9c07430e:
 
     # n "[player], you can’t keep shit like this from me!"
-    n "¡[player], no puedes ocultarme cosas así!"
+    n "¡[player], no puedes ocultarme cosas de mierda así!"
 
 # game/game_script_b3.rpy:313
 translate spanish game_script_b3_1833c4e5:
@@ -1276,7 +1276,7 @@ translate spanish game_script_b3_5f485c3f:
 translate spanish game_script_b3_5e5ec67e:
 
     # "Set aside the family feud."
-    "A la mierda la pelea familiar."
+    "Dejando a un lado la pelea familiar."
 
 # game/game_script_b3.rpy:478
 translate spanish game_script_b3_edfcc723:
@@ -1576,7 +1576,7 @@ translate spanish game_script_b3_357d2577:
 translate spanish game_script_b3_7c4b4e92:
 
     # "The problems this plan has brought about outweighs the good by far, but..."
-    "Este plan ha traído más mierda que cosas buenas, pero..."
+    "Este plan ha traído más problemas que cosas buenas, pero..."
 
 # game/game_script_b3.rpy:569
 translate spanish game_script_b3_724882d8:

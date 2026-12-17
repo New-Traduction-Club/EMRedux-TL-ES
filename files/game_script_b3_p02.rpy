@@ -1376,7 +1376,7 @@ translate spanish test_a03bcad5:
 translate spanish test_78cf9ba1:
 
     # n "I didn’t think he'd would ever put two and two together because, y’know, {w}he's not exactly a rocket scientist."
-    n "No pensé que fuera a atar cabos, porque, ya sabes, {w}no es precisamente un genio."
+    n "no pensé que fuera a atar cabos, porque, ya sabes, {w}no es precisamente un genio."
 
 # game/game_script_b3.rpy:1226
 translate spanish test_7b200c60:

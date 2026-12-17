@@ -254,7 +254,7 @@ translate spanish game_script_b1_45625a94:
 translate spanish game_script_b1_666f9ec8:
 
     # y "Come to think of it, how are your walks home usually?"
-    y "Ahora que lo pienso, ¿cómo sueles volver a casa?"
+    y "Ahora que lo pienso, ¿cómo suelen ser tus vueltas a casa?"
 
 # game/game_script_b1.rpy:1457
 translate spanish game_script_b1_8114a09f:

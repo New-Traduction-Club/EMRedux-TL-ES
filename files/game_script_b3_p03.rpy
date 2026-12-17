@@ -902,7 +902,7 @@ translate spanish test_3b03af52:
 translate spanish test_2a2fa61c:
 
     # mc "Not much of a snoozefest now?"
-    mc "¿Sigue pareciéndote un rollo?"
+    mc "¿Ya no te parece un rollo?"
 
 # game/game_script_b3.rpy:1768
 translate spanish test_55294814:

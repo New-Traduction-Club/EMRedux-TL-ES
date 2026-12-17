@@ -358,7 +358,7 @@ translate spanish game_script_b2_a20cefa7_2:
 translate spanish game_script_b2_843be388:
 
     # "Together."
-    "Juntos."
+    "juntos."
 
 # game/game_script_b2.rpy:129
 translate spanish game_script_b2_b78da3bf:

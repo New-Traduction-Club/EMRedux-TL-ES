@@ -1268,7 +1268,7 @@ translate spanish game_script_act3_005c0bcc:
 translate spanish game_script_act3_721c25cc:
 
     # n e1b mg "Well...{w=0.4}{nw}"
-    n e1b mg "Bueno...{w=0.4}{nw}"
+    n e1b mg "bueno...{w=0.4}{nw}"
 
 # game/game_script_act3.rpy:2195
 translate spanish game_script_act3_353d1ebf:

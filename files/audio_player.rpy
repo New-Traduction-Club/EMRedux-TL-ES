@@ -40,5 +40,5 @@ translate spanish strings:
 
     # game/audio_player.rpy:745
     old "[[ LOCKED ]"
-    new "[[ BLOQUEADO ]"
+    new "[[ BLOQUEADA ]"
 

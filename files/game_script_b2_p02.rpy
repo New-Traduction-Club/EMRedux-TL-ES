@@ -110,7 +110,7 @@ translate spanish game_script_b2_833e39cb:
 translate spanish game_script_b2_31dfd02f:
 
     # m "That’d be lovely."
-    m "Sería estupendo."
+    m "Me encantaría."
 
 # game/game_script_b2.rpy:706
 translate spanish game_script_b2_c30ced0c:
@@ -158,7 +158,7 @@ translate spanish game_script_b2_6a0f38b8:
 translate spanish game_script_b2_a0cdfd13:
 
     # "Noting the reception, Yuri whisks the new teapot away."
-    "Al ver la acogida, Yuri se lleva la nueva tetera a toda prisa."
+    "Como ha gustado, Yuri se lleva la tetera nueva a toda prisa."
 
 # game/game_script_b2.rpy:728
 translate spanish game_script_b2_edccf1e0:
@@ -770,7 +770,7 @@ translate spanish game_script_b2_dbd98751:
 translate spanish game_script_b2_629dd471:
 
     # "Yuri basically beams and sits back in her chair, content."
-    "Yuri prácticamente resplandece y se recuesta en la silla, contenta."
+    "A Yuri se le ilumina la cara y se recuesta en la silla, contenta."
 
 # game/game_script_b2.rpy:941
 translate spanish game_script_b2_a33a731c:
@@ -830,7 +830,7 @@ translate spanish game_script_b2_84547b41:
 translate spanish game_script_b2_38c1e422:
 
     # m "You're on."
-    m "Acepto."
+    m "¡Vale, me apunto!"
 
 # game/game_script_b2.rpy:969
 translate spanish game_script_b2_dcf0b201:
@@ -890,7 +890,7 @@ translate spanish game_script_b2_d04637a5:
 translate spanish game_script_b2_a36c8289:
 
     # s "Like, it’s right on the tip of my tongue, but I just can’t figure it out!"
-    s "Es que lo tengo en la punta de la lengua, ¡pero no consigo dar con ello!"
+    s "Es que lo tengo en la punta de la lengua, ¡pero no me sale!"
 
 # game/game_script_b2.rpy:983
 translate spanish game_script_b2_f5f3b77b:
@@ -1010,7 +1010,7 @@ translate spanish game_script_b2_33133f6e:
 translate spanish game_script_b2_532cb90a:
 
     # "I try to break through the permeating brain fog."
-    "Intento atravesar la niebla mental que todo lo impregna."
+    "Intento pensar con esta niebla en la cabeza."
 
 # game/game_script_b2.rpy:1030
 translate spanish game_script_b2_763aead9:
@@ -1508,7 +1508,7 @@ translate spanish game_script_b2_c0f091d7:
 translate spanish game_script_b2_86caff0a:
 
     # m e1b mb n3 "I mean- I totally understand if you haven’t, I know the club might’ve been a low priority---"
-    m e1b mb n3 "Quiero decir, lo entiendo perfectamente si no tienes uno; sé que el club no habrá sido tu prioridad..."
+    m e1b mb n3 "O sea, lo entiendo perfectamente si no tienes uno, sé que el club no habrá sido tu prioridad..."
 
 # game/game_script_b2.rpy:1203
 translate spanish game_script_b2_6459380b:
@@ -1556,7 +1556,7 @@ translate spanish game_script_b2_f63e8d35:
 translate spanish game_script_b2_ac6b0699:
 
     # s "But all I’ve wanted to do since I got home was come back here."
-    s "Pero todo lo que he querido hacer desde que volví a casa ha sido regresar aquí."
+    s "Pero desde que volví a casa, lo único que he querido es volver aquí."
 
 # game/game_script_b2.rpy:1214
 translate spanish game_script_b2_4df128a1:
@@ -1616,13 +1616,13 @@ translate spanish game_script_b2_5b78be58:
 translate spanish game_script_b2_c8c76913:
 
     # s "I’d still be happy to read the others’ poems!"
-    s "¡Me encantaría leer los poemas de los demás igualmente!"
+    s "¡Pero me encantaría leer los poemas de los demás!"
 
 # game/game_script_b2.rpy:1236
 translate spanish game_script_b2_4e5924b3:
 
     # s "Besides, I wouldn’t want to be the reason for holding everyone else up..."
-    s "Además, no querría ser la razón de que todos se queden esperando..."
+    s "Además, no quiero que por mi culpa os quedéis sin hacerlo..."
 
 # game/game_script_b2.rpy:1237
 translate spanish game_script_b2_bce954a3:
@@ -1802,7 +1802,7 @@ translate spanish game_script_b2_1fc9aca3:
 translate spanish game_script_b2_30f894fa:
 
     # s "You don't have to."
-    s "No tienes que hacerlo."
+    s "No hace falta."
 
 # game/game_script_b2.rpy:1296
 translate spanish game_script_b2_119e2896:
@@ -1856,7 +1856,7 @@ translate spanish game_script_b2_489a68c8:
 translate spanish game_script_b2_61ca2ca1:
 
     # m e1b mg "Uh, guys??"
-    m e1b mg "Eh, ¿chicos?"
+    m e1b mg "Eh, ¿chicas?"
 
 # game/game_script_b2.rpy:1309
 translate spanish game_script_b2_25285a90:
@@ -1886,7 +1886,7 @@ translate spanish game_script_b2_4864d4f2:
 translate spanish game_script_b2_c3d2de54:
 
     # m "Guys, wait, please..."
-    m "Chicos, esperad, por favor..."
+    m "Chicas, esperad, por favor..."
 
 # game/game_script_b2.rpy:1317
 translate spanish game_script_b2_4bff7980:
@@ -1922,7 +1922,7 @@ translate spanish game_script_b2_88ac35d2:
 translate spanish game_script_b2_63caddc7:
 
     # m e1a "All I wanted to do was..."
-    m e1a "Todo lo que quería hacer era..."
+    m e1a "Solo quería..."
 
 # game/game_script_b2.rpy:1327
 translate spanish game_script_b2_c91d9c3b:
@@ -1940,7 +1940,7 @@ translate spanish game_script_b2_b940bd31:
 translate spanish game_script_b2_39fdc376:
 
     # m b2b e4a mh "P-please just..."
-    m b2b e4a mh "P-Por favor, solo..."
+    m b2b e4a mh "P-Por favor, espera..."
 
 # game/game_script_b2.rpy:1333
 translate spanish game_script_b2_55e64357:
@@ -1994,4 +1994,4 @@ translate spanish game_script_b2_0e79a870:
 translate spanish game_script_b2_8f06bcd0:
 
     # n mi b1e e2a "Maybe she'd appreciate it, {size=-2}if you treated her {size=-2}like a human being!{/size}"
-    n mi b1e e2a "¡Quizá lo agradecería {size=-2}si la trataras {size=-2}como a un ser humano!{/size}"
+    n mi b1e e2a "¡Quizá lo agradecería {size=-2}si la trataras {size=-2}como a una persona!{/size}"

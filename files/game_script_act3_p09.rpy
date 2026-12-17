@@ -56,7 +56,7 @@ translate spanish temp_label_5c8f4957:
 translate spanish temp_label_9e1a14c1:
 
     # n "Go up in a blaze of glory, huh?"
-    n "¿Morir ardiendo a lo grande, eh?"
+    n "¿Para morir ardiendo a lo grande, o qué?"
 
 # game/game_script_act3.rpy:6457
 translate spanish temp_label_2b35b6fe_2:
@@ -68,19 +68,19 @@ translate spanish temp_label_2b35b6fe_2:
 translate spanish temp_label_f4a6c10f:
 
     # n e4a b1d mi "Thought not."
-    n e4a b1d mi "Eso pensaba."
+    n e4a b1d mi "Ya me lo imaginaba."
 
 # game/game_script_act3.rpy:6460
 translate spanish temp_label_2b570630:
 
     # n "...Listen,{w=0.6}{nw}{done} if you want my help, just ask."
-    n "Escucha,{w=0.6}{nw}{done} si quieres que te ayude, solo tienes que pedirlo."
+    n "Escucha,{w=0.6}{nw}{done} si quieres ayuda, pídela."
 
 # game/game_script_act3.rpy:6462
 translate spanish temp_label_50618c71:
 
     # n "...Listen,{fast} if you want my help, just ask."
-    n "Escucha,{fast} si quieres que te ayude, solo tienes que pedirlo."
+    n "Escucha,{fast} si quieres ayuda, pídela."
 
 # game/game_script_act3.rpy:6463
 translate spanish temp_label_672d1c92:
@@ -182,7 +182,7 @@ translate spanish temp_label_000d9a04:
 translate spanish temp_label_fbad7e96:
 
     # n b1f e1a mg "Still need to haul that sofa though."
-    n b1f e1a mg "Aun así, hay que sacar ese sofá."
+    n b1f e1a mg "Todavía hay que sacar ese sofá."
 
 # game/game_script_act3.rpy:6673
 translate spanish temp_label_580fb267:
@@ -194,7 +194,7 @@ translate spanish temp_label_580fb267:
 translate spanish temp_label_77ee15e7:
 
     # mc "Front yard will do, I think."
-    mc "El jardín de delante servirá, supongo."
+    mc "Con dejarlo en el jardín de delante vale, supongo."
 
 # game/game_script_act3.rpy:6676
 translate spanish temp_label_763f95d3:
@@ -236,7 +236,7 @@ translate spanish temp_label_b9eedc51:
 translate spanish temp_label_c15bf6bf:
 
     # n "Easy, I got it."
-    n "Tranquilo, la tengo."
+    n "Tranquilo, puedo yo."
 
 # game/game_script_act3.rpy:6695
 translate spanish temp_label_30691cdb:
@@ -248,7 +248,7 @@ translate spanish temp_label_30691cdb:
 translate spanish temp_label_cb641b00:
 
     # n b1d mh e1a "Come on, I said I got it."
-    n b1d mh e1a "Venga, he dicho que la tengo."
+    n b1d mh e1a "Venga, he dicho que puedo yo sola."
 
 # game/game_script_act3.rpy:6699
 translate spanish temp_label_0bc633d9:
@@ -290,7 +290,7 @@ translate spanish temp_label_3812333c:
 translate spanish temp_label_40dc19ac:
 
     # "I pause to admire the work we did."
-    "Me paro a contemplar lo que hemos hecho."
+    "Me quedo mirando lo que hemos hecho."
 
 # game/game_script_act3.rpy:6727
 translate spanish temp_label_fdad0f06:
@@ -326,7 +326,7 @@ translate spanish temp_label_3b81b999:
 translate spanish temp_label_6bf3a450:
 
     # mc "Thanks again."
-    mc "Gracias de nuevo."
+    mc "Gracias otra vez."
 
 # game/game_script_act3.rpy:6739
 translate spanish temp_label_c45435c1:
@@ -350,13 +350,13 @@ translate spanish temp_label_1263e952:
 translate spanish temp_label_a88bf6c1:
 
     # mc "You...{w=0.7}sure you’re good to stay here?"
-    mc "¿Seguro que...{w=0.7} estás bien quedándote aquí?"
+    mc "¿Segura de que quieres quedarte aquí,{w=0.7} de verdad?"
 
 # game/game_script_act3.rpy:6748
 translate spanish temp_label_a2aa951b:
 
     # mc "You don’t have to, you know."
-    mc "No tienes por qué hacerlo, ¿sabes?"
+    mc "No tienes por qué quedarte, ¿sabes?"
 
 # game/game_script_act3.rpy:6751
 translate spanish temp_label_20fb95e4:
@@ -590,7 +590,7 @@ translate spanish temp_label_9f2043dd:
 translate spanish temp_label_f726848b:
 
     # "The room is silent, save for the occasional clang of metal on ceramic."
-    "Todo está en silencio, salvo el tintineo ocasional de la cuchara contra el cuenco."
+    "Todo está en silencio, salvo cuando la cuchara toca el cuenco."
 
 # game/game_script_act3.rpy:6842
 translate spanish temp_label_bfd001b8:
@@ -674,13 +674,13 @@ translate spanish temp_label_b56eb8b6:
 translate spanish temp_label_778223d9:
 
     # n mh "Obviously.{w=0.5}{nw}{done} I mean, how?"
-    n mh "Ya.{w=0.5}{nw}{done} Digo que cómo."
+    n mh "Ya.{w=0.5}{nw}{done} ¿Pero cómo?"
 
 # game/game_script_act3.rpy:6877
 translate spanish temp_label_a75db035:
 
     # n b1f "Obviously.{fast} I mean, how?"
-    n b1f "Ya.{fast} Digo que cómo."
+    n b1f "Ya.{fast} ¿Pero cómo?"
 
 # game/game_script_act3.rpy:6879
 translate spanish temp_label_9c1b134c:
@@ -794,7 +794,7 @@ translate spanish temp_label_744ce86b:
 translate spanish temp_label_c251eafb:
 
     # n e1a "Okay. You push it towards the door, I’ll stay around the sides to course-correct it."
-    n e1a "Vale. Tú empújalo hacia la puerta y yo voy a los lados corrigiendo la dirección."
+    n e1a "Vale. Tú empújalo hacia la puerta y yo me pongo a los lados para que no se tuerza."
 
 # game/game_script_act3.rpy:6917
 translate spanish temp_label_6651ab87_1:
@@ -860,7 +860,7 @@ translate spanish temp_label_85c83f8c:
 translate spanish temp_label_183e3dd8:
 
     # mc "Just a sec, I got it..."
-    mc "Espera, ya lo tengo..."
+    mc "Espera, que puedo..."
 
 # game/game_script_act3.rpy:6933
 translate spanish temp_label_841cb52c:
@@ -974,7 +974,7 @@ translate spanish temp_label_c1402334:
 translate spanish temp_label_35135c48:
 
     # mc "{i}Nat...you need to hold on!{/i}"
-    mc "¡Nat... tienes que aguantar!"
+    mc "¡Nat, tienes que aguantar!"
 
 # game/game_script_act3.rpy:6965
 translate spanish temp_label_c97420da:
@@ -1058,7 +1058,7 @@ translate spanish temp_label_c9750fca:
 translate spanish temp_label_fe33bff0:
 
     # n mi e2b "{i}This{/i} was all {i}your fault{/i} to begin with!"
-    n mi e2b "¡Todo esto es culpa tuya desde el principio!"
+    n mi e2b "¡Todo esto ha sido culpa tuya desde el principio!"
 
 # game/game_script_act3.rpy:7036
 translate spanish temp_label_6d675937:
@@ -1136,19 +1136,19 @@ translate spanish temp_label_077e92e3:
 translate spanish temp_label_6f5adaec:
 
     # mc "You’re being unreasonable about this."
-    mc "Estás siendo irrazonable con esto."
+    mc "No estás siendo nada razonable."
 
 # game/game_script_act3.rpy:7055
 translate spanish temp_label_02965daa:
 
     # n mh "{i}Unreasonable?!{/i}"
-    n mh "¡¿Irrazonable?!"
+    n mh "¡¿Que no estoy siendo razonable?!"
 
 # game/game_script_act3.rpy:7056
 translate spanish temp_label_d91434d4:
 
     # n e2b rdown mk "Unreasonable."
-    n e2b rdown mk "Irrazonable."
+    n e2b rdown mk "Razonable."
 
 # game/game_script_act3.rpy:7058
 translate spanish temp_label_45d882bc:
@@ -1160,7 +1160,7 @@ translate spanish temp_label_45d882bc:
 translate spanish temp_label_e733b884:
 
     # n e2a mg "No no no, I’m going to tell you how {i}unreasonable{/i} I am."
-    n e2a mg "No, no, no, te voy a explicar lo irrazonable que soy."
+    n e2a mg "No, no, no, te voy a explicar lo poco razonable que soy."
 
 # game/game_script_act3.rpy:7060
 translate spanish temp_label_4a523794:
@@ -1178,7 +1178,7 @@ translate spanish temp_label_b15e33fc:
 translate spanish temp_label_bd94916d:
 
     # n mg "Y'know, 'home invasion committed by a mystery man you definitely do {i}not{/i} know'."
-    n mg "Ya sabes, 'un allanamiento de un desconocido al que, claro, no conoces de nada'."
+    n mg "Ya sabes, 'que entró un desconocido en casa, uno al que, claro, no conoces de nada'."
 
 # game/game_script_act3.rpy:7063
 translate spanish temp_label_78fb228a:
@@ -1190,19 +1190,19 @@ translate spanish temp_label_78fb228a:
 translate spanish temp_label_e3544d29:
 
     # n b2b me "Because I’m unreasonable, right?"
-    n b2b me "Porque soy irrazonable, ¿verdad?"
+    n b2b me "Porque no estoy siendo razonable, ¿verdad?"
 
 # game/game_script_act3.rpy:7065
 translate spanish temp_label_7e7051a3:
 
     # n b1a mg "But you...{w=0.6}{nw}{done}you told them all about me."
-    n b1a mg "Pero tú...{w=0.6}{nw}{done} se lo contaste todo de mí."
+    n b1a mg "Pero tú...{w=0.6}{nw}{done} les contaste todo sobre mí."
 
 # game/game_script_act3.rpy:7066
 translate spanish temp_label_abf46a0a:
 
     # n e2a mh "But you...{fast}you told them all about me."
-    n e2a mh "Pero tú...{fast} se lo contaste todo de mí."
+    n e2a mh "Pero tú...{fast} les contaste todo sobre mí."
 
 # game/game_script_act3.rpy:7067
 translate spanish temp_label_84b6b938:
@@ -1214,7 +1214,7 @@ translate spanish temp_label_84b6b938:
 translate spanish temp_label_9e368978:
 
     # n rdown mh "You put an impossible choice in front of me."
-    n rdown mh "Me dejaste una elección imposible."
+    n rdown mh "Me pusiste en una situación imposible."
 
 # game/game_script_act3.rpy:7070
 translate spanish temp_label_f33f1adc:
@@ -1250,7 +1250,7 @@ translate spanish temp_label_7616b9c3:
 translate spanish temp_label_db92e3b9:
 
     # n cross e1h b1e mi "Because I find it un-fucking-reasonable that I have to explain all this to you!"
-    n cross e1h b1e mi "¡Porque lo que a mí me parece irrazonable, joder, es tener que explicarte todo esto!"
+    n cross e1h b1e mi "¡Porque lo que no es nada razonable, joder, es que tenga que explicarte todo esto!"
 
 # game/game_script_act3.rpy:7086
 translate spanish temp_label_2485f494_1:
@@ -1400,7 +1400,7 @@ translate spanish temp_label_a85e37ee:
 translate spanish temp_label_30190217:
 
     # n mh "Just...{w=0.7}go."
-    n mh "Vete...{w=0.7} sin más."
+    n mh "Vete...{w=0.7} y ya está."
 
 # game/game_script_act3.rpy:7116
 translate spanish temp_label_03eaf084:
@@ -1748,7 +1748,7 @@ translate spanish temp_label_3fadd48c:
 translate spanish temp_label_b13a08fe:
 
     # "Walking through the door, the inevitable wave of nausea hits me."
-    "Al entrar, me viene la inevitable oleada de náuseas."
+    "Al entrar se me revuelve el estómago, como siempre."
 
 # game/game_script_act3.rpy:7220
 translate spanish temp_label_55548133:

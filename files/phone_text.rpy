@@ -8,7 +8,7 @@ translate spanish strings:
 
     # game/phone_text.rpy:157
     old "Active"
-    new "Activo ahora"
+    new "En línea"
 
     # game/phone_text.rpy:432
     old "New Messages"

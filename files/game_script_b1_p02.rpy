@@ -2,7 +2,7 @@
 translate spanish game_script_b1_c31ce588:
 
     # n "Can...you just..."
-    n "¿Podrías... solo..."
+    n "¿Podrías..."
 
 # game/game_script_b1.rpy:684
 translate spanish game_script_b1_7402a9ce:
@@ -212,7 +212,7 @@ translate spanish game_script_b1_63a238b2:
 translate spanish game_script_b1_29564754:
 
     # y "It's...no problem."
-    y "No... no es ningún problema."
+    y "No... no hay de qué."
 
 # game/game_script_b1.rpy:756
 translate spanish game_script_b1_546d6857:
@@ -392,13 +392,13 @@ translate spanish game_script_b1_ccd9dad8:
 translate spanish game_script_b1_eb1e3ccc:
 
     # s "That's all I ask."
-    s "Eso es todo lo que te pido."
+    s "Con eso me basta."
 
 # game/game_script_b1.rpy:820
 translate spanish game_script_b1_8712312e:
 
     # s "Thanks Yuri, I'll owe you a big one."
-    s "Gracias, Yuri, te debo una enorme."
+    s "Gracias, Yuri, te debo una bien grande."
 
 # game/game_script_b1.rpy:822
 translate spanish game_script_b1_c0cf8692:
@@ -428,7 +428,7 @@ translate spanish game_script_b1_ea217d5d:
 translate spanish game_script_b1_c84b35b2:
 
     # s "I mean literally {i}anything{/i}. He nods along with whatever I talk about half the time."
-    s "De cualquier cosa, literalmente. La mitad del tiempo solo asiente a lo que sea que le cuente."
+    s "De cualquier cosa, literalmente. La mitad de las veces se limita a asentir, le cuente lo que le cuente."
 
 # game/game_script_b1.rpy:834
 translate spanish game_script_b1_595066db:
@@ -674,7 +674,7 @@ translate spanish game_script_b1_1bda49c4:
 translate spanish game_script_b1_e27374e0:
 
     # y "I just noticed how Sayori and you walk home a lot, and was wondering if you’d want to since..."
-    y "Es que Sayori y tú soléis volver juntos a casa, y me preguntaba si querrías que hoy lo hiciéramos nosotros, ya que..."
+    y "Es que Sayori y tú soléis volver juntos a casa, y me preguntaba si hoy querrías volver conmigo, ya que..."
 
 # game/game_script_b1.rpy:912
 translate spanish game_script_b1_9797b453:
@@ -1028,7 +1028,7 @@ translate spanish game_script_b1_d2aac771:
 translate spanish game_script_b1_0f3c44b5:
 
     # mc "I suppose that’s purely my fault for not reaching out to you."
-    mc "Supongo que la culpa es mía, por no haberme acercado a ti."
+    mc "Supongo que la culpa es mía, por no haber intentado conocerte."
 
 # game/game_script_b1.rpy:1041
 translate spanish game_script_b1_5e75f6a2:
@@ -1064,7 +1064,7 @@ translate spanish game_script_b1_64ad413b:
 translate spanish game_script_b1_c5b40f6b:
 
     # y "I like to keep myself fairly secluded. That includes my personal life and any hobbies I take part in."
-    y "Me gusta mantenerme apartada. También en mi vida personal y en mis aficiones."
+    y "Me gusta mantenerme apartada. Eso incluye mi vida personal y mis aficiones."
 
 # game/game_script_b1.rpy:1052
 translate spanish game_script_b1_a039274a:
@@ -1202,7 +1202,7 @@ translate spanish game_script_b1_cd6eb713:
 translate spanish game_script_b1_35853981:
 
     # y "I'm sorry, I must sound crazy."
-    y "Lo siento, debo de sonar loca."
+    y "Lo siento, debo de parecer una loca."
 
 # game/game_script_b1.rpy:1103
 translate spanish game_script_b1_03060c1b:
@@ -1244,7 +1244,7 @@ translate spanish game_script_b1_a873a697:
 translate spanish game_script_b1_d10ce939:
 
     # mc "Hey, I'm glad for the company."
-    mc "Oye, a mí me viene bien la compañía."
+    mc "Oye, yo agradezco la compañía."
 
 # game/game_script_b1.rpy:1118
 translate spanish game_script_b1_7f0e3955:
@@ -1262,7 +1262,7 @@ translate spanish game_script_b1_9a667f00:
 translate spanish game_script_b1_1caf74b9:
 
     # mc "You said Sayori is someone else you're comfortable with?"
-    mc "¿Sayori es otra persona con la que te sientes cómoda, entonces?"
+    mc "¿Con Sayori también te sientes cómoda, entonces?"
 
 # game/game_script_b1.rpy:1124
 translate spanish game_script_b1_fff2d6da:
@@ -1334,7 +1334,7 @@ translate spanish game_script_b1_035cdd87:
 translate spanish game_script_b1_1e6c6d49:
 
     # y "I've noticed the two of you have gotten close lately."
-    y "He notado que últimamente estáis muy unidos."
+    y "He notado que últimamente os habéis acercado mucho."
 
 # game/game_script_b1.rpy:1147
 translate spanish game_script_b1_65882f80:
@@ -1376,7 +1376,7 @@ translate spanish game_script_b1_3e47f267:
 translate spanish game_script_b1_20417b7a:
 
     # y "Close to the chest."
-    y "Sin mostrar tus cartas."
+    y "Sin enseñar mis cartas."
 
 # game/game_script_b1.rpy:1162
 translate spanish game_script_b1_4292e3d1:
@@ -1538,7 +1538,7 @@ translate spanish game_script_b1_9f6c1f03:
 translate spanish game_script_b1_d1658584:
 
     # mc "Aha, yeah, probably."
-    mc "Je, sí, probablemente."
+    mc "Ah, sí, probablemente."
 
 # game/game_script_b1.rpy:1214
 translate spanish game_script_b1_5fde06ab:
@@ -1670,7 +1670,7 @@ translate spanish game_script_b1_6f2bc62c:
 translate spanish game_script_b1_b92a323e:
 
     # mc "Hey, Yuri..?"
-    mc "Oye, ¿Yuri...?"
+    mc "Oye, Yuri..."
 
 # game/game_script_b1.rpy:1272
 translate spanish game_script_b1_384f8d27:
@@ -1718,7 +1718,7 @@ translate spanish game_script_b1_52c19255:
 translate spanish game_script_b1_3a72aaee:
 
     # mc "I just know you don't like crowds too much and well..."
-    mc "Es que sé que no te gustan las multitudes y, bueno..."
+    mc "Es que sé que no te gusta estar entre mucha gente y, bueno..."
 
 # game/game_script_b1.rpy:1287
 translate spanish game_script_b1_89b2c67e:
@@ -1778,7 +1778,7 @@ translate spanish game_script_b1_f8b03f9d:
 translate spanish game_script_b1_d1cb26f4:
 
     # "The path takes us into a smaller suburb."
-    "El camino nos lleva a un barrio más pequeño."
+    "El camino nos lleva a una zona residencial más pequeña."
 
 # game/game_script_b1.rpy:1310
 translate spanish game_script_b1_533da578:
@@ -1802,7 +1802,7 @@ translate spanish game_script_b1_fce1fa65:
 translate spanish game_script_b1_03b118ec:
 
     # mc "Wait, no way. I remember this!"
-    mc "¡Espera, no me lo creo! ¡Me acuerdo de esto!"
+    mc "¡Espera, no me lo creo! ¡Me acuerdo de este sitio!"
 
 # game/game_script_b1.rpy:1319
 translate spanish game_script_b1_ab7e8be6:

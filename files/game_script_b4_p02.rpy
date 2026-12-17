@@ -2,13 +2,13 @@
 translate spanish game_script_b4_25191153:
 
     # s "I'd feel {i}wrong{/i} for replacing her. I couldn't do that. To her or to him."
-    s "Sentiría que la estoy reemplazando. No podría hacérselo ni a ella ni a él."
+    s "Me sentiría mal si la reemplazara. No podría hacérselo ni a ella ni a él."
 
 # game/game_script_b4.rpy:664
 translate spanish game_script_b4_fb6a37ef:
 
     # s e1g doub "But...I'm still going to help him, to be the best friend he needs, for as long as I can."
-    s e1g doub "Pero... seguiré ayudándolo y seré la mejor amiga que necesite, todo el tiempo que pueda."
+    s e1g doub "Pero... seguiré ayudándolo y seré la mejor amiga que necesite, mientras pueda."
 
 # game/game_script_b4.rpy:665
 translate spanish game_script_b4_bf581abd:
@@ -20,7 +20,7 @@ translate spanish game_script_b4_bf581abd:
 translate spanish game_script_b4_6c2a3b60:
 
     # s sad "I need to be here for him. Nobody else will."
-    s sad "Tengo que estar ahí para él. Si no, no lo estará nadie."
+    s sad "Tengo que estar ahí para él. Si no estoy yo, no estará nadie."
 
 # game/game_script_b4.rpy:667
 translate spanish game_script_b4_0fa93c45:
@@ -68,7 +68,7 @@ translate spanish game_script_b4_10d2d9c1:
 translate spanish game_script_b4_d35e78c1:
 
     # "Sayori wraps her arms around herself."
-    "Sayori se rodea con los brazos."
+    "Sayori se abraza a sí misma."
 
 # game/game_script_b4.rpy:681
 translate spanish game_script_b4_c6e9271e:
@@ -374,7 +374,7 @@ translate spanish game_script_b4_8cae8047:
 translate spanish game_script_b4_d23feec2:
 
     # "Sayori seems to be stumbling through her own mind, trying to find something to make me feel better."
-    "Sayori parece estar dándole vueltas, buscando algo que decir para animarme."
+    "Sayori parece buscar qué decir para animarme."
 
 # game/game_script_b4.rpy:779
 translate spanish game_script_b4_7a74b248:
@@ -608,7 +608,7 @@ translate spanish game_script_b4_e6ccd89b:
 translate spanish game_script_b4_5de30692:
 
     # m "...And I wonder if I could've done something different to help."
-    m "me pregunto si podría haber hecho algo más por ayudarte."
+    m "me pregunto si podría haber hecho algo distinto para ayudarte."
 
 # game/game_script_b4.rpy:860
 translate spanish game_script_b4_3c8e055f_1:
@@ -632,7 +632,7 @@ translate spanish game_script_b4_d5527784:
 translate spanish game_script_b4_d7b920e4:
 
     # m "Can you blame me? Ahaha..."
-    m "¿Me culpas? Ja, ja..."
+    m "¿Me lo reprochas? Ja, ja..."
 
 # game/game_script_b4.rpy:866
 translate spanish game_script_b4_bd95f8b2:
@@ -668,7 +668,7 @@ translate spanish game_script_b4_b8e4413b:
 translate spanish game_script_b4_54827050:
 
     # "I take a deep breath and share a silence with Sayori."
-    "Respiro hondo y comparto un silencio con Sayori."
+    "Respiro hondo y nos quedamos en silencio un momento."
 
 # game/game_script_b4.rpy:877
 translate spanish game_script_b4_ba45c412:
@@ -728,7 +728,7 @@ translate spanish game_script_b4_7e4c3687:
 translate spanish game_script_b4_2f9b19d1:
 
     # "You and I both, Sayori."
-    "A las dos nos pasa, Sayori."
+    "Yo también, Sayori."
 
 # game/game_script_b4.rpy:905
 translate spanish game_script_b4_b6352db7:
@@ -788,7 +788,7 @@ translate spanish game_script_b4_440ff286:
 translate spanish game_script_b4_7a345203:
 
     # s "About as well as you can expect, I guess."
-    s "Todo lo bien que se puede esperar, supongo."
+    s "Dentro de lo que cabe, bien, supongo."
 
 # game/game_script_b4.rpy:928
 translate spanish game_script_b4_c0031c18:
@@ -812,7 +812,7 @@ translate spanish game_script_b4_8186f7c5:
 translate spanish game_script_b4_bceaea38:
 
     # "Before I can point out they're the wrong way around, the barista's already rushed back to the bar."
-    "Antes de que pueda decir que están cambiados, ya han vuelto a la barra a toda prisa."
+    "Antes de que pueda decir que están cambiados, ya ha vuelto corriendo a la barra."
 
 # game/game_script_b4.rpy:935
 translate spanish game_script_b4_2358672f:
@@ -836,7 +836,7 @@ translate spanish game_script_b4_7c524bf8:
 translate spanish game_script_b4_a6d6ad04:
 
     # s "Wish she was here?"
-    s "¿Ojalá estuviera aquí?"
+    s "¿Ojalá estuviera aquí, no?"
 
 # game/game_script_b4.rpy:944
 translate spanish game_script_b4_befad206_1:
@@ -986,7 +986,7 @@ translate spanish game_script_b4_d68e99bc:
 translate spanish game_script_b4_4c0831da:
 
     # s "And I missed her."
-    s "Y se me escapó."
+    s "Y no la vi irse."
 
 # game/game_script_b4.rpy:1005
 translate spanish game_script_b4_0e493581:
@@ -1004,7 +1004,7 @@ translate spanish game_script_b4_7f84b8e1:
 translate spanish game_script_b4_069d82fb:
 
     # s "Like, she'd stir a tea cup and pull something weird and poetic but super meaningful out of thin air."
-    s "Como que removía su té y soltaba algo raro y poético que, de algún modo, lo explicaba todo."
+    s "Removía su té y soltaba algo raro y poético que, de algún modo, lo explicaba todo."
 
 # game/game_script_b4.rpy:1012
 translate spanish game_script_b4_b6254667:
@@ -1202,7 +1202,7 @@ translate spanish game_script_b4_5b5ad249:
 translate spanish game_script_b4_c8ade654:
 
     # s "This whole thing has taken a big toll on you."
-    s "Todo esto te ha dejado muy tocada."
+    s "Todo esto te ha afectado mucho."
 
 # game/game_script_b4.rpy:1087
 translate spanish game_script_b4_750d7484:

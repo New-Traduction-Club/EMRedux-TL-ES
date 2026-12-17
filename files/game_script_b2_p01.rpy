@@ -820,7 +820,7 @@ translate spanish game_script_b2_db893f2d:
 translate spanish game_script_b2_767c3d4f:
 
     # y b1b e1b mh "I-I mean, not good that you barely ate but, um..."
-    y b1b e1b mh "Q-Quiero decir, no me alegro de que casi no hayas comido, pero, eh..."
+    y b1b e1b mh "Q-Quiero decir, no es que me alegre de que casi no hayas comido, pero, eh..."
 
 # game/game_script_b2.rpy:288
 translate spanish game_script_b2_737fb9ad:
@@ -904,7 +904,7 @@ translate spanish game_script_b2_aa42bdf5:
 translate spanish game_script_b2_b90cc73c:
 
     # y b1f e1a mb "What did you 'barely' have for lunch, a bag of sugar?"
-    y b1f e1a mb "¿Qué has comido 'apenas'? ¿Una bolsa de azúcar?"
+    y b1f e1a mb "¿Qué es eso de que 'apenas' has comido? ¿Una bolsa de azúcar?"
 
 # game/game_script_b2.rpy:311
 translate spanish game_script_b2_947b3a73:
@@ -928,7 +928,7 @@ translate spanish game_script_b2_2731932b:
 translate spanish game_script_b2_ed4aff46:
 
     # s "Actually, ehehe..."
-    s "En realidad, je, je..."
+    s "Bueno, je, je..."
 
 # game/game_script_b2.rpy:317
 translate spanish game_script_b2_c658697e:
@@ -994,7 +994,7 @@ translate spanish game_script_b2_d3b9886b:
 translate spanish game_script_b2_8309135c:
 
     # s "If anything, I'll lose some weight while I'm at it."
-    s "Si acaso, perderé algo de peso por el camino."
+    s "De paso, igual pierdo algo de peso."
 
 # game/game_script_b2.rpy:330
 translate spanish game_script_b2_899ea1a5:
@@ -1042,7 +1042,7 @@ translate spanish game_script_b2_8988ce56:
 translate spanish game_script_b2_6849a74b:
 
     # y e1c "P-please don't mistake my concern for doting..."
-    y e1c "P-Por favor, no confundas que me preocupe con que quiera sobreprotegerte..."
+    y e1c "P-Por favor, no es que quiera sobreprotegerte, es que me preocupo..."
 
 # game/game_script_b2.rpy:343
 translate spanish game_script_b2_0ed11273:
@@ -1204,7 +1204,7 @@ translate spanish game_script_b2_4271daed:
 translate spanish game_script_b2_a116b7fc:
 
     # y b1c e1a mb "On par with Natsuki, do you think?"
-    y b1c e1a mb "¿Tan buena como las de Natsuki, crees?"
+    y b1c e1a mb "¿Crees que está a la altura de las de Natsuki?"
 
 # game/game_script_b2.rpy:388
 translate spanish game_script_b2_8c8c5139:
@@ -1246,7 +1246,7 @@ translate spanish game_script_b2_85503a8c:
 translate spanish game_script_b2_60ccb89f:
 
     # extend "a-and a relaxant!"
-    extend " ¡y-y relajante!"
+    extend " ¡y-y además relaja!"
 
 # game/game_script_b2.rpy:400
 translate spanish game_script_b2_5fe4f4bf:
@@ -1282,7 +1282,7 @@ translate spanish game_script_b2_8218da24:
 translate spanish game_script_b2_405e55fa:
 
     # s "Which reminds me..."
-    s "Lo que me recuerda..."
+    s "Ah, y hablando de eso..."
 
 # game/game_script_b2.rpy:410
 translate spanish game_script_b2_bf4c79c0:
@@ -1318,7 +1318,7 @@ translate spanish game_script_b2_07a3216a:
 translate spanish game_script_b2_cfdf3a16:
 
     # s "But I'm just saying...I've got a lie detector built-in."
-    s "Pero es que... tengo un detector de mentiras incorporado."
+    s "Pero es que... tengo incorporado un detector de mentiras."
 
 # game/game_script_b2.rpy:422
 translate spanish game_script_b2_bdc6236b:
@@ -1366,7 +1366,7 @@ translate spanish game_script_b2_464f578f:
 translate spanish game_script_b2_68799444:
 
     # y b1a e1c mh "Monika needed some...time to prepare something."
-    y b1a e1c mh "Monika necesitaba algo de... tiempo para preparar una cosa."
+    y b1a e1c mh "Monika necesitaba... un poco de tiempo para preparar una cosa."
 
 # game/game_script_b2.rpy:434
 translate spanish game_script_b2_1d3eb177:
@@ -1444,7 +1444,7 @@ translate spanish game_script_b2_b389f992:
 translate spanish game_script_b2_0fbaa66c:
 
     # y e1a "That cookie won't help with that energy problem, you know."
-    y e1a "Esa galleta no te ayudará con el problema de la energía, ¿sabes?"
+    y e1a "Con tanta energía, esa galleta no te va a ayudar, ¿sabes?"
 
 # game/game_script_b2.rpy:458
 translate spanish game_script_b2_184dd8a7:
@@ -1462,7 +1462,7 @@ translate spanish game_script_b2_7af47538:
 translate spanish game_script_b2_ba1826d7:
 
     # y e1a "Just don't be surprised if you end up with a sugar high."
-    y e1a "Solo no te sorprendas si te da un subidón de azúcar."
+    y e1a "Pero no te sorprendas si luego te da un subidón de azúcar."
 
 # game/game_script_b2.rpy:463
 translate spanish game_script_b2_cd24019b:
@@ -1486,7 +1486,7 @@ translate spanish game_script_b2_f2f85f31:
 translate spanish game_script_b2_ba9f75fb:
 
     # y e1a mb "Just a reminder."
-    y e1a mb "Era solo un recordatorio."
+    y e1a mb "Solo te lo recordaba."
 
 # game/game_script_b2.rpy:470
 translate spanish game_script_b2_bbed7fce:
@@ -1600,7 +1600,7 @@ translate spanish game_script_b2_57932a5b:
 translate spanish game_script_b2_eb08a20d:
 
     # s "You know what I think it is, {i}Miss Mystery{/i}?"
-    s "¿Sabes lo que creo, señorita Misterio?"
+    s "¿Sabes lo que creo que es, señorita Misterio?"
 
 # game/game_script_b2.rpy:502
 translate spanish game_script_b2_e6ebb9d6:
@@ -1666,7 +1666,7 @@ translate spanish game_script_b2_890089e5:
 translate spanish game_script_b2_ce8900dc:
 
     # "Welp. My running theory was wrong."
-    "Vaya. Mi teoría era errónea."
+    "Vaya. Pues mi teoría estaba mal."
 
 # game/game_script_b2.rpy:538
 translate spanish game_script_b2_6664cc48:
@@ -1702,7 +1702,7 @@ translate spanish game_script_b2_8d8ff6fa:
 translate spanish game_script_b2_4c0981e2:
 
     # "I follow, taking a seat next to her."
-    "La sigo y me siento a su lado."
+    "Sigo a Yuri y me siento a su lado."
 
 # game/game_script_b2.rpy:549
 translate spanish game_script_b2_ccbce41c:
@@ -1882,7 +1882,7 @@ translate spanish game_script_b2_94fc867f:
 translate spanish game_script_b2_e449a4ee:
 
     # y rup ce "Monika and I have actually prepared, erm, a surprise for everyone!"
-    y rup ce "¡Monika y yo hemos preparado, eh, una sorpresa para todos!"
+    y rup ce "¡Monika y yo hemos preparado... eh... una sorpresa para todos!"
 
 # game/game_script_b2.rpy:616
 translate spanish game_script_b2_f85f0ebf:

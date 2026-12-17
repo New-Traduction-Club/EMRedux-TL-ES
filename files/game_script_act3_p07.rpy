@@ -80,7 +80,7 @@ translate spanish temp_label_f7db4dbf:
 translate spanish temp_label_a1b41e89:
 
     # mc "Holy shit, Sayori! All I’ve tried to do is respect her wishes!"
-    mc "¡Mierda, Sayori! ¡No he hecho otra cosa que intentar respetar lo que ella quería!"
+    mc "¡Mierda, Sayori! ¡Es lo único que he intentado: respetar lo que ella quería!"
 
 # game/game_script_act3.rpy:5034
 translate spanish temp_label_0252c2ee:
@@ -140,7 +140,7 @@ translate spanish temp_label_06398373_1:
 translate spanish temp_label_e10a8e5f:
 
     # mc "...Can you stay with me for this?"
-    mc "¿Puedes quedarte conmigo en esto?"
+    mc "¿Puedes quedarte conmigo?"
 
 # game/game_script_act3.rpy:5058
 translate spanish temp_label_056a2c05:
@@ -230,7 +230,7 @@ translate spanish temp_label_49c6ffe2:
 translate spanish temp_label_05befadb:
 
     # mc "Pero lo primero es su seguridad."
-    mc "Pero su seguridad va primero."
+    mc "Pero lo primero es su seguridad."
 
 # game/game_script_act3.rpy:5096
 translate spanish temp_label_5489fb71:
@@ -548,7 +548,7 @@ translate spanish temp_label_c1b3b1d0:
 translate spanish temp_label_a9525067:
 
     # n "Trust you to do {b}one{/b} thing."
-    n "En que hicieras una sola cosa."
+    n "Para una sola cosa."
 
 # game/game_script_act3.rpy:5258
 translate spanish temp_label_cccc36f6:
@@ -578,7 +578,7 @@ translate spanish temp_label_d83330e2:
 translate spanish temp_label_6c9c0e87:
 
     # mc "Imagínate que le da por fumarse un cigarro. ¡No quedaría casa!"
-    mc "Imagina que se hubiera encendido un cigarro. ¡No quedaría casa!"
+    mc "Imagínate que le da por fumarse un cigarro. ¡No quedaría casa!"
 
 # game/game_script_act3.rpy:5266
 translate spanish temp_label_82dd4ba7:
@@ -608,7 +608,7 @@ translate spanish temp_label_7aa9d8d1:
 translate spanish temp_label_d74d6e17:
 
     # n "Pues no me has ayudado. Has empeorado muchísimo las cosas."
-    n "No lo has hecho. Has empeorado muchísimo las cosas."
+    n "Pues no me has ayudado. Has empeorado muchísimo las cosas."
 
 # game/game_script_act3.rpy:5274
 translate spanish temp_label_2ab2fc20:
@@ -644,13 +644,13 @@ translate spanish temp_label_ab73c4b3:
 translate spanish temp_label_664da9a3:
 
     # mc "You never have to deal with him ever again!"
-    mc "¡No tendrás que lidiar con él nunca más!"
+    mc "¡No tendrás que aguantarlo nunca más!"
 
 # game/game_script_act3.rpy:5309
 translate spanish temp_label_cbf98268:
 
     # n "Madre mía, siempre tienes que llevar tú la voz cantante, ¿verdad?"
-    n "Madre mía, no puedes evitar tomar las riendas, ¿verdad?"
+    n "Madre mía, siempre tienes que llevar tú la voz cantante, ¿verdad?"
 
 # game/game_script_act3.rpy:5311
 translate spanish temp_label_3c56c4fb:
@@ -818,13 +818,13 @@ translate spanish temp_label_f03666e5:
 translate spanish temp_label_9ec8a810:
 
     # mc "For everything."
-    mc "Sobre todo."
+    mc "De todo."
 
 # game/game_script_act3.rpy:5362
 translate spanish temp_label_bb02c820:
 
     # mc "Your whole life, pretty much."
-    mc "Sobre toda tu vida, prácticamente."
+    mc "De toda tu vida, prácticamente."
 
 # game/game_script_act3.rpy:5364
 translate spanish temp_label_bb2cf764_1:
@@ -878,7 +878,7 @@ translate spanish temp_label_65468d94:
 translate spanish temp_label_5296247d:
 
     # n "{i}This{/i} is the real reason why I didn't want anyone else knowing."
-    n "Este es el verdadero motivo por el que no quería que nadie más lo supiera."
+    n "Por eso, de verdad, no quería que nadie más lo supiera."
 
 # game/game_script_act3.rpy:5380
 translate spanish temp_label_48e3671c:
@@ -902,19 +902,19 @@ translate spanish temp_label_1e7728e4:
 translate spanish temp_label_c8da351a:
 
     # extend "and again, {w}{i}and again{/i}, for {i}God only knows{/i} how long!"
-    extend "otra vez, {w}otra vez, ¡sabe Dios por cuánto tiempo!"
+    extend "otra vez, {w}otra vez, ¡vete a saber cuánto tiempo!"
 
 # game/game_script_act3.rpy:5388
 translate spanish temp_label_7aec9b34:
 
     # n "Getting dragged through court, through questioning, through {i}what-the-fuck-ever{/i}, all of them seeing the 'helpless abused girl'..."
-    n "Arrastrada de tribunal en tribunal, de interrogatorio en interrogatorio, y lo que coño sea, con todo el mundo viendo a la 'chica maltratada indefensa'..."
+    n "Me van a arrastrar por tribunales e interrogatorios, y lo que coño sea, con todo el mundo viendo a la 'pobre chica maltratada'..."
 
 # game/game_script_act3.rpy:5390
 translate spanish temp_label_2f47f783:
 
     # n "...and it’s all thanks to the only person in my life that I thought gave a {i}single{/i} shit about me!"
-    n "¡Y todo gracias a la única persona de mi vida de la que pensaba que le importaba un mínimo!"
+    n "¡Y todo gracias a la única persona que creía que se preocupaba por mí!"
 
 # game/game_script_act3.rpy:5392
 translate spanish temp_label_ce8ebb90:
@@ -968,7 +968,7 @@ translate spanish temp_label_a8f7e7ac:
 translate spanish temp_label_20af0124:
 
     # n "I am {i}not{/i} doing this right now."
-    n "No pienso hacer esto ahora."
+    n "No voy a hablar de esto ahora."
 
 # game/game_script_act3.rpy:5412
 translate spanish temp_label_e3f04919:
@@ -1274,7 +1274,7 @@ translate spanish temp_label_6020da7f:
 translate spanish temp_label_df96a6b9:
 
     # "I look around and realize that I'm the only one left."
-    "Miro a mi alrededor y me doy cuenta de que soy el único que queda en clase."
+    "Miro a mi alrededor y me doy cuenta de que soy el único de mi clase que queda."
 
 # game/game_script_act3.rpy:5530
 translate spanish temp_label_02aae55b:
@@ -1886,7 +1886,7 @@ translate spanish temp_label_f5d9b31f:
 translate spanish temp_label_61c1a4a9:
 
     # mc "No, let’s not get the authorities involved and get him to pay for his crimes, let’s run away 400 fucking miles to a side of the family she herself said hates her!"
-    mc "¡No, no metamos a las autoridades ni hagamos que pague por sus delitos, huyamos a 640 putos kilómetros, con una parte de la familia que ella misma dijo que la odia!"
+    mc "¡No, no metamos a las autoridades ni hagamos que pague por sus delitos, huyamos a 640 putos kilómetros, a casa de una parte de la familia que ella misma dijo que la odia!"
 
 # game/game_script_act3.rpy:5749
 translate spanish temp_label_5038b307:
@@ -1928,7 +1928,7 @@ translate spanish temp_label_28697548:
 translate spanish temp_label_9f6824ea:
 
     # mc "She knew he had my address, and she still--..."
-    mc "Sabía que tenía mi dirección, y aun así..."
+    mc "Sabía que él tenía mi dirección, y aun así..."
 
 # game/game_script_act3.rpy:5769
 translate spanish temp_label_8b8c0449:
@@ -1940,7 +1940,7 @@ translate spanish temp_label_8b8c0449:
 translate spanish temp_label_7c0f997e:
 
     # mc "He {i}broke{/i} into my {i}house{/i}, Monika!!"
-    mc "¡¡Forzó la entrada de mi casa, Monika!!"
+    mc "¡¡Entró en mi casa a la fuerza, Monika!!"
 
 # game/game_script_act3.rpy:5775
 translate spanish temp_label_5def76b9:
@@ -1958,7 +1958,7 @@ translate spanish temp_label_afaf446e:
 translate spanish temp_label_b63804f8:
 
     # mc "Because she couldn’t possibly take it to the people who’re literally there to deal with abusive sacks of sociopathic shit like him!!"
-    mc "¡¡Porque ella no podía ir a la gente cuyo trabajo es, literalmente, encargarse de putos sociópatas maltratadores como él!!"
+    mc "¡¡Porque no podía pedir ayuda a la gente que se encarga, literalmente, de putos sociópatas maltratadores como él!!"
 
 # game/game_script_act3.rpy:5783
 translate spanish temp_label_8c3cf0cf:

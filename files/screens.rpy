@@ -88,7 +88,7 @@ translate spanish strings:
 
     # game/screens.rpy:931
     old "empty slot"
-    new "Hueco vacío"
+    new "Ranura vacía"
 
     # game/screens.rpy:1035
     old "Display"
@@ -120,7 +120,7 @@ translate spanish strings:
 
     # game/screens.rpy:1056
     old "Rollback Side"
-    new "Lado para retroceder"
+    new "Lado de retroceso"
 
     # game/screens.rpy:1057
     old "Disable"
@@ -140,7 +140,7 @@ translate spanish strings:
 
     # game/screens.rpy:1065
     old "After Choices"
-    new "Tras las elecciones"
+    new "Después de elegir"
 
     # game/screens.rpy:1071
     old "Discord Presence"

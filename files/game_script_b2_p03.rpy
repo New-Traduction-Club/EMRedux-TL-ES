@@ -26,7 +26,7 @@ translate spanish game_script_b2_733af75c:
 translate spanish game_script_b2_d6756593:
 
     # "We've nothing but the muted sounds of the fountain and city outside."
-    "Solo nos acompañan los sonidos amortiguados de la fuente y de la ciudad ahí fuera."
+    "Solo se oye la fuente y la ciudad, ahí fuera."
 
 # game/game_script_b2.rpy:1359
 translate spanish game_script_b2_0b892d79:
@@ -350,13 +350,13 @@ translate spanish game_script_b2_5994c9a1:
 translate spanish game_script_b2_b839edd8:
 
     # y e1a "I don't think any of us could have predicted Monika's behavior."
-    y e1a "No creo que ninguna de nosotras podría haber previsto que Monika reaccionase así."
+    y e1a "No creo que ninguno de nosotros pudiese haber previsto que Monika reaccionase así."
 
 # game/game_script_b2.rpy:1447
 translate spanish game_script_b2_569246d0:
 
     # y rup "In fact, I was deeply upset with her condescension."
-    y rup "De hecho, su condescendencia me ha molestado muchísimo."
+    y rup "De hecho, me ha molestado muchísimo lo condescendiente que ha sido."
 
 # game/game_script_b2.rpy:1448
 translate spanish game_script_b2_ea68b608:
@@ -410,7 +410,7 @@ translate spanish game_script_b2_12b93abd:
 translate spanish game_script_b2_2227ec60:
 
     # "Is that what lies underneath the surface?"
-    "¿Eso es lo que hay bajo la superficie?"
+    "¿Eso es lo que pienso de verdad?"
 
 # game/game_script_b2.rpy:1460
 translate spanish game_script_b2_841d326a:
@@ -446,13 +446,13 @@ translate spanish game_script_b2_18c030d1:
 translate spanish game_script_b2_1b5693c8:
 
     # s "You can add 'medicated' to that list, too."
-    s "Puedes añadir 'medicada' a esa lista también."
+    s "También puedes añadir 'medicada' a la lista."
 
 # game/game_script_b2.rpy:1473
 translate spanish game_script_b2_460a5847:
 
     # s "But...I don't know if that's even working."
-    s "Pero... no sé siquiera si está funcionando."
+    s "Pero... ni siquiera sé si está funcionando."
 
 # game/game_script_b2.rpy:1474
 translate spanish game_script_b2_6dbef586:
@@ -614,7 +614,7 @@ translate spanish game_script_b2_75e398e3:
 translate spanish game_script_b2_d885f71c:
 
     # s "I didn't mind at the time, I was so happy for him to be finally coming out of his shell."
-    s "Entonces no me importó. Me alegraba mucho ver que por fin salía de su caparazón."
+    s "Entonces no me importó. Me alegraba mucho ver que por fin se estaba abriendo a los demás."
 
 # game/game_script_b2.rpy:1509
 translate spanish game_script_b2_7420f183:
@@ -746,13 +746,13 @@ translate spanish game_script_b2_e9bb0b82:
 translate spanish game_script_b2_f8deaac9:
 
     # s "I caused him pain myself."
-    s "Fui yo quien le causó dolor."
+    s "Fui yo la que le hizo daño."
 
 # game/game_script_b2.rpy:1538
 translate spanish game_script_b2_e9703f21:
 
     # s "I caused {i}everyone{/i} pain."
-    s "Les causé dolor a todos."
+    s "Les hice daño a todos."
 
 # game/game_script_b2.rpy:1539
 translate spanish game_script_b2_28e4eb97:
@@ -818,13 +818,13 @@ translate spanish game_script_b2_3134427d:
 translate spanish game_script_b2_ae8dbf4a:
 
     # "The words seep into the air."
-    "Las palabras se quedan flotando en el aire."
+    "Ya está. Ya lo he dicho."
 
 # game/game_script_b2.rpy:1555
 translate spanish game_script_b2_9fdbc4f7:
 
     # "I feel like I just confessed to him all over again."
-    "Siento como si acabara de declararme otra vez."
+    "Siento como si acabara de declararme a él otra vez."
 
 # game/game_script_b2.rpy:1556
 translate spanish game_script_b2_96b7e51f:
@@ -998,7 +998,7 @@ translate spanish game_script_b2_884e903b:
 translate spanish game_script_b2_048904a3:
 
     # s "Yuri, you got me out of there and listened to me sob on for ten minutes straight."
-    s "Yuri, me has sacado de allí y me has escuchado llorar durante diez minutos seguidos."
+    s "Yuri, me has sacado de allí y me has aguantado llorando diez minutos seguidos."
 
 # game/game_script_b2.rpy:1594
 translate spanish game_script_b2_9a89b8ce:
@@ -1034,7 +1034,7 @@ translate spanish game_script_b2_722ed750:
 translate spanish game_script_b2_00c0f46d:
 
     # y b1b e1b n4 mk "I m-mean, like a therapist."
-    y b1b e1b n4 mk "Quiero d-decir, como una terapeuta."
+    y b1b e1b n4 mk "Q-Quiero decir, una terapeuta."
 
 # game/game_script_b2.rpy:1604
 translate spanish game_script_b2_4451a77a:
@@ -1070,7 +1070,7 @@ translate spanish game_script_b2_9834e56f:
 translate spanish game_script_b2_85eb5f28:
 
     # y "Maybe it'll give you some peace of mind, or valuable advice to follow."
-    y "Quizá te dé algo de tranquilidad, o algún consejo valioso que seguir."
+    y "Quizá te dé algo de tranquilidad, o algún consejo que te sirva."
 
 # game/game_script_b2.rpy:1611
 translate spanish game_script_b2_004a605b:
@@ -1292,7 +1292,7 @@ translate spanish game_script_b2_c2b56b12:
 translate spanish game_script_b2_8ff41160:
 
     # s "He's a lovable moron, isn't he?"
-    s "Es un idiota adorable, ¿verdad?"
+    s "Es un tonto adorable, ¿verdad?"
 
 # game/game_script_b2.rpy:1670
 translate spanish game_script_b2_bffc53f4:
@@ -1364,7 +1364,7 @@ translate spanish game_script_b2_dc37fce2:
 translate spanish game_script_b2_71964477:
 
     # y "Not particularly."
-    y "No especialmente."
+    y "No, ninguna en concreto."
 
 # game/game_script_b2.rpy:1690
 translate spanish game_script_b2_467bdc30:
@@ -1532,7 +1532,7 @@ translate spanish game_script_b2_40859b9b:
 translate spanish game_script_b2_b6f1f616:
 
     # y "No, not particularly."
-    y "No, no especialmente."
+    y "No, la verdad es que no."
 
 # game/game_script_b2.rpy:1736
 translate spanish game_script_b2_5d3e1f4f:
@@ -1610,7 +1610,7 @@ translate spanish game_script_b2_08af0c18:
 translate spanish game_script_b2_0e85a811:
 
     # s "Mum's been really strict about me being out-and-about after the thing."
-    s "Desde lo que pasó, mamá está muy estricta con que salga de casa."
+    s "Desde lo que pasó, mamá se ha puesto muy estricta con lo de salir de casa."
 
 # game/game_script_b2.rpy:1759
 translate spanish game_script_b2_d44b040c:

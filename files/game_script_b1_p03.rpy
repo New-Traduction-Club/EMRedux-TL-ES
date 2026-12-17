@@ -14,7 +14,7 @@ translate spanish game_script_b1_eb53f4ae:
 translate spanish game_script_b1_0a0c0df2:
 
     # mc "It's much more nice than I thought it was gonna be."
-    mc "Está siendo mucho más agradable de lo que pensaba."
+    mc "Me está gustando mucho más de lo que pensaba."
 
 # game/game_script_b1.rpy:1375
 translate spanish game_script_b1_902482de:
@@ -26,7 +26,7 @@ translate spanish game_script_b1_902482de:
 translate spanish game_script_b1_66fa1a34:
 
     # "Or...well...he thought he’d hate it, but he doesn’t?"
-    "¿O creía que lo iba a odiar y no ha sido así...?"
+    "¿O él creía que lo iba a odiar y no ha sido así...?"
 
 # game/game_script_b1.rpy:1377
 translate spanish game_script_b1_7a63597e:
@@ -224,7 +224,7 @@ translate spanish game_script_b1_288e75f8:
 translate spanish game_script_b1_7844dc53:
 
     # y "Huhu."
-    y "Je, je."
+    y "Ju, ju."
 
 # game/game_script_b1.rpy:1442
 translate spanish game_script_b1_68e7be16:
@@ -254,7 +254,7 @@ translate spanish game_script_b1_45625a94:
 translate spanish game_script_b1_666f9ec8:
 
     # y "Come to think of it, how are your walks home usually?"
-    y "Ahora que lo pienso, ¿cómo es tu vuelta a casa normalmente?"
+    y "Ahora que lo pienso, ¿cómo sueles volver a casa?"
 
 # game/game_script_b1.rpy:1457
 translate spanish game_script_b1_8114a09f:
@@ -350,7 +350,7 @@ translate spanish game_script_b1_ec5f56eb:
 translate spanish game_script_b1_df0ad732:
 
     # mc "And Natsuki and I got really close too."
-    mc "Y con Natsuki también me he unido mucho."
+    mc "Y con Natsuki también nos hemos hecho muy cercanos."
 
 # game/game_script_b1.rpy:1488
 translate spanish game_script_b1_c22b9563:
@@ -368,7 +368,7 @@ translate spanish game_script_b1_ea851209:
 translate spanish game_script_b1_7f99b39c:
 
     # mc "It's like life slammed on the gas pedal and I'm just along for the ride."
-    mc "Es como si la vida hubiera pisado el acelerador y yo solo fuera de pasajero."
+    mc "Es como si la vida hubiera pisado el acelerador y yo fuera de paquete."
 
 # game/game_script_b1.rpy:1493
 translate spanish game_script_b1_e14378cb:
@@ -548,7 +548,7 @@ translate spanish game_script_b1_2a828c1b:
 translate spanish game_script_b1_40914cb3:
 
     # mc "I...I don't know about that."
-    mc "No sé si estoy de acuerdo con eso..."
+    mc "Eso no lo tengo tan claro..."
 
 # game/game_script_b1.rpy:1550
 translate spanish game_script_b1_c65697cf:
@@ -662,7 +662,7 @@ translate spanish game_script_b1_cb12117e:
 translate spanish game_script_b1_eb384e97:
 
     # mc e1a "I think that what Sayori said just really got to her is all."
-    mc e1a "Creo que lo de Sayori le afectó mucho, sin más."
+    mc e1a "Creo que simplemente le afectó mucho lo de Sayori."
 
 # game/game_script_b1.rpy:1579
 translate spanish game_script_b1_7b0a03ee:
@@ -674,7 +674,7 @@ translate spanish game_script_b1_7b0a03ee:
 translate spanish game_script_b1_0965752c:
 
     # y "It did."
-    y "Así fue."
+    y "Sí, mucho."
 
 # game/game_script_b1.rpy:1581
 translate spanish game_script_b1_336cb7c0:
@@ -800,7 +800,7 @@ translate spanish game_script_b1_3a9f7e0c:
 translate spanish game_script_b1_b3869cc1:
 
     # mc b1a mh "Yeah, this is looking familiar now."
-    mc b1a mh "Sí, esto ya me suena."
+    mc b1a mh "Sí, ya sé dónde estamos."
 
 # game/game_script_b1.rpy:1620
 translate spanish game_script_b1_ef66525d:
@@ -812,7 +812,7 @@ translate spanish game_script_b1_ef66525d:
 translate spanish game_script_b1_55da8bab:
 
     # y "You might find shortcuts you never knew existed."
-    y "Encontrarías atajos que ni sabías que existían."
+    y "Podrías encontrar atajos que ni sabías que existían."
 
 # game/game_script_b1.rpy:1623
 translate spanish game_script_b1_1b8aa709:
@@ -860,7 +860,7 @@ translate spanish game_script_b1_f3d2dc19:
 translate spanish game_script_b1_8a083324:
 
     # y "Thanks for suggesting the alternate route today."
-    y "Gracias por lo de venir por el otro camino hoy."
+    y "Gracias por proponer venir por el otro camino hoy."
 
 # game/game_script_b1.rpy:1641
 translate spanish game_script_b1_786c5db9:
@@ -884,7 +884,7 @@ translate spanish game_script_b1_0c503785:
 translate spanish game_script_b1_8c4a0e2c:
 
     # y "And as you said, I'm really not in the mood for large crowds.{w} Especially right now."
-    y "Y como has dicho, no estoy para multitudes.{w} Sobre todo ahora."
+    y "Y, como has dicho, no me gustan las multitudes.{w} Sobre todo ahora."
 
 # game/game_script_b1.rpy:1647
 translate spanish game_script_b1_8da31f7c:
@@ -932,7 +932,7 @@ translate spanish game_script_b1_41fe6c5c:
 translate spanish game_script_b1_9ebee7dd:
 
     # mc b1b n3 lup mg e1b "Well with what's going on, can you blame me?"
-    mc b1b n3 lup mg e1b "Bueno, con todo lo que está pasando, ¿me culpas?"
+    mc b1b n3 lup mg e1b "Bueno, con todo lo que está pasando, es normal, ¿no?"
 
 # game/game_script_b1.rpy:1662
 translate spanish game_script_b1_a6c14e52:
@@ -950,7 +950,7 @@ translate spanish game_script_b1_d1d4f63d:
 translate spanish game_script_b1_dcda5c63:
 
     # mc ldown b1e "I...{w}found Sayori when she..."
-    mc ldown b1e "Yo...{w} fui quien encontró a Sayori cuando..."
+    mc ldown b1e "Yo...{w} encontré a Sayori cuando..."
 
 # game/game_script_b1.rpy:1668
 translate spanish game_script_b1_94004a03:
@@ -1040,7 +1040,7 @@ translate spanish game_script_b1_ead4e907:
 translate spanish game_script_b1_49475c25:
 
     # y "She didn't tell me it was you..."
-    y "No me dijo que hubieras sido tú..."
+    y "No me dijo que fueras tú quien la encontró..."
 
 # game/game_script_b1.rpy:1686
 translate spanish game_script_b1_b08449c0:
@@ -1304,7 +1304,7 @@ translate spanish game_script_b1_f6915dc7:
 translate spanish game_script_b1_b14c1aad:
 
     # y "Always {size=-2}able {size=-2}to {size=-2}talk {size=-2}in {size=-2}the {size=-2}club...{/size}"
-    y "Siempre {size=-2}capaz {size=-2}de {size=-2}hablar {size=-2}en {size=-2}el {size=-2}club...{/size}"
+    y "Siempre {size=-2}puedes {size=-2}hablarme {size=-2}en {size=-2}el {size=-2}club...{/size}"
 
 # game/game_script_b1.rpy:1754
 translate spanish game_script_b1_a27f2886:
@@ -1388,7 +1388,7 @@ translate spanish game_script_b1_ae7f22e8:
 translate spanish game_script_b1_5a8d491c:
 
     # y "Thank you for this."
-    y "Gracias por hoy."
+    y "Gracias por esto."
 
 # game/game_script_b1.rpy:1777
 translate spanish game_script_b1_65bf4a3d:
@@ -1436,7 +1436,7 @@ translate spanish game_script_b1_336c4f7f:
 translate spanish game_script_b1_c6d396d6:
 
     # mc rup mb "Have a nice day."
-    mc rup mb "Que tengas un buen día."
+    mc rup mb "Cuídate."
 
 # game/game_script_b1.rpy:1791
 translate spanish game_script_b1_a9f1be6b:

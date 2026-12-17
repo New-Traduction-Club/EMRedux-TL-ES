@@ -4,19 +4,19 @@
 translate spanish firstrun_warning_22efec36:
 
     # "[config.name] is a Doki Doki Literature Club fan mod that is not affiliated in any way with Team Salvato."
-    "[config.name] es un mod hecho por fans de Doki Doki Literature Club y no tiene ninguna afiliación con Team Salvato."
+    "[config.name] es un mod hecho por fans de Doki Doki Literature Club y no está afiliado a Team Salvato."
 
 # game/splash.rpy:169
 translate spanish firstrun_warning_a00105fa:
 
     # "[config.name] is a submod of Exit Music Redux, a Doki Doki Literature Club fan mod that is not affiliated in any way with Team Salvato."
-    "[config.name] es un submod de Exit Music Redux, un mod hecho por fans de Doki Doki Literature Club y sin ninguna afiliación con Team Salvato."
+    "[config.name] es un submod de Exit Music Redux, un mod hecho por fans de Doki Doki Literature Club y sin afiliación con Team Salvato."
 
 # game/splash.rpy:171
 translate spanish firstrun_warning_12775544:
 
     # "It is designed to be played only after the official game has been completed, and contains spoilers for the official game."
-    "Solo debe jugarse después de completar el juego oficial; contiene spoilers de este."
+    "Solo debe jugarse después de completar el juego oficial, porque contiene spoilers."
 
 # game/splash.rpy:172
 translate spanish firstrun_warning_39914cb6:

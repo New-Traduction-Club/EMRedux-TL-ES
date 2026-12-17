@@ -14,7 +14,7 @@ translate spanish test_22ec2517:
 translate spanish test_a9c97a4c:
 
     # s "I'll ask her when I'm not being yelled at to come home."
-    s "Se lo preguntaré cuando deje de gritarme que vuelva a casa."
+    s "Se lo preguntaré cuando no me esté gritando que vuelva a casa."
 
 # game/game_script_b3.rpy:1438
 translate spanish test_a9fc02f9:
@@ -44,7 +44,7 @@ translate spanish test_d3049edc:
 translate spanish test_5317cf8d:
 
     # s "Just...keep in touch with me, okay?"
-    s "Solo... mantente en contacto, ¿vale?"
+    s "Solo... no perdamos el contacto, ¿vale?"
 
 # game/game_script_b3.rpy:1447
 translate spanish test_d4d112c3:
@@ -92,7 +92,7 @@ translate spanish test_785b97d0:
 translate spanish test_4dbc5ca7:
 
     # s "Yep. Right on cue."
-    s "Sí. Justo ahora."
+    s "Sí. Como un reloj."
 
 # game/game_script_b3.rpy:1465
 translate spanish test_8ebb63c2:
@@ -122,7 +122,7 @@ translate spanish test_6a20a80d:
 translate spanish test_1c9719b9:
 
     # n "It’s [player]’s phone. He’d see it."
-    n "Es el móvil de [player]; lo vería."
+    n "Es el móvil de [player]; vería los mensajes."
 
 # game/game_script_b3.rpy:1476
 translate spanish test_91c3d0e4:
@@ -158,7 +158,7 @@ translate spanish test_581ea632:
 translate spanish test_deb19bda:
 
     # s "We'll figure something out in the morning, and hopefully by the evening...you'll be on your way."
-    s "Mañana se nos ocurrirá algo y, con suerte, por la tarde... ya estarás de camino."
+    s "Por la mañana pensamos algo y, con suerte, por la tarde... ya estarás de camino."
 
 # game/game_script_b3.rpy:1488
 translate spanish test_91bfefad:
@@ -188,7 +188,7 @@ translate spanish test_8940649d:
 translate spanish test_9c2ad904:
 
     # s "I lied to him, and everyone, about my thoughts before."
-    s "Le mentí a él y a todo el mundo sobre lo que pensaba entonces."
+    s "Le mentí a él y a todo el mundo sobre lo que me pasaba por la cabeza entonces."
 
 # game/game_script_b3.rpy:1500
 translate spanish test_cd278630:
@@ -320,7 +320,7 @@ translate spanish test_ff796654:
 translate spanish test_e7cc692d:
 
     # s "He’d appreciate it more coming from you."
-    s "Le sentará mejor si viene de ti."
+    s "Le gustará más si se la dejas tú."
 
 # game/game_script_b3.rpy:1558
 translate spanish test_a34ec52c:
@@ -698,7 +698,7 @@ translate spanish test_d643d610:
 translate spanish test_b5eb6675:
 
     # mc "And I’ll resist the urge to look it up."
-    mc "Y resistiré la tentación de mirarlo en internet."
+    mc "Y no lo miraré en internet, lo prometo."
 
 # game/game_script_b3.rpy:1695
 translate spanish test_f6fa2fb6:
@@ -740,7 +740,7 @@ translate spanish test_9e17c1cb:
 translate spanish test_0c841c95:
 
     # n "Err, looks like the first big chapter assessment."
-    n "Eh... la primera evaluación gorda del tema, parece."
+    n "Eh... parece la primera evaluación gorda del tema."
 
 # game/game_script_b3.rpy:1709
 translate spanish test_fe320f17:
@@ -878,7 +878,7 @@ translate spanish test_98473214:
 translate spanish test_8f157d1a:
 
     # mc "You got a title for it?"
-    mc "¿Tiene título?"
+    mc "¿Te han dado un título?"
 
 # game/game_script_b3.rpy:1760
 translate spanish test_54bff56d:
@@ -1010,7 +1010,7 @@ translate spanish test_e4a919a4:
 translate spanish test_2f4878a1:
 
     # "I return it, relieved to get a brief glimpse of his warmth."
-    "Se lo devuelvo, aliviada de notar su calor un momento."
+    "Se lo devuelvo. Qué bien sienta notar su calor, aunque sea un momento."
 
 # game/game_script_b3.rpy:1819
 translate spanish test_16096cdb:
@@ -1112,7 +1112,7 @@ translate spanish test_3d1e5297:
 translate spanish test_a31af448:
 
     # n "Sorry to get a little grim here, but..."
-    n "Perdona que me ponga sombría, pero..."
+    n "Perdona que saque un tema serio, pero..."
 
 # game/game_script_b3.rpy:1853
 translate spanish test_712b7723:
@@ -1136,13 +1136,13 @@ translate spanish test_36229eb8:
 translate spanish test_8c6bccb2:
 
     # mc "I’m not the one you should be worrying about, Natsuki."
-    mc "Por quien no deberías preocuparte es por mí, Natsuki."
+    mc "No te preocupes por mí, Natsuki."
 
 # game/game_script_b3.rpy:1861
 translate spanish test_fc0a2dd7:
 
     # mc "I’m doing, well...{w}well enough."
-    mc "Bueno, estoy...{w} lo bastante bien."
+    mc "Bueno, estoy...{w} más o menos bien."
 
 # game/game_script_b3.rpy:1863
 translate spanish test_8410e125:
@@ -1154,7 +1154,7 @@ translate spanish test_8410e125:
 translate spanish test_8a4fcc67:
 
     # "I don’t believe for a second that he’s 'well enough'."
-    "No me creo ni un segundo lo de 'lo bastante bien'."
+    "No me creo ni un segundo lo de 'más o menos bien'."
 
 # game/game_script_b3.rpy:1869
 translate spanish test_ae9a5265:
@@ -1166,7 +1166,7 @@ translate spanish test_ae9a5265:
 translate spanish test_882a1eb0:
 
     # mc "It’s like a worry triangle."
-    mc "Nos preocupamos en triángulo."
+    mc "Es como un triángulo de preocupaciones."
 
 # game/game_script_b3.rpy:1873
 translate spanish test_0e04ccde:
@@ -1280,7 +1280,7 @@ translate spanish test_e9721ff3:
 translate spanish test_3f2e2dd9:
 
     # n "You’re a persistent one, you know that?"
-    n "Qué insistente eres, ¿lo sabes?"
+    n "Eres un pesado, ¿lo sabes?"
 
 # game/game_script_b3.rpy:1914
 translate spanish test_e97a53f2:
@@ -1430,7 +1430,7 @@ translate spanish test_60cfaf6a:
 translate spanish test_da4916de:
 
     # "A part of me wishes we could stay just like this, forever."
-    "Una parte de mí querría quedarnos así para siempre."
+    "Una parte de mí querría que nos quedásemos así para siempre."
 
 # game/game_script_b3.rpy:1956
 translate spanish test_ee529641:
@@ -1520,7 +1520,7 @@ translate spanish test_fbb08908:
 translate spanish test_52a546bf:
 
     # "Sneaking into my room, I wheel my suitcase to the centre of the room and begin lamenting my idiotic choice."
-    "Entro en mi habitación, llevo la maleta al centro y empiezo a lamentar la idiotez que he hecho."
+    "Entro en mi habitación y llevo la maleta al centro. Menuda idiotez he hecho."
 
 # game/game_script_b3.rpy:2001
 translate spanish test_d2182f28:
@@ -1652,7 +1652,7 @@ translate spanish test_2476e998:
 translate spanish test_d9713283:
 
     # "Get my shit out of here without waking him up."
-    "Sacar mis cosas de aquí sin despertarlo."
+    "Sacar toda mi mierda de aquí sin despertarlo."
 
 # game/game_script_b3.rpy:2024
 translate spanish test_64ab9749:
@@ -1838,7 +1838,7 @@ translate spanish test_68746b4c:
 translate spanish test_b4c6079c:
 
     # "Passing the suitcase, I sneak downstairs."
-    "Paso junto a la maleta y bajo las escaleras a hurtadillas."
+    "Paso junto a la maleta y bajo las escaleras sin hacer ruido."
 
 # game/game_script_b3.rpy:2074
 translate spanish test_ce5b428b:

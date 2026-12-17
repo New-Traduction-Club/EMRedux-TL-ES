@@ -136,7 +136,7 @@ translate spanish game_script_b1_6ef5f53e:
 translate spanish game_script_b1_25b82461:
 
     # y "I-I'm so sorry! That was so---{w=0.5}{nw}"
-    y "¡L-Lo siento muchísimo! Eso ha sido tan...{w=0.5}{nw}"
+    y "¡L-Lo siento muchísimo! He sido muy...{w=0.5}{nw}"
 
 # game/game_script_b1.rpy:78
 translate spanish game_script_b1_6ef248da:
@@ -184,7 +184,7 @@ translate spanish game_script_b1_ea448530:
 translate spanish game_script_b1_ce06460e:
 
     # s ldown b1a "The low-key response, I mean."
-    s ldown b1a "A que te lo hayas tomado con calma, quiero decir."
+    s ldown b1a "Me refiero a que te lo hayas tomado con calma."
 
 # game/game_script_b1.rpy:87
 translate spanish game_script_b1_dda77f3c:
@@ -418,7 +418,7 @@ translate spanish game_script_b1_25f26857:
 translate spanish game_script_b1_90a3a442:
 
     # y "I meant...{w}can you keep a secret between us?"
-    y "Quería decir...{w} ¿puedes guardar un secreto entre nosotras?"
+    y "Quería decir...{w} ¿puedes guardar un secreto? Que quede entre nosotras."
 
 # game/game_script_b1.rpy:145
 translate spanish game_script_b1_4ad16fea:
@@ -598,7 +598,7 @@ translate spanish game_script_b1_3e9dba16:
 translate spanish game_script_b1_9659f65a:
 
     # y "I...didn't mean to make this all about myself."
-    y "No... quería convertir esto en algo sobre mí."
+    y "No... pretendía hablar solo de mí."
 
 # game/game_script_b1.rpy:193
 translate spanish game_script_b1_c70f8758:
@@ -640,7 +640,7 @@ translate spanish game_script_b1_f01f2090:
 translate spanish game_script_b1_aae8f903:
 
     # y "A-and it's something to look forward to."
-    y "Y-Y es algo que merece la pena esperar."
+    y "Y-Y es algo que esperar con ilusión."
 
 # game/game_script_b1.rpy:202
 translate spanish game_script_b1_cfd97422:
@@ -760,7 +760,7 @@ translate spanish game_script_b1_afaf284f:
 translate spanish game_script_b1_8356d72b:
 
     # s e1a "Lying isn't what I need right now anyway."
-    s e1a "De todas formas, mentirme no es lo que necesito ahora."
+    s e1a "De todas formas, ahora no necesito que me mientan."
 
 # game/game_script_b1.rpy:231
 translate spanish game_script_b1_d8890028:
@@ -772,7 +772,7 @@ translate spanish game_script_b1_d8890028:
 translate spanish game_script_b1_206f6b6f:
 
     # s b2b "I'm glad somebody else, just...{i}gets it{/i}."
-    s b2b "Me alegra que alguien más... lo entienda, sin más."
+    s b2b "Me alegra que haya alguien más que... lo entienda de verdad."
 
 # game/game_script_b1.rpy:233
 translate spanish game_script_b1_b7eb84ee:
@@ -934,7 +934,7 @@ translate spanish game_script_b1_a2a3d0a9:
 translate spanish game_script_b1_eb88ea7f:
 
     # y "They always can. Whether by our own forces, or those outside us."
-    y "Siempre pueden. Ya sea por nosotras mismas o por cosas ajenas a nosotras."
+    y "Siempre pueden. Por nosotras mismas o por cosas que no dependen de nosotras."
 
 # game/game_script_b1.rpy:281
 translate spanish game_script_b1_ac5f8018:
@@ -946,13 +946,13 @@ translate spanish game_script_b1_ac5f8018:
 translate spanish game_script_b1_a7a5fd1b:
 
     # s e1b mb "That's...{w=0.5}{nw}"
-    s e1b mb "Eso es... {w=0.5}{nw}"
+    s e1b mb "Es... {w=0.5}{nw}"
 
 # game/game_script_b1.rpy:289
 translate spanish game_script_b1_3a44b869:
 
     # extend "a nice thought."
-    extend "un pensamiento bonito."
+    extend "una idea bonita."
 
 # game/game_script_b1.rpy:290
 translate spanish game_script_b1_0c800105:
@@ -1078,7 +1078,7 @@ translate spanish game_script_b1_42d07f6f:
 translate spanish game_script_b1_88d2e66b:
 
     # s "I still appreciate that letter you sent me, though!"
-    s "¡Aunque te sigo agradeciendo mucho aquella carta!"
+    s "¡Aunque sigo muy agradecida por aquella carta!"
 
 # game/game_script_b1.rpy:323
 translate spanish game_script_b1_b34ab636:
@@ -1132,7 +1132,7 @@ translate spanish game_script_b1_1bead66b:
 translate spanish game_script_b1_c9c4f21c:
 
     # y "I am but a message away."
-    y "Estoy a un mensaje."
+    y "Estoy a un mensaje de distancia."
 
 # game/game_script_b1.rpy:337
 translate spanish game_script_b1_3f589165:
@@ -1546,7 +1546,7 @@ translate spanish game_script_b1_5183e31e:
 translate spanish game_script_b1_b0a32cf9:
 
     # "Her voice is loud and demanding, startling me enough to snap me out of my thoughts."
-    "Habla alto, con exigencia, y me saca de golpe de mis pensamientos."
+    "Su voz suena alta y exigente, y me saca de golpe de mis pensamientos."
 
 # game/game_script_b1.rpy:491
 translate spanish game_script_b1_5706c86b:
@@ -1588,7 +1588,7 @@ translate spanish game_script_b1_eb619674:
 translate spanish game_script_b1_eb7bd89f:
 
     # s "Actually, Monika..."
-    s "En realidad, Monika..."
+    s "Es que, Monika..."
 
 # game/game_script_b1.rpy:510
 translate spanish game_script_b1_37fa50eb:
@@ -1930,7 +1930,7 @@ translate spanish game_script_b1_f67a7f2e:
 translate spanish game_script_b1_17272704:
 
     # n "I dunno...I might?"
-    n "No sé... ¿quizá?"
+    n "No sé... puede que sí."
 
 # game/game_script_b1.rpy:659
 translate spanish game_script_b1_888cd13b:

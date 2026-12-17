@@ -14,7 +14,7 @@ translate spanish game_script_b3_72abc83e:
 translate spanish game_script_b3_b74abfc1:
 
     # n "I’m sure it’s a given, but that means no school."
-    n "Ya lo darás por hecho, pero nada de insti."
+    n "Supongo que ya lo das por hecho, pero nada de insti."
 
 # game/game_script_b3.rpy:718
 translate spanish game_script_b3_4fcfce16:
@@ -32,7 +32,7 @@ translate spanish game_script_b3_38b5e631:
 translate spanish game_script_b3_d248b700:
 
     # mc "Just, we have to try and keep up with our work."
-    mc "Eso sí, tenemos que intentar seguir el ritmo con las tareas."
+    mc "Eso sí, tenemos que intentar seguir al día con las tareas."
 
 # game/game_script_b3.rpy:725
 translate spanish game_script_b3_f4d59694:
@@ -56,7 +56,7 @@ translate spanish game_script_b3_65b5a808:
 translate spanish game_script_b3_215d726a:
 
     # n "I think the 'fun' factor depends on the subject, but..."
-    n "Lo de 'divertido' dependerá de la asignatura, pero..."
+    n "Lo de pasarlo bien dependerá de la asignatura, pero..."
 
 # game/game_script_b3.rpy:733
 translate spanish game_script_b3_be243d32:
@@ -92,7 +92,7 @@ translate spanish game_script_b3_360b159e:
 translate spanish game_script_b3_27170ca6:
 
     # n "Well, it’s out there now."
-    n "Bueno, ya lo sabes."
+    n "Bueno, ya está dicho."
 
 # game/game_script_b3.rpy:763
 translate spanish game_script_b3_86e9792c:
@@ -116,7 +116,7 @@ translate spanish game_script_b3_c3080787:
 translate spanish game_script_b3_0073d23c:
 
     # n "You look pretty desperate for it."
-    n "Se te nota a la legua."
+    n "Se te nota que lo necesitas."
 
 # game/game_script_b3.rpy:770
 translate spanish game_script_b3_71932040:
@@ -356,7 +356,7 @@ translate spanish test_6f07ff94:
 translate spanish test_d4068dbc:
 
     # "The gentle pitter-patter on the window acts as an alarm."
-    "El repiqueteo suave de la lluvia en la ventana me despierta."
+    "La lluvia golpeando la ventana me despierta."
 
 # game/game_script_b3.rpy:861
 translate spanish test_6daa2b8f:
@@ -410,7 +410,7 @@ translate spanish test_77236784:
 translate spanish test_a24c348a:
 
     # "Sure enough, a figure starts making their way along the porch, coming to a stop outside the door."
-    "Efectivamente, veo una figura acercarse por el porche y detenerse frente a la puerta."
+    "Y ahí viene alguien por el porche. Se para frente a la puerta."
 
 # game/game_script_b3.rpy:894
 translate spanish test_e6e06ddd:
@@ -608,7 +608,7 @@ translate spanish test_6542fba8:
 translate spanish test_661c2339:
 
     # "Her gulping confirms what I already knew."
-    "Que trague saliva me confirma lo que ya sabía."
+    "Traga saliva. Ya lo sabía."
 
 # game/game_script_b3.rpy:975
 translate spanish test_f516f5ea:
@@ -656,7 +656,7 @@ translate spanish test_5b1b4328:
 translate spanish test_44a2cc94:
 
     # s "I was {i}this{/i} close to calling an ambulance, but he begged me not to."
-    s "Estuve a esto de llamar a una ambulancia, pero me suplicó que no lo hiciera."
+    s "Estuve a nada de llamar a una ambulancia, pero me suplicó que no lo hiciera."
 
 # game/game_script_b3.rpy:990
 translate spanish test_29d9bbdb:
@@ -698,7 +698,7 @@ translate spanish test_fdb1d59b:
 translate spanish test_3fcdbf46:
 
     # n "He must’ve woken up about, 5-ish in the morning?"
-    n "Se despertó sobre las cinco de la mañana..."
+    n "Se habrá despertado como a las cinco de la mañana."
 
 # game/game_script_b3.rpy:1005
 translate spanish test_ae0cdb10:
@@ -716,7 +716,7 @@ translate spanish test_687ef165:
 translate spanish test_b4023f5a:
 
     # n "Clearly scared the shit out of him."
-    n "Se llevó un susto de muerte."
+    n "Lo dejó cagado de miedo."
 
 # game/game_script_b3.rpy:1010
 translate spanish test_31f8e2be:
@@ -758,7 +758,7 @@ translate spanish test_2437bdf9:
 translate spanish test_d6675625:
 
     # n "I agree."
-    n "Estoy de acuerdo."
+    n "Lo sé."
 
 # game/game_script_b3.rpy:1024
 translate spanish test_4afffed4:
@@ -788,7 +788,7 @@ translate spanish test_33d36d5f:
 translate spanish test_42da8190:
 
     # s "'When I’m gone', you said."
-    s "Has dicho 'cuando ya no esté'."
+    s "Has dicho 'cuando me vaya'."
 
 # game/game_script_b3.rpy:1034
 translate spanish test_5e20a7ad:
@@ -1358,13 +1358,13 @@ translate spanish test_fd7112fd:
 translate spanish test_3d1ae53b:
 
     # n "I never thought Dad would think of {i}here{/i} when [player] brought the plan up."
-    n "Nunca pensé que papá pudiera venir aquí cuando [player] propuso el plan."
+    n "Nunca se me ocurrió que papá pudiera pensar en este sitio cuando [player] propuso el plan."
 
 # game/game_script_b3.rpy:1222
 translate spanish test_92b8ae03:
 
     # n "I guess it was because...I was scared that it’d put him off letting me stay here."
-    n "Supongo que fue porque... me daba miedo que ya no quisiera que me quedara aquí."
+    n "Supongo que fue porque... me daba miedo que [player] ya no quisiera que me quedara aquí."
 
 # game/game_script_b3.rpy:1224
 translate spanish test_a03bcad5:
@@ -1514,7 +1514,7 @@ translate spanish test_348e5f46:
 translate spanish test_6cda0489:
 
     # "Sayori takes a second to get her thoughts together, slowly standing up."
-    "Sayori se queda un momento pensando y se levanta despacio."
+    "Sayori se queda un momento pensando y se endereza despacio."
 
 # game/game_script_b3.rpy:1264
 translate spanish test_d9d51158:
@@ -1778,7 +1778,7 @@ translate spanish test_72dcabd5:
 translate spanish test_6be817f2:
 
     # s "And {i}I'll{/i} be the one picking up the pieces."
-    s "Y seré yo la que recoja los pedazos."
+    s "Y me tocará a mí recoger los pedazos."
 
 # game/game_script_b3.rpy:1351
 translate spanish test_15e2de9f:
@@ -1910,7 +1910,7 @@ translate spanish test_b6e978f8:
 translate spanish test_dfe283df:
 
     # s "They’re like, the budget option, right?"
-    s "Son la opción barata, ¿no?"
+    s "Es la opción barata, ¿no?"
 
 # game/game_script_b3.rpy:1406
 translate spanish test_e3f1f7ff:

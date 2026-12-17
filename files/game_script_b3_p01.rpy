@@ -82,7 +82,7 @@ translate spanish game_script_b3_519ba191:
 translate spanish game_script_b3_87fed991:
 
     # n "It’s only me, okay? Just breathe."
-    n "Soy yo, ¿vale? Respira."
+    n "Solo estoy yo, ¿vale? Respira."
 
 # game/game_script_b3.rpy:68
 translate spanish game_script_b3_2f02b169:
@@ -130,13 +130,13 @@ translate spanish game_script_b3_17029d59:
 translate spanish game_script_b3_08e165dd:
 
     # n "You’re doing great."
-    n "Lo estás haciendo muy bien."
+    n "Eso es, muy bien."
 
 # game/game_script_b3.rpy:84
 translate spanish game_script_b3_0adbf6b2:
 
     # "As I regain my own senses, I can’t help but wonder what caused it."
-    "Al recuperar yo también la compostura, no puedo evitar preguntarme qué lo ha provocado."
+    "En cuanto me calmo un poco yo también, me pregunto qué lo ha provocado."
 
 # game/game_script_b3.rpy:85
 translate spanish game_script_b3_15d8161d:
@@ -364,7 +364,7 @@ translate spanish game_script_b3_0d7ed2cb:
 translate spanish game_script_b3_16b09f13:
 
     # n "You think maybe {i}now{/i} is the time to tell me what’s got you so..."
-    n "¿Crees que ahora sí es el momento de decirme qué te pasa para estar...?"
+    n "¿Y ahora sí me vas a decir qué te pasa para estar...?"
 
 # game/game_script_b3.rpy:157
 translate spanish game_script_b3_a9c65573:
@@ -376,7 +376,7 @@ translate spanish game_script_b3_a9c65573:
 translate spanish game_script_b3_6f193734:
 
     # "I hazard a mention of the unmentionable."
-    "Me atrevo a mencionar lo innombrable."
+    "Toca mencionar a papá."
 
 # game/game_script_b3.rpy:162
 translate spanish game_script_b3_76da9f41:
@@ -418,7 +418,7 @@ translate spanish game_script_b3_2485f494:
 translate spanish game_script_b3_6d9e6858:
 
     # "He stands there in silence, clearly trying to put his words together."
-    "Se queda ahí en silencio, intentando claramente ordenar lo que va a decir."
+    "Se queda ahí callado, buscando cómo decirlo."
 
 # game/game_script_b3.rpy:178
 translate spanish game_script_b3_6462af0f:
@@ -616,7 +616,7 @@ translate spanish game_script_b3_c399c041:
 translate spanish game_script_b3_2b30f0e4:
 
     # n "H-he didn’t see you, did he?!"
-    n "¡¿N-No os ha visto, verdad?!"
+    n "¡¿N-No os vio, verdad?!"
 
 # game/game_script_b3.rpy:242
 translate spanish game_script_b3_7dcaabfd:
@@ -766,7 +766,7 @@ translate spanish game_script_b3_b5fd6784:
 translate spanish game_script_b3_c133e7b3:
 
     # mc "I-I was working on it!"
-    mc "¡E-Estaba intentándolo!"
+    mc "¡E-Estaba buscando el momento!"
 
 # game/game_script_b3.rpy:296
 translate spanish game_script_b3_9938916a:
@@ -862,7 +862,7 @@ translate spanish game_script_b3_0c60958b:
 translate spanish game_script_b3_982f4a5e:
 
     # n "[player], if I stay, you’ll be in as much danger as I am!"
-    n "¡[player], si me quedo, correrás tanto peligro como yo!"
+    n "¡[player], si me quedo, estarás en tanto peligro como yo!"
 
 # game/game_script_b3.rpy:333
 translate spanish game_script_b3_81ba91d9:
@@ -1018,7 +1018,7 @@ translate spanish game_script_b3_104cbb02:
 translate spanish game_script_b3_32846262:
 
     # "Surely by now, [player] would know better than to float that idea."
-    "A estas alturas, [player] ya debería saber que ni se le ocurra plantear eso."
+    "A estas alturas, a [player] ya ni debería ocurrírsele plantear eso."
 
 # game/game_script_b3.rpy:391
 translate spanish game_script_b3_08ee29f7:
@@ -1144,7 +1144,7 @@ translate spanish game_script_b3_e355a6f5:
 translate spanish game_script_b3_1926ee85:
 
     # n "You just need to listen to me for once!"
-    n "¡Solo tienes que hacerme caso por una vez!"
+    n "¡Por una vez, hazme caso!"
 
 # game/game_script_b3.rpy:433
 translate spanish game_script_b3_4e2c937f:
@@ -1276,7 +1276,7 @@ translate spanish game_script_b3_5f485c3f:
 translate spanish game_script_b3_5e5ec67e:
 
     # "Set aside the family feud."
-    "Olvídate de la disputa familiar."
+    "A la mierda la pelea familiar."
 
 # game/game_script_b3.rpy:478
 translate spanish game_script_b3_edfcc723:
@@ -1300,7 +1300,7 @@ translate spanish game_script_b3_a6184185:
 translate spanish game_script_b3_4e2afb2f:
 
     # "{i}...and the assholes lumped Mum and I in with him...{/i}"
-    "Y los muy cabrones nos metieron a mamá y a mí en el mismo saco que a él..."
+    "Y las muy cabronas nos metieron a mamá y a mí en el mismo saco que a él..."
 
 # game/game_script_b3.rpy:483
 translate spanish game_script_b3_f7c373d6:
@@ -1324,7 +1324,7 @@ translate spanish game_script_b3_e1f74af2:
 translate spanish game_script_b3_20a5ca42:
 
     # "Mum running would’ve had to have raised a few eyebrows."
-    "Que mamá se escapara tuvo que hacer que más de uno se preguntara cosas."
+    "Que mamá se escapara tuvo que levantar sospechas."
 
 # game/game_script_b3.rpy:490
 translate spanish game_script_b3_55a1401d:
@@ -1414,7 +1414,7 @@ translate spanish game_script_b3_81fb0c4e:
 translate spanish game_script_b3_51fa13ca:
 
     # "Book out a journey online, and..."
-    "Comprar billetes por internet y..."
+    "Comprar el billete por internet y..."
 
 # game/game_script_b3.rpy:519
 translate spanish game_script_b3_fe1fddff:
@@ -1576,7 +1576,7 @@ translate spanish game_script_b3_357d2577:
 translate spanish game_script_b3_7c4b4e92:
 
     # "The problems this plan has brought about outweighs the good by far, but..."
-    "Lo malo de este plan supera con creces lo bueno, pero..."
+    "Este plan ha traído más mierda que cosas buenas, pero..."
 
 # game/game_script_b3.rpy:569
 translate spanish game_script_b3_724882d8:
@@ -1738,7 +1738,7 @@ translate spanish game_script_b3_5f7a2d89:
 translate spanish game_script_b3_4f966f07:
 
     # n "If anything, we dragged each other into this, so don't try to put all the blame on yourself."
-    n "Si acaso, nos hemos arrastrado el uno al otro a esto, así que no intentes cargar con toda la culpa."
+    n "Si acaso, nos hemos metido el uno al otro en esto, así que no intentes cargar con toda la culpa."
 
 # game/game_script_b3.rpy:620
 translate spanish game_script_b3_940107bb:
@@ -1786,7 +1786,7 @@ translate spanish game_script_b3_0c68155b:
 translate spanish game_script_b3_900a24e2:
 
     # n "And, it goes both ways."
-    n "Y eso va por los dos."
+    n "Y yo haré lo mismo."
 
 # game/game_script_b3.rpy:635
 translate spanish game_script_b3_6ca8101c:
@@ -1984,7 +1984,7 @@ translate spanish game_script_b3_263c7987:
 translate spanish game_script_b3_fc39726b:
 
     # mc "So we just have to keep our heads down until November."
-    mc "Así que solo tenemos que no llamar la atención hasta noviembre."
+    mc "Así que solo tenemos que pasar desapercibidos hasta noviembre."
 
 # game/game_script_b3.rpy:706
 translate spanish game_script_b3_d2d00c36:
@@ -1996,4 +1996,4 @@ translate spanish game_script_b3_d2d00c36:
 translate spanish game_script_b3_93fffb3b:
 
     # mc "{i}Then{/i} there’d be no chance the cops would send you back like they did before."
-    mc "Entonces no habrá ninguna posibilidad de que la policía te mande de vuelta como la otra vez."
+    mc "Entonces la policía no podrá mandarte de vuelta como la otra vez."

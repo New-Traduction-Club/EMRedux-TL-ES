@@ -116,7 +116,7 @@ translate spanish temp_label_06398373:
 translate spanish temp_label_cf6351d3:
 
     # n b1c e1d mg "Hey, at least it’s something to do."
-    n b1c e1d mg "Al menos es algo que hacer."
+    n b1c e1d mg "Oye, al menos tenemos algo que hacer."
 
 # game/game_script_act3.rpy:4215
 translate spanish temp_label_89c44085:
@@ -134,7 +134,7 @@ translate spanish temp_label_a0241f40:
 translate spanish temp_label_3cd31024:
 
     # n b1b mb "You suffered through my ’garbage’ film taste without any trauma, so I’m sure you can suffer through hers."
-    n b1b mb "Sobreviviste a mi gusto 'basura' en películas, así que sobrevivirás al suyo."
+    n b1b mb "Sobreviviste a mis películas 'basura', así que sobrevivirás a las suyas."
 
 # game/game_script_act3.rpy:4220
 translate spanish temp_label_cc59fdae:
@@ -488,7 +488,7 @@ translate spanish temp_label_a89ed211:
 translate spanish temp_label_b933016f:
 
     # m b2c mb "I am here if you need me...but I trust that you know to manage yourself more than I do."
-    m b2c mb "Estoy aquí si me necesitas, pero confío en que sabes llevarlo mejor que yo."
+    m b2c mb "Estoy aquí si me necesitas, pero confío en que sabes cuidarte mejor de lo que yo podría cuidarte."
 
 # game/game_script_act3.rpy:4421
 translate spanish temp_label_0993b79e:
@@ -656,7 +656,7 @@ translate spanish temp_label_f911c0e8:
 translate spanish temp_label_a5b003d8:
 
     # m "So...more drinks, guys?"
-    m "¿Más bebidas?"
+    m "¿Queréis más de beber?"
 
 # game/game_script_act3.rpy:4493
 translate spanish temp_label_126bf651:
@@ -932,7 +932,7 @@ translate spanish temp_label_1173f4ab:
 translate spanish temp_label_be28d1cf:
 
     # s lup b1e mi "She’s still got a stick up h-..."
-    s lup b1e mi "Todavía lleva un palo metido en el..."
+    s lup b1e mi "Todavía tiene un palo metido en el..."
 
 # game/game_script_act3.rpy:4592
 translate spanish temp_label_ceeea9ce:
@@ -980,7 +980,7 @@ translate spanish temp_label_1b2c5d53:
 translate spanish temp_label_7f077fcc:
 
     # mc "What, things that bad?"
-    mc "¿Tan mal está?"
+    mc "¿Tan mal está la cosa?"
 
 # game/game_script_act3.rpy:4602
 translate spanish temp_label_19ce1b0e:
@@ -1118,7 +1118,7 @@ translate spanish temp_label_70e71a32:
 translate spanish temp_label_537277e0:
 
     # m mg "I really enjoyed having her here."
-    m mg "Me ha gustado mucho que viniera."
+    m mg "Me ha gustado mucho tenerla aquí."
 
 # game/game_script_act3.rpy:4647
 translate spanish temp_label_c856e407:
@@ -1142,7 +1142,7 @@ translate spanish temp_label_8029891a:
 translate spanish temp_label_71518ff4:
 
     # n ldown mi e1b "Know what that sounds like?"
-    n ldown mi e1b "¿Sabes qué parece eso?"
+    n ldown mi e1b "¿Sabes a qué suena eso?"
 
 # game/game_script_act3.rpy:4652
 translate spanish temp_label_7b5e06ed:
@@ -1166,7 +1166,7 @@ translate spanish temp_label_3aa42c3b:
 translate spanish temp_label_32e75dbd:
 
     # n e1b b1e mi "Monika, you keep pushing her away with your 'sad puppy' attitude, and one day she won’t be so polite."
-    n e1b b1e mi "Sigues apartando a Sayori tratándola como a un perrito triste, y un día dejará de ser tan educada."
+    n e1b b1e mi "Monika, sigues apartando a Sayori con tu actitud de perrito triste, y un día dejará de ser tan educada."
 
 # game/game_script_act3.rpy:4657
 translate spanish temp_label_cbab3ec2:
@@ -1226,7 +1226,7 @@ translate spanish temp_label_0f5439ba:
 translate spanish temp_label_9c89c8c2:
 
     # mc "My phone was in my pocket, and I doubt I’d be able to make a call through my jeans."
-    mc "Mi móvil estaba en mi bolsillo; no creo que pueda llamar a través de los vaqueros."
+    mc "Mi móvil estaba en mi bolsillo; no creo que yo pudiera llamar a nadie a través de los vaqueros."
 
 # game/game_script_act3.rpy:4678
 translate spanish temp_label_b64b8d3f:
@@ -1544,7 +1544,7 @@ translate spanish temp_label_2bb97754:
 translate spanish temp_label_f83003e9:
 
     # s_phone "I’m h-hiding at home, but--{i}oh no{/i}--the door, it’s been like, kicked in."
-    s_phone "Estoy e-escondida en casa, pero... ¡ay, no! La puerta está como derribada a patadas."
+    s_phone "Estoy e-escondida en casa, pero... ¡ay, no! Parece que han echado la puerta abajo a patadas."
 
 # game/game_script_act3.rpy:4792
 translate spanish temp_label_3df95dab:
@@ -1622,7 +1622,7 @@ translate spanish temp_label_1480f11b:
 translate spanish temp_label_056e1cbb:
 
     # mc_phone "I’ll meet you there."
-    mc_phone "Te veo allí."
+    mc_phone "Nos vemos allí."
 
 # game/game_script_act3.rpy:4806
 translate spanish temp_label_07934a58_1:
@@ -1760,7 +1760,7 @@ translate spanish temp_label_acacf4b2:
 translate spanish temp_label_84cd3e76:
 
     # "Gashes in the couch."
-    "Rajas en el sillón."
+    "Rajas en el sofá."
 
 # game/game_script_act3.rpy:4916
 translate spanish temp_label_2189da43:

@@ -170,11 +170,11 @@
 
     # renpy/common/00action_file.rpy:613
     old "File page auto"
-    new "Página automática"
+    new "Página de guardados automáticos"
 
     # renpy/common/00action_file.rpy:615
     old "File page quick"
-    new "Página rápida"
+    new "Página de guardados rápidos"
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
@@ -334,7 +334,7 @@
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
-    new "¿Estás seguro?"
+    new "¿Seguro?"
 
     # renpy/common/00gui.rpy:449
     old "Are you sure you want to delete this save?"
@@ -366,7 +366,7 @@
 
     # renpy/common/00gui.rpy:456
     old "Are you sure you want to begin skipping?"
-    new "¿Seguro que quieres empezar a saltar?"
+    new "¿Seguro que quieres empezar a saltar texto?"
 
     # renpy/common/00gui.rpy:457
     old "Are you sure you want to skip to the next choice?"

@@ -140,7 +140,7 @@ translate spanish temp_label_c2c5b19f:
 translate spanish temp_label_383e3f81:
 
     # "Then a torrent."
-    "Luego, un torrente."
+    "Luego ya no puedo parar."
 
 # game/game_script_act3.rpy:5870
 translate spanish temp_label_d243ef77:
@@ -152,7 +152,7 @@ translate spanish temp_label_d243ef77:
 translate spanish temp_label_f914ee34:
 
     # "The tears drip down onto the carpet as I sob into my sleeve, my only comfort."
-    "Las lágrimas caen sobre la alfombra mientras sollozo contra la manga, mi único consuelo."
+    "Las lágrimas caen en la alfombra mientras sollozo contra la manga."
 
 # game/game_script_act3.rpy:5872
 translate spanish temp_label_686d38c6:
@@ -404,7 +404,7 @@ translate spanish temp_label_241d1a1b:
 translate spanish temp_label_b6e35017:
 
     # "The humid mist of steam and washed-out gasoline wicks to my skin like oil."
-    "El vapor, cargado de gasolina, se me pega a la piel como si fuera aceite."
+    "El vapor huele a gasolina y se me pega a la piel."
 
 # game/game_script_act3.rpy:6012
 translate spanish temp_label_22ac16cb:
@@ -476,7 +476,7 @@ translate spanish temp_label_c06dcd96:
 translate spanish temp_label_ebea6c5d:
 
     # "The drain water is tinted with amber and black."
-    "El agua que se va por el desagüe sale ámbar y negra."
+    "El agua del desagüe sale negra y amarillenta."
 
 # game/game_script_act3.rpy:6024
 translate spanish temp_label_b25e19d2:
@@ -530,7 +530,7 @@ translate spanish temp_label_16b8cb94:
 translate spanish temp_label_30ad59e4:
 
     # "Empiezo a ponerme nervioso."
-    "Empiezo a sentirme inquieto."
+    "Empiezo a ponerme nervioso."
 
 # game/game_script_act3.rpy:6036
 translate spanish temp_label_e8f41437:
@@ -548,7 +548,7 @@ translate spanish temp_label_9850f53c_1:
 translate spanish temp_label_95da0f3f:
 
     # "Bajo las escaleras deprisa."
-    "Bajo las escaleras a paso rápido."
+    "Bajo las escaleras deprisa."
 
 # game/game_script_act3.rpy:6041
 translate spanish temp_label_694e8a16:
@@ -704,7 +704,7 @@ translate spanish temp_label_ee998347:
 translate spanish temp_label_6777fc0f:
 
     # "I tap the side of my mug rhythmically."
-    "Doy golpecitos rítmicos en el lateral de la taza."
+    "Doy golpecitos rítmicos en el lateral de mi taza."
 
 # game/game_script_act3.rpy:6095
 translate spanish temp_label_96e3b7e0:
@@ -980,7 +980,7 @@ translate spanish temp_label_1103a59f:
 translate spanish temp_label_98ec7d30:
 
     # mc_phone "It wasn’t supposed to be like this."
-    mc_phone "No era así como tenía que ser."
+    mc_phone "No tenía que ser así."
 
 # game/game_script_act3.rpy:6163
 translate spanish temp_label_9f5074bf:
@@ -1004,7 +1004,7 @@ translate spanish temp_label_20b17a1a:
 translate spanish temp_label_f74aac54:
 
     # mc_phone "Fight or flight, I guess."
-    mc_phone "Instinto de supervivencia, supongo."
+    mc_phone "Lucha o huida, supongo."
 
 # game/game_script_act3.rpy:6167
 translate spanish temp_label_093f1782:
@@ -1268,7 +1268,7 @@ translate spanish temp_label_cf78fff1:
 translate spanish temp_label_4be14327:
 
     # m_phone "When you blew up at me for asking about your well-being..."
-    m_phone "Cuando explotaste contra mí por preguntarte si estabas bien..."
+    m_phone "Cuando me gritaste por preguntarte si estabas bien..."
 
 # game/game_script_act3.rpy:6237
 translate spanish temp_label_63459a54:
@@ -1280,7 +1280,7 @@ translate spanish temp_label_63459a54:
 translate spanish temp_label_d25b4648:
 
     # phone "A strong pang of guilt strikes me."
-    phone "Me atraviesa una punzada de culpa."
+    phone "Me entra una culpa tremenda."
 
 # game/game_script_act3.rpy:6244
 translate spanish temp_label_f265b594:
@@ -1310,13 +1310,13 @@ translate spanish temp_label_d84a5356:
 translate spanish temp_label_cac307e1:
 
     # m_phone "I sound pathetic, making this all about me."
-    m_phone "Pareceré patética, hablando solo de mí."
+    m_phone "Suena patético que esté hablando solo de mí."
 
 # game/game_script_act3.rpy:6251
 translate spanish temp_label_34da5ba5:
 
     # m_phone "This is about you, and your health."
-    m_phone "Esto es por ti y por tu salud."
+    m_phone "Estamos hablando de ti y de tu salud."
 
 # game/game_script_act3.rpy:6252
 translate spanish temp_label_c3462a48:
@@ -1328,7 +1328,7 @@ translate spanish temp_label_c3462a48:
 translate spanish temp_label_cdde739d:
 
     # phone "I sit, letting her words wash over me like a wave."
-    phone "Me quedo sentado, dejando que sus palabras me arrollen como una ola."
+    phone "Me quedo sentado, con todo lo que ha dicho dándome vueltas en la cabeza."
 
 # game/game_script_act3.rpy:6255
 translate spanish temp_label_a9687359:
@@ -1550,7 +1550,7 @@ translate spanish temp_label_e0067c0f:
 translate spanish temp_label_0ed5ad75:
 
     # mc_phone "This is what I get, I suppose."
-    mc_phone "Esto es lo que me toca, supongo."
+    mc_phone "Me lo merezco, supongo."
 
 # game/game_script_act3.rpy:6306
 translate spanish temp_label_32606b0b:
@@ -1586,7 +1586,7 @@ translate spanish temp_label_41d4a717:
 translate spanish temp_label_cb38f7f9:
 
     # m_phone "And the battleground between her and Yuri was bad enough, frankly."
-    m_phone "Y, francamente, lo de ella y Yuri ya era una guerra constante."
+    m_phone "Y las peleas entre ella y Yuri ya eran bastante malas, la verdad."
 
 # game/game_script_act3.rpy:6316
 translate spanish temp_label_6f5942ab:
@@ -1874,13 +1874,13 @@ translate spanish temp_label_e8536dd7:
 translate spanish temp_label_3c28ea12:
 
     # n "Look, it’s not like I want to be back here,{w=0.6} and trust me,{w=0.5}{nw}{done} I don’t."
-    n "Mira, no es que me apetezca estar de vuelta aquí,{w=0.6} y créeme,{w=0.5}{nw}{done} no quiero."
+    n "Mira, no es que me apetezca volver aquí,{w=0.6} y créeme,{w=0.5}{nw}{done} no quiero."
 
 # game/game_script_act3.rpy:6397
 translate spanish temp_label_4ee4a6d7:
 
     # n "Look, it’s not like I want to be back here,{w=0.6} and trust me,{fast} I don’t."
-    n "Mira, no es que me apetezca estar de vuelta aquí,{w=0.6} y créeme,{fast} no quiero."
+    n "Mira, no es que me apetezca volver aquí,{w=0.6} y créeme,{fast} no quiero."
 
 # game/game_script_act3.rpy:6400
 translate spanish temp_label_b2e1e27e:
@@ -1916,7 +1916,7 @@ translate spanish temp_label_33f3fa6d:
 translate spanish temp_label_b60faba7:
 
     # n e1a b1d "Real skittish around me."
-    n e1a b1d "Está muy tensa conmigo."
+    n e1a b1d "Se pone muy nerviosa conmigo."
 
 # game/game_script_act3.rpy:6411
 translate spanish temp_label_ad1eaa57:

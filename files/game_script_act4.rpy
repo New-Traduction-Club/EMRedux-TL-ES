@@ -400,7 +400,7 @@ translate spanish game_script_act4_3edd61cc:
 translate spanish game_script_act4_a5cd417e:
 
     # "I sit on the bed to regain what composure I’ve lost."
-    "Me siento en la cama para recuperar un poco la compostura."
+    "Me siento en la cama a ver si me calmo un poco."
 
 # game/game_script_act4.rpy:126
 translate spanish game_script_act4_89d891b4:
@@ -580,7 +580,7 @@ translate spanish game_script_act4_0d07e906:
 translate spanish game_script_act4_4ca7639f:
 
     # "Back at the desk, I rip the drawer out with what little strength I have."
-    "Vuelvo al escritorio y arranco el cajón con las pocas fuerzas que me quedan."
+    "Vuelvo a la cómoda y arranco el cajón con las pocas fuerzas que me quedan."
 
 # game/game_script_act4.rpy:160
 translate spanish game_script_act4_8e6fcded:
@@ -736,7 +736,7 @@ translate spanish game_script_act4_669664cb:
 translate spanish game_script_act4_d199427a:
 
     # s "I thought I’d find you here."
-    s "Imaginaba que estarías aquí."
+    s "Me imaginaba que te encontraría aquí."
 
 # game/game_script_act4.rpy:212
 translate spanish game_script_act4_91905ede:
@@ -946,7 +946,7 @@ translate spanish game_script_act4_dc0ff26a:
 translate spanish game_script_act4_ed27cc34:
 
     # s "I know her 18th was...{w=0.6}{nw}"
-    s "Sé que su cumpleaños de los 18 fue...{w=0.6}{nw}"
+    s "Sé que el día que habría cumplido los 18 fue...{w=0.6}{nw}"
 
 # game/game_script_act4.rpy:288
 translate spanish game_script_act4_5cf51962:
@@ -970,7 +970,7 @@ translate spanish game_script_act4_69d777d6:
 translate spanish game_script_act4_7e4e7e09:
 
     # mc "And a visit to the hospital."
-    mc "Y eso, pasando por el hospital."
+    mc "Y eso que acabé en el hospital."
 
 # game/game_script_act4.rpy:296
 translate spanish game_script_act4_c316e2d3:
@@ -1072,7 +1072,7 @@ translate spanish game_script_act4_e4fa9b65:
 translate spanish game_script_act4_b3965c4a:
 
     # s "But I can't do that if you keep closing yourself off to me."
-    s "Pero no puedo si sigues cerrándote conmigo."
+    s "Pero no puedo si sigues sin abrirte conmigo."
 
 # game/game_script_act4.rpy:331
 translate spanish game_script_act4_b693a27e:
@@ -1126,7 +1126,7 @@ translate spanish game_script_act4_45f0f11a:
 translate spanish game_script_act4_94020ca8:
 
     # "She pauses, her pleading eyes red with barely-contained tears."
-    "Se detiene, con los ojos rojos, suplicantes, conteniendo apenas las lágrimas."
+    "Se detiene y me mira con los ojos rojos, a punto de llorar."
 
 # game/game_script_act4.rpy:349
 translate spanish game_script_act4_c1e595e1:
@@ -1204,7 +1204,7 @@ translate spanish game_script_act4_9fb8acfc:
 translate spanish game_script_act4_dcd5297b:
 
     # mc "But what happened? That...was entirely my fault."
-    mc "Pero lo que pasó... eso sí fue culpa mía, entera."
+    mc "Pero lo que pasó... eso sí fue culpa mía del todo."
 
 # game/game_script_act4.rpy:371
 translate spanish game_script_act4_8234ba47:
@@ -1240,7 +1240,7 @@ translate spanish game_script_act4_9fac4995:
 translate spanish game_script_act4_93904c16:
 
     # mc "My {i}house{/i} had been ransacked."
-    mc "Me habían saqueado la casa."
+    mc "Me habían destrozado la casa."
 
 # game/game_script_act4.rpy:379
 translate spanish game_script_act4_bba96811:
@@ -1264,7 +1264,7 @@ translate spanish game_script_act4_110283bc:
 translate spanish game_script_act4_7c9b7e22:
 
     # mc "When we first talked about it, she tried to tell me that just waiting until she could legally leave would’ve been the sensible option."
-    mc "Al principio ella intentó decirme que lo sensato era esperar a que pudiera irse legalmente."
+    mc "Al principio me dijo que lo sensato era esperar hasta que pudiera irse legalmente."
 
 # game/game_script_act4.rpy:389
 translate spanish game_script_act4_a253cd50:
@@ -1318,7 +1318,7 @@ translate spanish game_script_act4_22926545:
 translate spanish game_script_act4_2469f781:
 
     # mc "And yet, I can sit here and talk to you all day about how I know that now."
-    mc "Y aun así, puedo quedarme aquí hablando contigo todo el día de que ahora lo sé."
+    mc "Y aun así, puedo pasarme el día aquí diciéndote que ahora lo sé."
 
 # game/game_script_act4.rpy:403
 translate spanish game_script_act4_061517e6:
@@ -1384,7 +1384,7 @@ translate spanish game_script_act4_9bc701ea:
 translate spanish game_script_act4_e8619fd1:
 
     # mc "You don't do that to people who love you. I learned that the hard way."
-    mc "Eso no se le hace a quien te quiere. Lo aprendí de la peor manera."
+    mc "Eso no se le hace a quien te quiere. Lo aprendí por las malas."
 
 # game/game_script_act4.rpy:421
 translate spanish game_script_act4_05a45f2d:

@@ -1700,7 +1700,7 @@ translate spanish game_script_act3_96bb27bc:
 translate spanish game_script_act3_3d5606b1:
 
     # mc "How about we go straight to the people whose job is to lock up scumbags like him?!"
-    mc "¡¿Y la policía qué?! ¡Encerrar a tipos como él es su trabajo!"
+    mc "¡¿Y la policía qué?! ¡Encerrar a escoria como él es su trabajo!"
 
 # game/game_script_act3.rpy:2339
 translate spanish game_script_act3_7e373ab0:

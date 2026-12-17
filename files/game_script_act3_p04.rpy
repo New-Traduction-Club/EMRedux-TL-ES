@@ -1694,7 +1694,7 @@ translate spanish game_script_act3_4278d893:
 translate spanish game_script_act3_d0a21a63:
 
     # n e1b me "I don’t want to come off like an ungrateful asshole, because I know you were doing all you could to help..."
-    n e1b me "No quiero parecer una desagradecida, porque sé que hiciste todo lo que pudiste para ayudarme..."
+    n e1b me "No quiero parecer una gilipollas desagradecida, porque sé que hiciste todo lo que pudiste para ayudarme..."
 
 # game/game_script_act3.rpy:3103
 translate spanish game_script_act3_f5b9bd22:

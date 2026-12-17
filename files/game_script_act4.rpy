@@ -268,7 +268,7 @@ translate spanish game_script_act4_a20cefa7_1:
 translate spanish game_script_act4_bebf605d:
 
     # "{i}There's no one else here.{/i}"
-    "{i}No hay nadie más aquí.{/i}"
+    "No hay nadie más aquí."
 
 # game/game_script_act4.rpy:100
 translate spanish game_script_act4_26f1ea73:

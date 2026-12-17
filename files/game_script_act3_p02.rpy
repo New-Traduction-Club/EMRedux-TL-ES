@@ -92,7 +92,7 @@ translate spanish game_script_act3_930a848b:
 translate spanish game_script_act3_c74b3b38:
 
     # mc "I guess I just haven't really been paying attention."
-    mc "Creo que hoy es de esos días en los que estoy en Babia..."
+    mc "Creo que hoy es de esos días en los que estoy en babia..."
 
 # game/game_script_act3.rpy:855
 translate spanish game_script_act3_f0a6c401:

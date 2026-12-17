@@ -350,7 +350,7 @@ translate spanish game_script_b1_ec5f56eb:
 translate spanish game_script_b1_df0ad732:
 
     # mc "And Natsuki and I got really close too."
-    mc "Y con Natsuki también me he acercado mucho."
+    mc "Y a Natsuki también me he acercado mucho."
 
 # game/game_script_b1.rpy:1488
 translate spanish game_script_b1_c22b9563:
@@ -1094,7 +1094,7 @@ translate spanish game_script_b1_582e30c4:
 translate spanish game_script_b1_1452e8b0:
 
     # "Still, to find such a close friend at their most vulnerable and hurt..."
-    "Aun así, encontrar a una amiga tan cercana en su momento más vulnerable y herida..."
+    "Aun así, encontrar a una amiga tan cercana en su momento más vulnerable, herida..."
 
 # game/game_script_b1.rpy:1697
 translate spanish game_script_b1_28f5dd39:
@@ -1244,7 +1244,7 @@ translate spanish game_script_b1_3732afd1:
 translate spanish game_script_b1_443763d1:
 
     # "I can’t be like this right now. Not when a friend of mine is desperately in need."
-    "No puedo estar así ahora mismo. No cuando un amigo mío lo necesita desesperadamente."
+    "No puedo estar así ahora mismo. No cuando un amigo mío me necesita desesperadamente."
 
 # game/game_script_b1.rpy:1734
 translate spanish game_script_b1_669449b9:
@@ -1316,7 +1316,7 @@ translate spanish game_script_b1_a27f2886:
 translate spanish game_script_b1_c6212b66:
 
     # "I wanted to offer him a text or...something, anything of more substance than...{i}that!{/i}"
-    "Quería ofrecerle escribirle o... algo, lo que fuera, con más sustancia que eso."
+    "Quería ofrecerme a escribirle o... algo, lo que fuera, con más sustancia que eso."
 
 # game/game_script_b1.rpy:1756
 translate spanish game_script_b1_98a43bee:

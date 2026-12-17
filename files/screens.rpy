@@ -196,7 +196,7 @@ translate spanish strings:
 
     # game/screens.rpy:1303
     old "The dialogue history is empty."
-    new "El historial está vacío"
+    new "El historial está vacío."
 
     # game/screens.rpy:1531
     old "OK"

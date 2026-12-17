@@ -98,7 +98,7 @@ translate spanish game_script_b3_27170ca6:
 translate spanish game_script_b3_86e9792c:
 
     # "I opt to drown out my sorrows with some garbage TV, but [player]’s yawn puts me off."
-    "Decido ahogar mis penas con tele basura, pero el bostezo de [player] me quita las ganas."
+    "Decido ahogar mis penas con telebasura, pero el bostezo de [player] me quita las ganas."
 
 # game/game_script_b3.rpy:764
 translate spanish game_script_b3_75de4daa:
@@ -1184,7 +1184,7 @@ translate spanish test_f8920617:
 translate spanish test_751158f7:
 
     # n "...Not just [player]. {i}Anyone.{/i}"
-    n "Ni solo a [player]. A nadie."
+    n "No solo a [player]. A nadie."
 
 # game/game_script_b3.rpy:1163
 translate spanish test_7532afeb:
@@ -1928,7 +1928,7 @@ translate spanish test_f238e087:
 translate spanish test_58e27d9f:
 
     # extend "yeah, even further than you."
-    extend " incluso más lejos que tú."
+    extend " un sitio incluso más lejos que el tuyo."
 
 # game/game_script_b3.rpy:1412
 translate spanish test_ecc12dda:

@@ -1448,7 +1448,7 @@ translate spanish game_script_act2_6db48f89:
 translate spanish game_script_act2_8dafd228:
 
     # mc "Why didn’t you?"
-    mc "Y tú qué."
+    mc "¿Y tú qué?"
 
 # game/game_script_act2.rpy:6431
 translate spanish game_script_act2_f539d2f0:
@@ -1526,7 +1526,7 @@ translate spanish game_script_act2_54454ce4:
 translate spanish game_script_act2_103c5bec:
 
     # n "For putting us on the spot, for me lashing out at Monika, for the club probably disbanding--"
-    n "Por ponernos en el punto de mira, por atacar a Monika, por la posibilidad de que el club se sepa..."
+    n "Por ponernos en el punto de mira, por atacar a Monika, por la posibilidad de que el club se separe..."
 
 # game/game_script_act2.rpy:6458
 translate spanish game_script_act2_11455b53:
@@ -1808,7 +1808,7 @@ translate spanish game_script_act2_70520f35:
 translate spanish game_script_act2_6705ceca:
 
     # n "But now, sleeping with one eye open, waiting for Dad to show up any second?"
-    n "Y ahora qué, ¿tengo que dormir con un ojo abierto porque sé que mi padre vendrá de un momento a otro?"
+    n "¿Y ahora qué? ¿Tengo que dormir con un ojo abierto porque sé que mi padre vendrá de un momento a otro?"
 
 # game/game_script_act2.rpy:6563
 translate spanish game_script_act2_a6e31c74:
@@ -1940,7 +1940,7 @@ translate spanish game_script_act2_6e936bad:
 translate spanish game_script_act2_f6f310f0:
 
     # mc "No. You can’t, you ca--"
-    mc "No. Qué haces, no pu..."
+    mc "No. ¿Qué haces? No pu..."
 
 # game/game_script_act2.rpy:6617
 translate spanish game_script_act2_4602b5ad:

@@ -320,7 +320,7 @@ translate spanish test_ff796654:
 translate spanish test_e7cc692d:
 
     # s "He’d appreciate it more coming from you."
-    s "Le gustaría más si viene de ti."
+    s "Le gustaría más si viniera de ti."
 
 # game/game_script_b3.rpy:1558
 translate spanish test_a34ec52c:
@@ -1316,7 +1316,7 @@ translate spanish test_3b519c14:
 translate spanish test_48a6cfd6:
 
     # extend "switch it on and begin looking."
-    extend "lo enciendo y empiezo a buscar."
+    extend "la enciendo y empiezo a buscar."
 
 # game/game_script_b3.rpy:1930
 translate spanish test_99d6f755:

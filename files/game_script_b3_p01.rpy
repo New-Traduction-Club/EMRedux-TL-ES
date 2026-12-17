@@ -394,7 +394,7 @@ translate spanish game_script_b3_ed7834df:
 translate spanish game_script_b3_7595e5a2:
 
     # extend "worse."
-    extend " peor."
+    extend " es peor."
 
 # game/game_script_b3.rpy:169
 translate spanish game_script_b3_a3e312f5:

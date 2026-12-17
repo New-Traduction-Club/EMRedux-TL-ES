@@ -698,7 +698,7 @@ translate spanish temp_label_3925fbe8:
 translate spanish temp_label_169f4842:
 
     # "I lightly touch Natsuki’s hand, which {nw}"
-    "Toco ligeramente la mano de Natsuki, que {nw}"
+    "Toco ligeramente la mano de Natsuki, que ella {nw}"
 
 # game/game_script_act3.rpy:4506
 translate spanish temp_label_5f2de067:
@@ -734,7 +734,7 @@ translate spanish temp_label_67f6dd5b:
 translate spanish temp_label_dc382917:
 
     # m mg e1c b2a "I hope these are alright, guys."
-    m mg e1c b2a "Espero que os parezcan bien, chicos."
+    m mg e1c b2a "Espero que os parezca bien, chicos."
 
 # game/game_script_act3.rpy:4519
 translate spanish temp_label_8ee8b95d:
@@ -974,7 +974,7 @@ translate spanish temp_label_18aabe62:
 translate spanish temp_label_1b2c5d53:
 
     # s lup mh "[player], I think if I didn’t show up, she’d probably call the cops."
-    s lup mh "[player], creo que si no aparezco, probablemente llamaría a la policía."
+    s lup mh "[player], creo que si no aparezco, probablemente llamará a la policía."
 
 # game/game_script_act3.rpy:4601
 translate spanish temp_label_7f077fcc:

@@ -573,7 +573,7 @@ translate spanish game_script_act2_45d36c07:
 translate spanish game_script_act2_8f0be774:
 
     # "Old action figures with stiff joints, broken CDs, video game cartridges from before my time..."
-    "Figuritas de acción con extremidades rígidas, CD's rotos, cartuchos de juegos de antes de yo nacer..."
+    "Figuritas de acción con extremidades rígidas, CD rotos, cartuchos de juegos de antes de yo nacer..."
 
 # game/game_script_act2.rpy:814
 translate spanish game_script_act2_e687bcd8:

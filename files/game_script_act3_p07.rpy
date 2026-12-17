@@ -1268,7 +1268,7 @@ translate spanish temp_label_e47a0e88:
 translate spanish temp_label_6020da7f:
 
     # "Sayori must have come into the classroom while I was spacing out."
-    "Sayori debe de haber entrado en clase mientras estaba en Babia."
+    "Sayori debe de haber entrado en clase mientras estaba en babia."
 
 # game/game_script_act3.rpy:5526
 translate spanish temp_label_df96a6b9:

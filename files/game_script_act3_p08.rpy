@@ -926,7 +926,7 @@ translate spanish temp_label_f64a697a:
 translate spanish temp_label_4f7d6b83:
 
     # m_phone "This isn't a slight against you personally. I'm merely looking out for the well-being of my club."
-    m_phone "No es nada personal contra ti. Solo velo por el bienestar de mi club."
+    m_phone "No es nada personal contigo. Solo velo por el bienestar de mi club."
 
 # game/game_script_act3.rpy:6148
 translate spanish temp_label_e7b85ef9:

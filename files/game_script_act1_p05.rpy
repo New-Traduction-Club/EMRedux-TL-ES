@@ -620,7 +620,7 @@ translate spanish game_script_act1_7b0a03ee:
 translate spanish game_script_act1_53e00530:
 
     # "I sigh as she seems to drift back into another one of her daydreams, the both of us continuing our walk in silence."
-    "Suspiro al darme cuenta de que se ha vuelto a quedar en Babia, así que la caminata que me espera será silenciosa."
+    "Suspiro al darme cuenta de que se ha vuelto a quedar en babia, así que la caminata que me espera será silenciosa."
 
 # game/game_script_act1.rpy:3132
 translate spanish game_script_act1_73ee1973:
@@ -1370,7 +1370,7 @@ translate spanish game_script_act1_0d7b462f:
 translate spanish game_script_act1_e413f5f9:
 
     # "I guess I'm so used to Sayori, who never really finds a lull in the conversation, that Yuri's frequent silence and daydreaming feels really awkward."
-    "Supongo que estar acostumbrado a Sayori, que no se calla ni bajo agua, hace que me sienta incómodo cuando Yuri se queda callada o en Babia."
+    "Supongo que estar acostumbrado a Sayori, que no se calla ni bajo agua, hace que me sienta incómodo cuando Yuri se queda callada o en babia."
 
 # game/game_script_act1.rpy:3339
 translate spanish game_script_act1_609a0c20:

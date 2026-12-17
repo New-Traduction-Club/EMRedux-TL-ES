@@ -260,7 +260,7 @@ translate spanish game_script_b2_902482de:
 translate spanish game_script_b2_ac85ae70:
 
     # "'We think you're too stupid to know that we give a crap about you, sincerely, your best friends'."
-    "«Creemos que eres demasiado tonta para saber que nos importas un carajo, atentamente, tus mejores amigos»."
+    "«Creemos que eres demasiado tonta para saber que nos importas, y mucho, atentamente, tus mejores amigos»."
 
 # game/game_script_b2.rpy:762
 translate spanish game_script_b2_094597e4:
@@ -860,7 +860,7 @@ translate spanish game_script_b2_033dbaec:
 translate spanish game_script_b2_ca87ba49:
 
     # "I {i}know{/i} I've had something similar at her house, not even a week ago."
-    "Sé que he probado algo parecido en su casa, ni hace una semana."
+    "Sé que he probado algo parecido en su casa, hace ni una semana."
 
 # game/game_script_b2.rpy:976
 translate spanish game_script_b2_95359306:

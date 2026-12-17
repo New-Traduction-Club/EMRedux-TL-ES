@@ -1090,7 +1090,7 @@ translate spanish game_script_b2_bcecfcb4:
 translate spanish game_script_b2_0f36213a:
 
     # "I don't want them to see 'the girl who almost hanged herself'."
-    "No quiero que vean a 'la chica que casi se ahorca'."
+    "No quiero que vean a 'la chica que casi se ahorcó'."
 
 # game/game_script_b2.rpy:353
 translate spanish game_script_b2_c8850b37:
@@ -1720,7 +1720,7 @@ translate spanish game_script_b2_06107bf4:
 translate spanish game_script_b2_7a57327f:
 
     # "{i}More{/i} snacks."
-    "Más algo para picar."
+    "Más cosas para picar."
 
 # game/game_script_b2.rpy:555
 translate spanish game_script_b2_ffe2ae32:

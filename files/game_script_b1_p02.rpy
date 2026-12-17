@@ -1040,7 +1040,7 @@ translate spanish game_script_b1_5e75f6a2:
 translate spanish game_script_b1_4b131daf:
 
     # "I debate opening up."
-    "Me debato si abrirme."
+    "Dudo si abrirme."
 
 # game/game_script_b1.rpy:1044
 translate spanish game_script_b1_3ad32eaf:
@@ -1562,7 +1562,7 @@ translate spanish game_script_b1_f3c2ad19:
 translate spanish game_script_b1_cb26d450:
 
     # y "Did the stress from us potentially being mad at her really get to her that much?"
-    y "¿Tanto le afectó el estrés de que pudiéramos estar enfadadas con ella?"
+    y "¿Tanto le afectó el estrés de pensar que podíamos estar enfadadas con ella?"
 
 # game/game_script_b1.rpy:1223
 translate spanish game_script_b1_4660e4af:

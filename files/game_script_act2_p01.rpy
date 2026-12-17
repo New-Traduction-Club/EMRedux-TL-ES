@@ -946,7 +946,7 @@ translate spanish game_script_act2_a8cc163f:
 translate spanish game_script_act2_31c7b599:
 
     # mc "Natsuki is safe, and right now, that’s all that matters."
-    mc "Está salvo ahora mismo y eso es lo que importa."
+    mc "Está a salvo ahora mismo y eso es lo que importa."
 
 # game/game_script_act2.rpy:340
 translate spanish game_script_act2_a8580ddb:
@@ -1360,7 +1360,7 @@ translate spanish game_script_act2_cc9648f5:
 translate spanish game_script_act2_ea23ff3d:
 
     # n "I dunno."
-    n Ni idea."
+    n "Ni idea."
 
 # game/game_script_act2.rpy:462
 translate spanish game_script_act2_dd148d71:

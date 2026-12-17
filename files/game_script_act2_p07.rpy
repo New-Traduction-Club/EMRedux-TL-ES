@@ -614,7 +614,7 @@ translate spanish game_script_act2_ee5abd15:
 translate spanish game_script_act2_a5f0e1bd:
 
     # mc "S-so, uh...where’d you--"
-    mc "D-Dónde quie..."
+    mc "¿D-Dónde quie...?"
 
 # game/game_script_act2.rpy:4385
 translate spanish game_script_act2_5f3559f0:
@@ -1754,7 +1754,7 @@ translate spanish game_script_act2_81709362:
 translate spanish game_script_act2_eefa66cd:
 
     # n "Of course I do, I’ve said it twice now!"
-    n "¡Pues claro, idiota! Me has hecho decirlo dos veces!"
+    n "¡Pues claro, idiota! ¡Me has hecho decirlo dos veces!"
 
 # game/game_script_act2.rpy:4894
 translate spanish game_script_act2_cd421601:
@@ -1868,7 +1868,7 @@ translate spanish game_script_act2_064521a8:
 translate spanish game_script_act2_7b5cb2e3:
 
     # "Oh, who am I kidding? This is fucking amazing."
-    "¿Sabes...? A quién quiero engañar: esto está de puta madre."
+    "¿Sabes...? ¿A quién quiero engañar? Esto está de puta madre."
 
 # game/game_script_act2.rpy:4953
 translate spanish game_script_act2_83d676e8:

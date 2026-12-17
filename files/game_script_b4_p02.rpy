@@ -1268,7 +1268,7 @@ translate spanish game_script_b4_f48a5418:
 translate spanish game_script_b4_7e8c5916:
 
     # "Home."
-    "Casa."
+    "En casa."
 
 # game/game_script_b4.rpy:1112
 translate spanish game_script_b4_15a23713:

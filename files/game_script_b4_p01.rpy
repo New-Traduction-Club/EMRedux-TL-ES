@@ -598,7 +598,7 @@ translate spanish game_script_b4_400160c7:
 translate spanish game_script_b4_6cce52c0:
 
     # "{i}Neither am I, for that matter.{/i}"
-    "Yo tampoco, ya puestos."
+    "Yo tampoco, ya puesta."
 
 # game/game_script_b4.rpy:197
 translate spanish game_script_b4_9059f60d:

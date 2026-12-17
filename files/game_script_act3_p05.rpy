@@ -392,7 +392,7 @@ translate spanish game_script_act3_2b81b3b8:
 translate spanish game_script_act3_cdae8ce8:
 
     # s mg "That’ll at least cover a coach, then some extra money for food and stuff."
-    s mg "Con eso al menos cubre el autocar y sobra algo para comida y demás."
+    s mg "Con eso al menos se cubre el autocar y sobra algo para comida y demás."
 
 # game/game_script_act3.rpy:3344
 translate spanish game_script_act3_7204f0fa:

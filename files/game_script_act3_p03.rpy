@@ -44,7 +44,7 @@ translate spanish game_script_act3_506126ca:
 translate spanish game_script_act3_54e9d265:
 
     # "I flash a smile their way."
-    "Le sonrío."
+    "Les sonrío."
 
 # game/game_script_act3.rpy:1696
 translate spanish game_script_act3_cd6a6537:
@@ -434,7 +434,7 @@ translate spanish game_script_act3_e4f14700:
 translate spanish game_script_act3_4cb17491:
 
     # "Nodding, I give her the time to finish reading my poem."
-    "Asiento y le doy tiempo a que termine de leer."
+    "Asiento y le doy tiempo para que termine de leer."
 
 # game/game_script_act3.rpy:1822
 translate spanish game_script_act3_53ed73f6:

@@ -692,7 +692,7 @@ translate spanish game_script_act1_4e2f1804:
 translate spanish game_script_act1_3a58c21a:
 
     # "She is right after all, it {i}is{/i} getting dark."
-    "Yuri tiene razón, empieza hacerse tarde."
+    "Yuri tiene razón, empieza a hacerse tarde."
 
 # game/game_script_act1.rpy:3704
 translate spanish game_script_act1_1b5dabe2:
@@ -896,7 +896,7 @@ translate spanish game_script_act1_5be6f9f7:
 translate spanish game_script_act1_7ad5fabf:
 
     # "Well, considering that my best friend almost killing herself is still 'before the storm'..."
-    "A ver, si que mi mejor amiga casi se matara cuenta como 'antes de la tempestad'..."
+    "A ver, sí que mi mejor amiga casi se matara cuenta como 'antes de la tempestad'..."
 
 # game/game_script_act1.rpy:3750
 translate spanish game_script_act1_55cd0671:

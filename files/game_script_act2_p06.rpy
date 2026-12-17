@@ -1994,4 +1994,4 @@ translate spanish game_script_act2_5337e10a:
 translate spanish game_script_act2_c2f51530:
 
     # n b1f mb "What're you, my dad?"
-    n b1f mb "Pero quién te crees, ¿mi padre?"
+    n b1f mb "Pero ¿quién te crees? ¿Mi padre?"

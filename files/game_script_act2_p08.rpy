@@ -596,7 +596,7 @@ translate spanish game_script_act2_1a348ff8:
 translate spanish game_script_act2_ce9bc67e:
 
     # mc "What about your eye? And your dad?"
-    mc "Y tu ojo qué. ¿Y tu padre?"
+    mc "¿Y tu ojo, qué? ¿Y tu padre?"
 
 # game/game_script_act2.rpy:5296
 translate spanish game_script_act2_459d8fec:
@@ -1310,7 +1310,7 @@ translate spanish game_script_act2_6edace3e:
 translate spanish game_script_act2_e4295f4d:
 
     # n b1f mh "What’ve you got in there, cinderblocks?"
-    n b1f mh "Por Dios, qué llevas ahí dentro, ¿bloques de cemento armado?"
+    n b1f mh "Por Dios, ¿qué llevas ahí dentro? ¿Bloques de cemento armado?"
 
 # game/game_script_act2.rpy:5541
 translate spanish game_script_act2_26336ed8:

@@ -1906,7 +1906,7 @@ translate spanish game_script_act3_928ae3c1:
 translate spanish game_script_act3_65d5a3ad:
 
     # mc "S-sorry, I lost my train of thought."
-    mc "P-Perdona, me he quedado en Babia."
+    mc "P-Perdona, me he quedado en babia."
 
 # game/game_script_act3.rpy:786
 translate spanish game_script_act3_bc073ae1:

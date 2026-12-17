@@ -532,7 +532,7 @@ translate spanish game_script_b1_7df94504:
 translate spanish game_script_b1_d4825414:
 
     # y "I didn't want anybody to see them. I still don't."
-    y "No quería que nadie los viera. Sigo sin quererlo."
+    y "No quería que nadie lo viera. Sigo sin quererlo."
 
 # game/game_script_b1.rpy:176
 translate spanish game_script_b1_bbe2bfce:
@@ -1570,7 +1570,7 @@ translate spanish game_script_b1_df9fd95c:
 translate spanish game_script_b1_3854b594:
 
     # "A feeling of breathing in humid air on a hot summer's day."
-    "Una sensación como respirar aire húmedo en un día caluroso de verano."
+    "Una sensación como la de respirar aire húmedo en un día caluroso de verano."
 
 # game/game_script_b1.rpy:501
 translate spanish game_script_b1_7a27ca79:

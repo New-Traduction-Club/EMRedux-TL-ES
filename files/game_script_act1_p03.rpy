@@ -1562,7 +1562,7 @@ translate spanish game_script_act1_2b35b6fe_3:
 translate spanish game_script_act1_5feef745:
 
     # "This is so messed up."
-    "A qué, esto es una mierda."
+    "Ah, esto es una mierda."
 
 # game/game_script_act1.rpy:2000
 translate spanish game_script_act1_6caa439a:

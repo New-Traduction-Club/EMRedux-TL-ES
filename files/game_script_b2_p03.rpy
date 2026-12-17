@@ -452,7 +452,7 @@ translate spanish game_script_b2_1b5693c8:
 translate spanish game_script_b2_460a5847:
 
     # s "But...I don't know if that's even working."
-    s "Pero... no sé si siquiera está funcionando."
+    s "Pero... no sé siquiera si está funcionando."
 
 # game/game_script_b2.rpy:1474
 translate spanish game_script_b2_6dbef586:
@@ -590,7 +590,7 @@ translate spanish game_script_b2_496fa2dc:
 translate spanish game_script_b2_fd577e72:
 
     # s "I got to walk home with him again."
-    s "Volví a poder volver a casa andando con él."
+    s "Pude volver a casa andando con él."
 
 # game/game_script_b2.rpy:1504
 translate spanish game_script_b2_8f24ef5a:

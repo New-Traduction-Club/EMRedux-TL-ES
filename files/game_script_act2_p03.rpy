@@ -351,7 +351,7 @@ translate spanish game_script_act2_8b097861:
 translate spanish game_script_act2_fce2b387:
 
     # mc "I can whip up some mean instant noodles."
-    mc "Ya te digo. Soy capaz de preparar unos fideos instantáneos súper buenos."
+    mc "Ya te digo. Soy capaz de preparar unos fideos instantáneos superbuenos."
 
 # game/game_script_act2.rpy:1427
 translate spanish game_script_act2_bf711104:
@@ -1473,7 +1473,7 @@ translate spanish game_script_act2_843b7fb6:
 translate spanish game_script_act2_c90677f0:
 
     # mc "Oh wow, I’m {i}sooooooo scaaarrreeed{/i}."
-    mc "Aaay, nooo, estoy súper asustadooo, no lo hagaaas."
+    mc "Aaay, nooo, estoy superasustadooo, no lo hagaaas."
 
 # game/game_script_act2.rpy:1821
 translate spanish game_script_act2_6a14a5fc:
@@ -1989,7 +1989,7 @@ translate spanish game_script_act2_fccb9547:
 translate spanish game_script_act2_b8a753d9:
 
     # n rhip mb "Why did you pour your coffee in the bright pink mug with cat ears?"
-    n rhip mb "Es que no me queda claro el motivo del por qué tu café está en una taza rosa chillón con orejitas de gato."
+    n rhip mb "Es que no me queda claro el motivo de por qué tu café está en una taza rosa chillón con orejitas de gato."
 
 # game/game_script_act2.rpy:1982
 translate spanish game_script_act2_84091cd2:

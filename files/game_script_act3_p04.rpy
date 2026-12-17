@@ -596,7 +596,7 @@ translate spanish game_script_act3_41ebc2f0:
 translate spanish game_script_act3_084e70c8:
 
     # "I really hope it doesn’t come down to asking Sayori."
-    "Espero de verdad que no haya que acabar pidiéndoselo a Sayori."
+    "Espero de verdad que no haya que acabar pidiéndosela a Sayori."
 
 # game/game_script_act3.rpy:2701
 translate spanish game_script_act3_c78f63ed:
@@ -878,7 +878,7 @@ translate spanish game_script_act3_60bad99a:
 translate spanish game_script_act3_da898661:
 
     # n e1a mb "They have to talk about the same crap to a bunch of uninterested children for years on end."
-    n e1a mb "Tienen que contar la misma mierda a un montón de niños desinteresados durante años."
+    n e1a mb "Tienen que contar la misma mierda a un montón de alumnos sin ningún interés durante años."
 
 # game/game_script_act3.rpy:2801
 translate spanish game_script_act3_0d39a8b8:

@@ -1730,7 +1730,7 @@ translate spanish temp_label_96ead328:
 translate spanish temp_label_c90cddda:
 
     # "I give the driver a nod before departing the bus."
-    "Asiento al conductor antes de bajar del autobús."
+    "Le hago un gesto con la cabeza al conductor antes de bajar del autobús."
 
 # game/game_script_act3.rpy:7217
 translate spanish temp_label_568b8e31:

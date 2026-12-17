@@ -58,103 +58,103 @@
 
     # renpy/common/00action_file.rpy:47
     old "{#month}January"
-    new "{#month}Enero"
+    new "{#month}enero"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}February"
-    new "{#month}Febrero"
+    new "{#month}febrero"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}March"
-    new "{#month}Marzo"
+    new "{#month}marzo"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}April"
-    new "{#month}Abril"
+    new "{#month}abril"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}May"
-    new "{#month}Mayo"
+    new "{#month}mayo"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}June"
-    new "{#month}Junio"
+    new "{#month}junio"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}July"
-    new "{#month}Julio"
+    new "{#month}julio"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}August"
-    new "{#month}Agosto"
+    new "{#month}agosto"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}September"
-    new "{#month}Septiembre"
+    new "{#month}septiembre"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}October"
-    new "{#month}Octubre"
+    new "{#month}octubre"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}November"
-    new "{#month}Noviembre"
+    new "{#month}noviembre"
 
     # renpy/common/00action_file.rpy:47
     old "{#month}December"
-    new "{#month}Diciembre"
+    new "{#month}diciembre"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Jan"
-    new "{#month_short}Ene"
+    new "{#month_short}ene"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Feb"
-    new "{#month_short}Feb"
+    old "{#month_short}feb"
+    new "{#month_short}feb"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Mar"
-    new "{#month_short}Mar"
+    old "{#month_short}mar"
+    new "{#month_short}mar"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Apr"
-    new "{#month_short}Abr"
+    new "{#month_short}abr"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}May"
-    new "{#month_short}May"
+    old "{#month_short}may"
+    new "{#month_short}may"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Jun"
-    new "{#month_short}Jun"
+    old "{#month_short}jun"
+    new "{#month_short}jun"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Jul"
-    new "{#month_short}Jul"
+    old "{#month_short}jul"
+    new "{#month_short}jul"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Aug"
-    new "{#month_short}Ago"
+    new "{#month_short}ago"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Sep"
-    new "{#month_short}Sep"
+    old "{#month_short}sep"
+    new "{#month_short}sep"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Oct"
-    new "{#month_short}Oct"
+    old "{#month_short}oct"
+    new "{#month_short}oct"
 
     # renpy/common/00action_file.rpy:63
-    old "{#month_short}Nov"
-    new "{#month_short}Nov"
+    old "{#month_short}nov"
+    new "{#month_short}nov"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Dec"
-    new "{#month_short}Dic"
+    new "{#month_short}dic"
 
     # renpy/common/00action_file.rpy:258
     old "%b %d, %H:%M"
-    new "%b %d, %H:%M"
+    new "%d %b, %H:%M"
 
     # renpy/common/00action_file.rpy:395
     old "Save slot %s: [text]"
@@ -306,7 +306,7 @@
 
     # renpy/common/00director.rpy:1800
     old "Click to set, right click to add to behind list."
-    new "Haz clic para establecer; clic derecho para añadir a la lista de 'detrás'."
+    new "Haz clic para establecer; clic derecho para añadir a la lista de «detrás»."
 
     # renpy/common/00director.rpy:1812
     old "Transition:"
@@ -378,11 +378,11 @@
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
+    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir «sí» si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir 'sí' si eres el único usuario del dispositivo."
+    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir «sí» si eres el único usuario del dispositivo."
 
     # renpy/common/00keymap.rpy:325
     old "Failed to save screenshot as %s."
@@ -438,7 +438,7 @@
 
     # renpy/common/_errorhandling.rpym:676
     old "Opens the traceback.txt file in a text editor."
-    new "Abrir traceback.txt en un editor de texto."
+    new "Abre traceback.txt en un editor de texto."
 
     # renpy/common/_errorhandling.rpym:678
     old "Copy BBCode"
@@ -446,7 +446,7 @@
 
     # renpy/common/_errorhandling.rpym:680
     old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
-    new "Copiar traceback.txt al portapapeles como BBCode para foros como https://lemmasoft.renai.us/."
+    new "Copia traceback.txt al portapapeles como BBCode para foros como https://lemmasoft.renai.us/."
 
     # renpy/common/_errorhandling.rpym:682
     old "Copy Markdown"

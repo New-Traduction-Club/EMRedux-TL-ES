@@ -730,7 +730,7 @@ translate spanish game_script_chuckending_f49fff8f:
 translate spanish game_script_chuckending_0cd2903e:
 
     # s "You were last time."
-    s "La última vez lo estabas."
+    s "La última vez sí estabas fuera."
 
 # game/game_script_chuck.rpy:199
 translate spanish game_script_chuckending_a8710c79:

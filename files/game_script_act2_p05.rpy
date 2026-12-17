@@ -1064,7 +1064,7 @@ translate spanish game_script_act2_39a6d518:
 translate spanish game_script_act2_efba5a40:
 
     # extend "cable TV! That was my only option, besides rewatching old DVDs."
-    extend "¡me quedaba la tele por cable! Quitando los DVD's que veía una y otra vez, era lo único que tenía."
+    extend "¡me quedaba la tele por cable! Quitando los DVD que veía una y otra vez, era lo único que tenía."
 
 # game/game_script_act2.rpy:3091
 translate spanish game_script_act2_9be43e21:
@@ -1346,7 +1346,7 @@ translate spanish game_script_act2_f613e7aa:
 translate spanish game_script_act2_fcd0ed33:
 
     # mc "It was so weird seeing everything covered in snow, cause we'd only seen it maybe two or three times in our lives at that point."
-    mc "Estaba todo cubierto de nieve y era súper raro. Date cuenta de que era nuestra segunda o tercera vez viendo nieve porque no era común que cayese por estas zonas."
+    mc "Estaba todo cubierto de nieve y era superraro. Date cuenta de que era nuestra segunda o tercera vez viendo nieve porque no era común que cayese por estas zonas."
 
 # game/game_script_act2.rpy:3190
 translate spanish game_script_act2_45e5c1b1:

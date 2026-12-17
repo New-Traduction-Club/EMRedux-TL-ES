@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2025-11-06 09:39
+# TODO: Translation updated at 2025-11-06 09:39
 
 # game/game_script_act4.rpy:29
 translate spanish game_script_act4_6f969999:
@@ -238,7 +238,7 @@ translate spanish game_script_act4_17e841d0:
 translate spanish game_script_act4_eb941eed:
 
     # "Gently pushing it, I step into my bedroom."
-    "La empujo con cuidado y entro en mi dormitorio."
+    "La empujo con cuidado y entro en mi habitación."
 
 # game/game_script_act4.rpy:95
 translate spanish game_script_act4_0851bf71:

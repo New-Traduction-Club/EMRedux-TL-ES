@@ -133,30 +133,61 @@ translate spanish happyending_2c2ce6b4:
     lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Mostrar menos{/a}"
 
 
-# Traducción multilínea del texto final de Lucky (pendiente de traducir; texto original en inglés)
-init 10 python:
-    taktoo.add_translation(
-        "spanish",
-        """
-ok so this post is just my oppinoin so is just wut i thik ok........
+# Traducción multilínea del texto final de Lucky.
+# taktoo es un namespace del mod y no tiene add_translation: se busca
+# el post original entre sus variables y se sustituye por el español.
+translate spanish python:
+    _lucky_es = """
+vale este post es solo mi opinon osea es lo k pienso vale........
 
-so this mod is bad cuz the charchaters are just bad monkas is totaly wrong she dosent do evil atall yuri is too smort an borin it wud be funyier if she went crazy lmao
+este mod es malo xq los personages son malos monkas esta total mente mal no ase nada de mala yuri es demasiao lista y aburria seria mas grasioso si se bolbiera loca jaja
 
-sayri has depres an its so unrealstictic she just hapy onoe momnet an sad next and nats is not mean enugh liek she shud b waaaaaay meener i thknk teh autor lovs nats shes is the most ooooc (out of charctater) nats wort wort gorl so i kno wen she noot hersef
+sayri tiene depresion y es super irrealista esta contenta un momneto y triste al sigiente y nats no es lo sufisiente mala tendria k ser muchooooo mas mala creo k al autor le encanta nats es la nats mas ooooc (fuera de personage) peor peor chica asi k se cuando no es ella misma
 
-an um not gona lie teh cgs ar cring XD they are so bad mc is just fat and short and such a fuqn loser th escap is all dark i cannae see anything the autoor must be blind it is so blac it hurts. also artwrok bad dosent match the style ther jus bad edits an evry1 can tel
+y no voy a mentir los cgs dan cring XD son malisimos mc es gordo y bajito y un puto perdedor la huida es todo oscuro no veo nada el autor debe ser siego es tan negro k duele. y los dibujos malos no pegan con el estilo son edits malos y todo el mundo se da cuenta
 
-so on withe plot it dont mak sens y wud sayowi suvive the suwuicide attmpt she is sad an wantd to die ther no way she shld be a live an this story jus wudnt hapn alrite anyway no festval was bad all dokkies dndt show up even nats like nats shud be ther bcus then her dad cudlnt have uzid her as a battering ram lik fesvall wud b way beter
+y la istoria no tiene sentio xq sobrebibio sayowi al intento de suwisidio esta triste y se keria morir no puede estar biba y esta istoria no pasaria bale y el festibal fue malo no aparecieron las dokis ni nats nats tendria k estar xq asi su padre no la podria usar de ariete el festibal seria mucho mejor
 
-then fuqn sayor gets sectioned (cring) and natsk tells mc her dds a meanie (CRINGE) an it all donhil from ther lik i stopd playn at escap wen i saw the cg y wud anyon evn pay t his lmao lmoa smh shaking my smh hed smg
+y luego la puta sayor la encierran (cring) y natsk le dise a mc k su padre es un malo (CRINGE) y todo cuesta abajo desde ai deje de jugar en la huida cuando vi el cg xq alguien jugaria esto jaja jaj smh negando con la smh cabesa smg
 
-so exit moosic robux bad mod 0./10 dont evn ply it lik dont do that tu urself. jus play way betr mod whith god charchaterazttion liek orignal exinct musci tho it mite be band idk
+asi k exit moosic robux mod malo 0./10 ni lo jueges no te agas eso. juega un mod mucho mejor con personages bien echos como el exinct musci orijinal aunke creo k esta baneao nose
 
-PS mod is so bor an unorgnal is just use all cring music from this CRINGE bad calld radio head who probaby cut themsves there so edgy lik how culd anyne like this lie is ther anyne on exitence wh likes this pile of shit AMNESIAC the songs gong like BLEEP BLOOP BEEP BLOP EEEAEAEEAEHEHEHAEE BLEEPO BOOP BB B BSH BLEPOBLOP BLEEP EHAAAHAHAAAAEEHH thats all it sonds like alright its like a robot aright
+PD el mod es tan aburrio y sin orijinalida solo usa musica cring de esos CRINGE malos yamados radio head k seguro se cortan son super edgy como a alguien le puede gustar esto ai alguien en la esistensia k le guste esta mierda AMNESIAC las cansiones asen como BLEEP BLOOP BEEP BLOP EEEAEAEEAEHEHEHAEE BLEEPO BOOP BB B BSH BLEPOBLOP BLEEP EHAAAHAHAAAAEEHH eso es todo lo k suena bale es como un robot bale
 
-EDIT: spelng...
+EDIT: ortografia...
 """
-    )
+    try:
+        _texto = basestring
+    except NameError:
+        _texto = str
+    try:
+        for _k in list(vars(taktoo).keys()):
+            try:
+                _v = getattr(taktoo, _k)
+                if isinstance(_v, _texto) and ("oppinoin" in _v or "exit moosic" in _v):
+                    if "_lucky_original" not in globals():
+                        globals()["_lucky_original"] = (_k, _v)
+                    setattr(taktoo, _k, _lucky_es)
+                elif isinstance(_v, (list, tuple)):
+                    for _i, _x in enumerate(_v):
+                        if isinstance(_x, _texto) and "oppinoin" in _x:
+                            if "_lucky_original" not in globals():
+                                globals()["_lucky_original"] = (_k, _v)
+                            _nuevo = list(_v)
+                            _nuevo[_i] = _lucky_es
+                            setattr(taktoo, _k, type(_v)(_nuevo) if isinstance(_v, tuple) else _nuevo)
+            except Exception:
+                pass
+    except Exception:
+        pass
+
+translate None python:
+    try:
+        _k, _v = globals().get("_lucky_original", (None, None))
+        if _k is not None:
+            setattr(taktoo, _k, _v)
+    except Exception:
+        pass
 # TODO: Translation updated at 2026-12-17 15:31
 
 translate spanish strings:

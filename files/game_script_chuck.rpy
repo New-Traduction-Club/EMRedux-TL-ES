@@ -1470,5 +1470,5 @@ translate spanish strings:
 
     # game/game_script_chuck.rpy:3
     old "Alternate: Reckoner"
-    new ""
+    new "Final alternativo: Reckoner"
 

@@ -4,5 +4,5 @@ translate spanish strings:
 
     # game/game_script_b1.rpy:3
     old "Parallel I: Street Spirit"
-    new ""
+    new "Paralelo I: Street Spirit"
 

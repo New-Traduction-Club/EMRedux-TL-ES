@@ -1516,81 +1516,81 @@ translate spanish strings:
 
     # game/game_script_act4.rpy:3
     old "Epilogue: Exit Music"
-    new ""
+    new "Epílogo: Exit Music"
 
     # game/game_script_act4.rpy:698
     old "Writers"
-    new ""
+    new "Guionistas"
 
     # game/game_script_act4.rpy:709
     old "Coders"
-    new ""
+    new "Programadores"
 
     # game/game_script_act4.rpy:723
     old "Artists"
-    new ""
+    new "Artistas"
 
     # game/game_script_act4.rpy:730
     old "Musicians"
-    new ""
+    new "Músicos"
 
     # game/game_script_act4.rpy:737
     old "Quality Assurance"
-    new ""
+    new "Control de calidad"
 
     # game/game_script_act4.rpy:754
     old "External help"
-    new ""
+    new "Ayuda externa"
 
     # game/game_script_act4.rpy:754
     old "F i T (Art, Writing)"
-    new ""
+    new "F i T (Arte, guion)"
 
     # game/game_script_act4.rpy:754
     old "Jacob Smallman (Writing)"
-    new ""
+    new "Jacob Smallman (Guion)"
 
     # game/game_script_act4.rpy:754
     old "BootyCrusader (Art)"
-    new ""
+    new "BootyCrusader (Arte)"
 
     # game/game_script_act4.rpy:754
     old "Cyrke (Art)"
-    new ""
+    new "Cyrke (Arte)"
 
     # game/game_script_act4.rpy:754
     old "Chronos (Mood Posing Tool)"
-    new ""
+    new "Chronos (Herramienta de poses y expresiones)"
 
     # game/game_script_act4.rpy:754
     old "Yagamirai10 (Mood Posing Tool)"
-    new ""
+    new "Yagamirai10 (Herramienta de poses y expresiones)"
 
     # game/game_script_act4.rpy:754
     old "GanstaKingofSA (OST Player)"
-    new ""
+    new "GanstaKingofSA (Reproductor de la BSO)"
 
     # game/game_script_act4.rpy:754
     old "Josh Cohen (Music)"
-    new ""
+    new "Josh Cohen (Música)"
 
     # game/game_script_act4.rpy:754
     old "Terra (Coding)"
-    new ""
+    new "Terra (Programación)"
 
     # game/game_script_act4.rpy:774
     old "Supporters"
-    new ""
+    new "Colaboradores"
 
     # game/game_script_act4.rpy:823
     old "A mod by Wretched Team"
-    new ""
+    new "Un mod de Wretched Team"
 
     # game/game_script_act4.rpy:836
     old "{size=-10}\n{size=+16}SPECIAL THANKS:\n\n{size=-4}Team Salvato\nRadiohead\nVince Gilligan & Peter Gould\nThe Wretched Team Discord server"
-    new ""
+    new "{size=-10}\n{size=+16}AGRADECIMIENTOS ESPECIALES:\n\n{size=-4}Team Salvato\nRadiohead\nVince Gilligan y Peter Gould\nEl servidor de Discord de Wretched Team"
 
     # game/game_script_act4.rpy:839
     old "{size=-4}Join our Discord server:\n{size=+8}https://wretchedteam.com/discord"
-    new ""
+    new "{size=-4}Únete a nuestro servidor de Discord:\n{size=+8}https://wretchedteam.com/discord"
 

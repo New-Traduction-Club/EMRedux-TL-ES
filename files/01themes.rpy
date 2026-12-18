@@ -4,9 +4,9 @@ translate spanish strings:
 
     # game/01themes.rpy:9
     old "A Moon Shaped Pool (default)"
-    new ""
+    new "A Moon Shaped Pool (predeterminado)"
 
     # game/01themes.rpy:42
     old "Classic EM"
-    new ""
+    new "EM clásico"
 

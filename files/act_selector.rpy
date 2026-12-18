@@ -12,17 +12,17 @@ translate spanish strings:
 
     # game/act_selector.rpy:15
     old "Act 1"
-    new ""
+    new "Acto 1"
 
     # game/act_selector.rpy:19
     old "Act 2"
-    new ""
+    new "Acto 2"
 
     # game/act_selector.rpy:23
     old "Act 3"
-    new ""
+    new "Acto 3"
 
     # game/act_selector.rpy:27
     old "Epilogue"
-    new ""
+    new "Epílogo"
 

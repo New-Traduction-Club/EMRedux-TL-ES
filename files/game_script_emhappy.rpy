@@ -163,13 +163,13 @@ translate spanish strings:
 
     # game/game_script_emhappy.rpy:3
     old "Alternate: Lucky"
-    new ""
+    new "Final alternativo: Lucky"
 
     # game/game_script_emhappy.rpy:8
     old "Here is my story"
-    new ""
+    new "Esta es mi historia"
 
     # game/game_script_emhappy.rpy:137
     old "{u}robux is bad :({/u}"
-    new ""
+    new "{u}los robux son malos :({/u}"
 

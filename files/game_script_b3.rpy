@@ -4,5 +4,5 @@ translate spanish strings:
 
     # game/game_script_b3.rpy:3
     old "Parallel III: Separator"
-    new ""
+    new "Paralelo III: Separator"
 

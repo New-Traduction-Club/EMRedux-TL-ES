@@ -4,5 +4,5 @@ translate spanish strings:
 
     # game/game_script_act2.rpy:3
     old "Act 2: All I Need"
-    new ""
+    new "Acto 2: All I Need"
 

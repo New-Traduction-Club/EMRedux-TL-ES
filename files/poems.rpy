@@ -1,147 +1,147 @@
-# Traducción multilínea de poemas y notas (pendiente de traducir; textos originales en inglés)
+# Traducción multilínea de poemas y notas
 init 10 python:
     poem_nlist.add_translation(
         "spanish",
         text = """\
-Bacon
-Eggs
-Flour
-Caster sugar
-Whipped cream
-Chocolate?"""
+Beicon
+Huevos
+Harina
+Azúcar extrafino
+Nata montada
+¿Chocolate?"""
     )
 
     poem_sayonote.add_translation(
         "spanish",
-        title = "Dear Sayori,",
+        title = "Querida Sayori,",
         text = """\
-Welcome back to the Literature Club!!!
-We know things haven’t been easy, but we
-just want you to know that we’re all here
-for you.
+¡¡¡Bienvenida de nuevo al club de literatura!!!
+Sabemos que las cosas no han sido fáciles,
+pero queremos que sepas que cuentas
+con todas nosotras.
 
-Regards,
+Un abrazo,
 Monika,  {font=mod_assets/gui/font/yuri.ttf}{size=+12}Yuri,{/size}{/font}"""
     )
 
     poem_theshimmer.add_translation(
         "spanish",
-        title = "The Shimmer",
+        title = "El brillo",
         text = """\
-I've never have had a reason
-To peer much past my door
-I had food, water, a bed
-What else did I need?
+Nunca tuve un motivo
+para mirar tras mi puerta.
+Tenía comida, agua y cama.
+¿Qué más me hacía falta?
 
-Though this room is pitch black
-I'm content, happy, somewhat
-My eyes adjusted over time
-To see only what I meant to
+Mi habitación está en completa oscuridad,
+pero estoy a gusto, más o menos.
+Mis ojos se acostumbraron
+a ver solo lo que quería.
 
-I woke up sometime later and
-I saw a light under the doorframe
-My eyes burned and away I turned
-But there it stayed, annoyingly
+Un tiempo después me desperté
+y vi luz bajo la puerta.
+Me quemaba los ojos, aparté la vista,
+pero ahí seguía, ¡qué fastidio!
 
-Soon after I looked at it again
-But this time it didn't burn as bad
-It was warm and inviting somehow
-Beckoning me to discover more
+Al rato volví a mirar
+y ya no quemaba tanto.
+Era una luz cálida, acogedora,
+que me invitaba a descubrir más.
 
-At first I resisted the thought
-Why waste time, I said,
-Why bother when all this is
-Enough for me for now?
+Al principio dije que no.
+«¿Para qué perder el tiempo?
+¿Para qué, si con esto
+me basta por ahora?»
 
-But the light heated up the floor
-And I found myself envious
-Because now I see that my room
-Gets really cold when I sleep
+Pero la luz calentaba el suelo
+y me entró envidia:
+mi habitación, cuando duermo,
+se enfría mucho.
 
-I give in finally and pull
-The door opens without a sound
-And I'm flooded by burning lights
-And colors I've never seen before
+Al final cedo y abro.
+La puerta se abre sin ruido
+y me inundan luces que queman y colores
+que nunca había visto.
 
-Outside is a hallway that seems to
-Stretch on forever and ever
-Doors like mine, open and closed
-Lights bright, off, flickering
+Fuera hay un pasillo
+que no se acaba nunca,
+puertas como la mía, abiertas y cerradas,
+luces brillantes, apagadas, parpadeando.
 
-The door opposite mine is open
-And is filled with magnificent colors
-The likes of which I've never seen
-A picture of blues greens purples and pinks
+La de enfrente está abierta,
+llena de colores preciosos:
+azules, verdes, morados y rosas,
+como nunca había visto.
 
-Inside this room were empty jars
-And I took one for myself
-And I caught myself a little colour
-Pink and white and shining bright
+Dentro había tarros vacíos.
+Cogí uno para mí
+y guardé un poco de color,
+rosa y blanco, brillando con fuerza.
 
-My door is half closed now
-Because sometimes I like
-The shadows and dark
-And the silence it offers
+Ahora mi puerta está medio cerrada,
+porque a veces me gustan
+las sombras, la oscuridad
+y el silencio que traen.
 
-But when it gets cold as I sleep
-The pink light shines across the room
-And shows me the colours inside here
-That I was missing
+Pero cuando duermo y hace frío,
+la luz rosa cruza mi habitación
+y me enseña los colores que hay aquí dentro
+que me estaba perdiendo
 
-The whole time"""
+Todo este tiempo"""
     )
 
     poem_dollhouse.add_translation(
         "spanish",
-        title = "Dollhouse",
+        title = "Casita de muñecas",
         text = """\
-I remember my toys
-From when I was small
-A kitty cat, a horse, a plush
-And a house for a doll
+Recuerdo mis juguetes
+de cuando era pequeña:
+un gatito, un caballo, un peluche
+y una casita de muñecas.
 
-The house was really weird
-It had these closable walls
-So you could make a perfect home
-For all your perfect dolls
+La casa era muy rara:
+sus paredes se podían cerrar
+y un hogar perfecto
+para todas tus muñecas perfectas podías montar.
 
-You could have a family
-Within the house's halls
-A perfect little home
-Of perfect little dolls
+Podías tener una familia
+viviendo en su interior,
+un hogar perfecto y pequeño
+de muñecas perfectas.
 
-But when you put them away
-And close up the walls
-Would they remain as they were
-As perfect little dolls?
+Pero cuando las guardas
+y cierras las paredes,
+¿seguirían como estaban,
+muñequitas perfectas?
 
-Would they love?
-Would they try?
-Would they scream?
-Would they cry?
+¿Se querrían?
+¿Lo intentarían?
+¿Gritarían?
+¿Llorarían?
 
-Behind plastic smiles
-Would anyone know the difference?"""
+Tras sonrisas de plástico,
+¿alguien notaría la diferencia?"""
     )
 
     poem_leavingnote.add_translation(
         "spanish",
         text = """\
-{size=-8}[player], I’m sorry for running.
+{size=-8}[player], siento haber salido corriendo.
 
-But there’s something important that’s been eating away at me, and it's wrong for me to keep it from you. But I don’t have the guts to tell you face-to-face, so I’m writing this note.
+Pero hay algo importante que me está comiendo por dentro y no está bien que te lo oculte. Y como no tengo valor para decírtelo a la cara, te escribo esta nota.
 
-My dad has your address, and Sayori’s.
+Mi padre tiene tu dirección. Y la de Sayori.
 
-Remember that visit a couple weeks ago? Baking cupcakes for the festival? Well, I had to get his permission to even leave the house. And because he wanted to know exactly what I was doing...yeah. And with Sayori, a few months ago I went to hers for some stupid sleepover thing. Same deal.
+¿Recuerdas aquella visita de hace un par de semanas? ¿La de hacer cupcakes para el festival? Pues tuve que pedirle permiso hasta para salir de casa. Y como quería saber exactamente qué iba a hacer... sí. Y con Sayori, hace unos meses fui a su casa por una tontería de fiesta de pijamas. Lo mismo.
 
-I dunno, I guess figured the chances of him putting two and two together was zero. But it was so fucking dumb of me to take my chances here, when I was putting you and maybe even Sayori in danger. I can’t justify it.
+No sé, supongo que pensé que las posibilidades de que atara cabos eran cero. Pero fue una puta estupidez por mi parte arriesgarme así, cuando te estaba poniendo en peligro a ti y quizá incluso a Sayori. No puedo justificarlo.
 
-But when I realized getting to Mom’s family was a real possibility, I knew I had an out, a way to keep you out of his crosshairs. I have your phone number. As soon as I’m at least out of town, and I have a way to contact you, I’ll let you know I’m safe. But if you’re mad at me (rightfully so), and you want nothing to do with me...I understand.
+Pero cuando vi que podía irme con la familia de mamá, supe que tenía una salida, una forma de mantenerte lejos de su punto de mira. Tengo tu número de móvil. En cuanto esté fuera de la ciudad, por lo menos, y tenga forma de contactar contigo, te avisaré de que estoy bien. Pero si estás enfadado conmigo (con toda la razón) y no quieres saber nada de mí... lo entiendo.
 
-So, I’m really, really sorry for everything. For dragging you into this mess, for throwing the relationship down the gutter, and most importantly for putting your life at risk.
+Así que lo siento muchísimo, de verdad, por todo. Por arrastrarte a este lío, por tirar nuestra relación por la borda y, sobre todo, por poner tu vida en riesgo.
 
-I really do love you, but I can’t stay here.{/size}
+Te quiero de verdad, pero no puedo quedarme aquí.{/size}
 """
     )
 
@@ -149,8 +149,8 @@ I really do love you, but I can’t stay here.{/size}
         "spanish",
         text = """\
 {size=+10}
-DO NOT GO TO MY HOUSE
-GO STRAIGHT TO COACH
+NO VAYAS A MI CASA
+VE DIRECTO AL AUTOCAR
 - [player!u]
 """
     )
@@ -158,17 +158,17 @@ GO STRAIGHT TO COACH
     poem_breakupnote.add_translation(
         "spanish",
         title = "{size=-8}[player]{/size}",
-        text = """{size=-8}You know how bad I am at telling you things face-to-face, so here's where I'm at. I'll get right to it.
+        text = """{size=-8}Ya sabes lo mal que se me da decirte las cosas a la cara, así que así están las cosas. Voy a ir al grano.
 
-You need serious help. From what Sayori told me, you were like a crazy person at the club. They thought you were going to hurt yourself, or me, or them. Something is seriously wrong and you need to see somebody, like, yesterday.
+Necesitas ayuda de verdad. Por lo que me contó Sayori, en el club parecías un loco. Pensaron que ibas a hacerte daño, o a hacérmelo a mí, o a ellas. Algo va muy mal y necesitas ver a alguien, ya, ayer mismo.
 
-I don't know if I caused this or not. I'm really scared that I did. I never wanted to hurt you, even when you hurt me, because I know you didn't mean to. But it's not something we can fix. We're awful for each other. You outed my abuse to everyone I've known and wanted to keep it from. I probably turned you into what I saw today. I can never forgive you, or myself, so maybe we should just quit while we're ahead.
+No sé si lo provoqué yo o no. Me da mucho miedo haberlo hecho. Nunca quise hacerte daño, ni siquiera cuando tú me lo hiciste a mí, porque sé que no era tu intención. Pero no es algo que podamos arreglar. Somos lo peor el uno para el otro. Revelaste lo de mi maltrato a todas las personas que conozco y a las que quería ocultárselo. Probablemente te convertí en lo que vi hoy. Nunca podré perdonarte, ni perdonarme, así que quizá deberíamos dejarlo antes de que sea peor.
 
-I should probably tell the truth for once and say that even though all of this, I still love you. It's fucked up, I know. I was worried so I came by to make sure you were still alive, and to say this. Turns out, I'm a bigger coward than I thought, so yeah, you got a note.
+Seguramente debería decir la verdad por una vez y admitir que, a pesar de todo esto, sigo queriéndote. Todo esto es una mierda, lo sé. Estaba preocupada, así que vine a asegurarme de que seguías vivo y a decirte esto. Resulta que soy más cobarde de lo que pensaba, así que sí, te ha tocado una nota.
 
-I'll be at Sayori's. Please don't visit, for your own sake and mine.
+Estaré en casa de Sayori. Por favor, no vengas, por tu bien y por el mío.
 
-Please get help.{/size}
+Por favor, pide ayuda.{/size}
 """
     )
 
@@ -177,66 +177,66 @@ Please get help.{/size}
         title = "Exit Music",
         text = """\
 
-So there we were together
-A white room by a window
-Where the sun came through
-No matter how it ended
-No matter how it started
-I wanted nothing but the best for you.
+Ahí estábamos los dos,
+en una habitación blanca,
+con el sol por la ventana.
+Daba igual el final,
+daba igual el principio:
+solo quería lo mejor para ti.
 
-Your tiny hands
-Your crazy kitten smile
-Everything was perfect
-If only for a short while
-But it all came crashing down
-Because you had to leave.
+Tus manitas,
+tu sonrisa de gata loca,
+todo era perfecto,
+aunque durara poco.
+Pero todo se vino abajo
+porque tuviste que irte.
 
-And now that you’re gone"""
+Y ahora que ya no estás"""
     )
 
     poem_suicidenote.add_translation(
         "spanish",
-        title = "{s}I can't do{/s} {s}I can't{/s} {s}This is the{/s}",
+        title = "{s}No puedo hacer{/s} {s}No puedo{/s} {s}Esta es la{/s}",
         text = """\
-I wish id asked you if you believed in god because right now i really wish i did.
+ojala te hubiera preguntado si creias en dios porque ahora mismo ojala creyera yo.
 
-{s}You{/s} {s}I still{/s} {s}l{/s} Even after everything, i dont want anything to happen to you. Please take care of yourself. {s}To Sayo{/s} {s}please{/s} Tell my friends i love them.
+{s}Tu{/s} {s}Todavia{/s} {s}q{/s} Incluso despues de todo, no quiero que te pase nada. Por favor cuidate. {s}A Sayo{/s} {s}por favor{/s} Diles a mis amigas que las quiero.
 
-Ive been thinking about this for a while and it's {s}the{/s} my only way out. Im never gonna live a normal life, not after the shit ive been through.
+Llevo un tiempo pensando en esto y es {s}la{/s} mi unica salida. Nunca voy a tener una vida normal, no despues de la mierda que he pasado.
 
-I was always {s}withou{/s} powerless. Powerless to stop Dad, powerless to escape, powerless to {s}stop y{/s} keep my life to myself, and powerless to really change anything.
+Siempre estuve {s}sin po{/s} sin poder hacer nada. Sin poder parar a papa, sin poder escapar, sin poder {s}parar t{/s} tener mi vida para mi, y sin poder cambiar nada de verdad.
 
-Sometimes taking control is the last thing you can do, and thats what this is. I finally have a choice. So thats why.
+A veces tomar el control es lo ultimo que puedes hacer, y eso es lo que estoy haciendo. Por fin puedo elegir. Por eso.
 
-I love you
-Im sorry [player]
+Te quiero
+Lo siento [player]
 """
     )
 
     poem_sayonote_lsp.add_translation(
         "spanish",
-        title = "Dear Sayori,",
+        title = "Querida Sayori,",
         text = """\
-Welcome back to the Literature Club!!!
-We know things haven’t been easy, but we
-just want you to know that we’re all here
-for you.
+¡¡¡Bienvenida de nuevo al club de literatura!!!
+Sabemos que las cosas no han sido fáciles,
+pero queremos que sepas que cuentas
+con todos nosotros.
 
-Regards,
+Un abrazo,
 Monika,  {font=mod_assets/gui/font/yuri.ttf}{size=+12}Yuri,{/size}{/font}  {font=gui/font/Halogen.ttf}{size=-8}[persistent.playername],{/size}{/font}  {font=gui/font/n1.ttf}{size=-16}Natsuki{/size}{/font}"""
     )
 
     poem_inlimbo2.add_translation(
         "spanish",
         text = """\
-    Things can change.
+    Las cosas pueden cambiar.
     """
     )
 
     poem_inlimbo3.add_translation(
         "spanish",
         text = """\
-    {s}Things can change.{/s}
-    They can't.
+    {s}Las cosas pueden cambiar.{/s}
+    No pueden.
     """
     )

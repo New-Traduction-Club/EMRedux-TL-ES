@@ -228,25 +228,25 @@ translate spanish strings:
 
     # game/screens.rpy:641
     old "UNLOCKED:\n\nBonus Menu"
-    new ""
+    new "DESBLOQUEADO:\n\nMenú Bonus"
 
     # game/screens.rpy:643
     old "UNLOCKED:\n\nKID A MNESIA Theme"
-    new ""
+    new "DESBLOQUEADO:\n\nTema KID A MNESIA"
 
     # game/screens.rpy:874
     old "Cannot load this save as it was used in another submod.\nSubmod Name: %s"
-    new ""
+    new "No se puede cargar esta partida porque se usó con otro submod.\nNombre del submod: %s"
 
     # game/screens.rpy:1361
     old "Parallels:"
-    new ""
+    new "Paralelos:"
 
     # game/screens.rpy:1392
     old "Alternates:"
-    new ""
+    new "Finales alternativos:"
 
     # game/screens.rpy:1465
     old "LOCKED"
-    new ""
+    new "BLOQUEADO"
 

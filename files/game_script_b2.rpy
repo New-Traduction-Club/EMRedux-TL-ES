@@ -4,5 +4,5 @@ translate spanish strings:
 
     # game/game_script_b2.rpy:3
     old "Parallel II: Like Spinning Plates"
-    new ""
+    new "Paralelo II: Like Spinning Plates"
 

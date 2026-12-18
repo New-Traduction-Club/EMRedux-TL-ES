@@ -4,5 +4,5 @@ translate spanish strings:
 
     # game/game_script_b4.rpy:3
     old "Parallel IV: In Limbo"
-    new ""
+    new "Paralelo IV: In Limbo"
 

@@ -4,9 +4,9 @@ translate spanish strings:
 
     # game/definitions.rpy:2206
     old "Nat & Yuri"
-    new ""
+    new "Nat y Yuri"
 
     # game/definitions.rpy:2207
     old "[player] & Nat"
-    new ""
+    new "[player] y Nat"
 

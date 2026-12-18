@@ -48,61 +48,61 @@ translate spanish strings:
 
     # game/gallery.rpy:32
     old "%s by %s"
-    new ""
+    new "%s de %s"
 
     # game/gallery.rpy:54
     old "'Fountain'"
-    new ""
+    new "'Fuente'"
 
     # game/gallery.rpy:55
     old "'Window'"
-    new ""
+    new "'Ventana'"
 
     # game/gallery.rpy:56
     old "'Escape'"
-    new ""
+    new "'Huida'"
 
     # game/gallery.rpy:57
     old "'Sewing'"
-    new ""
+    new "'Costura'"
 
     # game/gallery.rpy:58
     old "'Dinner'"
-    new ""
+    new "'Cena'"
 
     # game/gallery.rpy:59
     old "'Teaset'"
-    new ""
+    new "'Juego de té'"
 
     # game/gallery.rpy:60
     old "'Tears'"
-    new ""
+    new "'Lágrimas'"
 
     # game/gallery.rpy:61
     old "'Sofa'"
-    new ""
+    new "'Sofá'"
 
     # game/gallery.rpy:62
     old "'Break-in'"
-    new ""
+    new "'Allanamiento'"
 
     # game/gallery.rpy:63
     old "'Natsuki'"
-    new ""
+    new "'Natsuki'"
 
     # game/gallery.rpy:64
     old "'Funeral'"
-    new ""
+    new "'Funeral'"
 
     # game/gallery.rpy:65
     old "'Phone'"
-    new ""
+    new "'Móvil'"
 
     # game/gallery.rpy:195
     old "Page %d"
-    new ""
+    new "Página %d"
 
     # game/gallery.rpy:291
     old "{clock} Slideshow Delay: %.1f seconds"
-    new ""
+    new "{clock} Intervalo de la presentación: %.1f segundos"
 

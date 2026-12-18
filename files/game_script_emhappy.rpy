@@ -142,19 +142,19 @@ vale este post es solo mi opinon osea es lo k pienso vale........
 
 este mod es malo xq los personages son malos monkas esta total mente mal no ase nada de mala yuri es demasiao lista y aburria seria mas grasioso si se bolbiera loca jaja
 
-sayri tiene depresion y es super irrealista esta contenta un momneto y triste al sigiente y nats no es lo sufisiente mala tendria k ser muchooooo mas mala creo k al autor le encanta nats es la nats mas ooooc (fuera de personage) peor peor chica asi k se cuando no es ella misma
+sayri tiene depresion y es super irrealista esta contenta un momneto y triste al sigiente y nats no es lo sufisiente mala tendria k ser muchooooo mas mala creo k al autor le encanta nats es la nats menos nats (fuera de personage) peor peor chica asi k se cuando no es ella misma
 
-y no voy a mentir los cgs dan cring XD son malisimos mc es gordo y bajito y un puto perdedor la huida es todo oscuro no veo nada el autor debe ser siego es tan negro k duele. y los dibujos malos no pegan con el estilo son edits malos y todo el mundo se da cuenta
+y no voy a mentir los cgs dan verguensa XD son malisimos mc es gordo y bajito y un puto perdedor la huida es todo oscuro no veo nada el autor debe ser siego es tan negro k duele. y los dibujos malos no pegan con el estilo son montages malos y todo el mundo se da cuenta
 
 y la istoria no tiene sentio xq sobrebibio sayowi al intento de suwisidio esta triste y se keria morir no puede estar biba y esta istoria no pasaria bale y el festibal fue malo no aparecieron las dokis ni nats nats tendria k estar xq asi su padre no la podria usar de ariete el festibal seria mucho mejor
 
-y luego la puta sayor la encierran (cring) y natsk le dise a mc k su padre es un malo (CRINGE) y todo cuesta abajo desde ai deje de jugar en la huida cuando vi el cg xq alguien jugaria esto jaja jaj smh negando con la smh cabesa smg
+y luego la puta sayor la encierran (verguensa) y natsk le dise a mc k su padre es un malo (VERGUENSA) y todo cuesta abajo desde ai deje de jugar en la huida cuando vi el cg xq alguien jugaria esto jaja jaj negando con la cabesa negando con mi cabesa negando
 
 asi k exit moosic robux mod malo 0./10 ni lo jueges no te agas eso. juega un mod mucho mejor con personages bien echos como el exinct musci orijinal aunke creo k esta baneao nose
 
-PD el mod es tan aburrio y sin orijinalida solo usa musica cring de esos CRINGE malos yamados radio head k seguro se cortan son super edgy como a alguien le puede gustar esto ai alguien en la esistensia k le guste esta mierda AMNESIAC las cansiones asen como BLEEP BLOOP BEEP BLOP EEEAEAEEAEHEHEHAEE BLEEPO BOOP BB B BSH BLEPOBLOP BLEEP EHAAAHAHAAAAEEHH eso es todo lo k suena bale es como un robot bale
+PD el mod es tan aburrio y sin orijinalida solo usa musica de verguensa de esos VERGUENSA malos yamados radio head k seguro se cortan son super emos como a alguien le puede gustar esto ai alguien en la esistensia k le guste esta mierda AMNESIAC las cansiones asen como PIP PUP BIP BOP EEEAEAEEAEHEHEHAEE PIPU BUP BB B BSH BIPUBUP PIP EHAAAHAHAAAAEEHH eso es todo lo k suena bale es como un robot bale
 
-EDIT: ortografia...
+edito: ortografia...
 """
     try:
         _texto = basestring

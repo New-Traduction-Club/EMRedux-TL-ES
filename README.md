@@ -16,8 +16,8 @@ En desarrollo
 
 ## Progreso
 <!-- PROGRESO_TRADUCCION_START -->
-**11021 de 11206 líneas traducidas**
+**11206 de 11206 líneas traducidas**
 
-**Progreso:** 98.35%
+**Progreso:** 100.00%
 <!-- PROGRESO_TRADUCCION_END -->
 

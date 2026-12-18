@@ -132,3 +132,44 @@ translate spanish happyending_2c2ce6b4:
     # lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Show less{/a}"
     lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Mostrar menos{/a}"
 
+
+# Traducción multilínea del texto final de Lucky (pendiente de traducir; texto original en inglés)
+init 10 python:
+    taktoo.add_translation(
+        "spanish",
+        """
+ok so this post is just my oppinoin so is just wut i thik ok........
+
+so this mod is bad cuz the charchaters are just bad monkas is totaly wrong she dosent do evil atall yuri is too smort an borin it wud be funyier if she went crazy lmao
+
+sayri has depres an its so unrealstictic she just hapy onoe momnet an sad next and nats is not mean enugh liek she shud b waaaaaay meener i thknk teh autor lovs nats shes is the most ooooc (out of charctater) nats wort wort gorl so i kno wen she noot hersef
+
+an um not gona lie teh cgs ar cring XD they are so bad mc is just fat and short and such a fuqn loser th escap is all dark i cannae see anything the autoor must be blind it is so blac it hurts. also artwrok bad dosent match the style ther jus bad edits an evry1 can tel
+
+so on withe plot it dont mak sens y wud sayowi suvive the suwuicide attmpt she is sad an wantd to die ther no way she shld be a live an this story jus wudnt hapn alrite anyway no festval was bad all dokkies dndt show up even nats like nats shud be ther bcus then her dad cudlnt have uzid her as a battering ram lik fesvall wud b way beter
+
+then fuqn sayor gets sectioned (cring) and natsk tells mc her dds a meanie (CRINGE) an it all donhil from ther lik i stopd playn at escap wen i saw the cg y wud anyon evn pay t his lmao lmoa smh shaking my smh hed smg
+
+so exit moosic robux bad mod 0./10 dont evn ply it lik dont do that tu urself. jus play way betr mod whith god charchaterazttion liek orignal exinct musci tho it mite be band idk
+
+PS mod is so bor an unorgnal is just use all cring music from this CRINGE bad calld radio head who probaby cut themsves there so edgy lik how culd anyne like this lie is ther anyne on exitence wh likes this pile of shit AMNESIAC the songs gong like BLEEP BLOOP BEEP BLOP EEEAEAEEAEHEHEHAEE BLEEPO BOOP BB B BSH BLEPOBLOP BLEEP EHAAAHAHAAAAEEHH thats all it sonds like alright its like a robot aright
+
+EDIT: spelng...
+"""
+    )
+# TODO: Translation updated at 2026-12-17 15:31
+
+translate spanish strings:
+
+    # game/game_script_emhappy.rpy:3
+    old "Alternate: Lucky"
+    new ""
+
+    # game/game_script_emhappy.rpy:8
+    old "Here is my story"
+    new ""
+
+    # game/game_script_emhappy.rpy:137
+    old "{u}robux is bad :({/u}"
+    new ""
+

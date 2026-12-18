@@ -222,3 +222,31 @@ translate spanish strings:
     old "Please enter your name"
     new "¿Cómo te llamas?"
 
+# TODO: Translation updated at 2026-12-17 15:31
+
+translate spanish strings:
+
+    # game/screens.rpy:641
+    old "UNLOCKED:\n\nBonus Menu"
+    new ""
+
+    # game/screens.rpy:643
+    old "UNLOCKED:\n\nKID A MNESIA Theme"
+    new ""
+
+    # game/screens.rpy:874
+    old "Cannot load this save as it was used in another submod.\nSubmod Name: %s"
+    new ""
+
+    # game/screens.rpy:1361
+    old "Parallels:"
+    new ""
+
+    # game/screens.rpy:1392
+    old "Alternates:"
+    new ""
+
+    # game/screens.rpy:1465
+    old "LOCKED"
+    new ""
+

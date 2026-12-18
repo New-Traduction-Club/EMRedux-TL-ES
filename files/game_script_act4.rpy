@@ -1510,3 +1510,87 @@ translate spanish strings:
     old "Monday\n{size=-6}5th November, 2018"
     new "Lunes,\n{size=-6}5 de noviembre de 2018"
 
+# TODO: Translation updated at 2026-12-17 15:31
+
+translate spanish strings:
+
+    # game/game_script_act4.rpy:3
+    old "Epilogue: Exit Music"
+    new ""
+
+    # game/game_script_act4.rpy:698
+    old "Writers"
+    new ""
+
+    # game/game_script_act4.rpy:709
+    old "Coders"
+    new ""
+
+    # game/game_script_act4.rpy:723
+    old "Artists"
+    new ""
+
+    # game/game_script_act4.rpy:730
+    old "Musicians"
+    new ""
+
+    # game/game_script_act4.rpy:737
+    old "Quality Assurance"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "External help"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "F i T (Art, Writing)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Jacob Smallman (Writing)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "BootyCrusader (Art)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Cyrke (Art)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Chronos (Mood Posing Tool)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Yagamirai10 (Mood Posing Tool)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "GanstaKingofSA (OST Player)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Josh Cohen (Music)"
+    new ""
+
+    # game/game_script_act4.rpy:754
+    old "Terra (Coding)"
+    new ""
+
+    # game/game_script_act4.rpy:774
+    old "Supporters"
+    new ""
+
+    # game/game_script_act4.rpy:823
+    old "A mod by Wretched Team"
+    new ""
+
+    # game/game_script_act4.rpy:836
+    old "{size=-10}\n{size=+16}SPECIAL THANKS:\n\n{size=-4}Team Salvato\nRadiohead\nVince Gilligan & Peter Gould\nThe Wretched Team Discord server"
+    new ""
+
+    # game/game_script_act4.rpy:839
+    old "{size=-4}Join our Discord server:\n{size=+8}https://wretchedteam.com/discord"
+    new ""
+

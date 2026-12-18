@@ -1464,3 +1464,11 @@ translate spanish strings:
     old "Alternate:\nReckoner"
     new "Final alternativo:\nReckoner"
 
+# TODO: Translation updated at 2026-12-17 15:31
+
+translate spanish strings:
+
+    # game/game_script_chuck.rpy:3
+    old "Alternate: Reckoner"
+    new ""
+

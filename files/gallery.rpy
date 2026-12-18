@@ -42,3 +42,67 @@ translate spanish strings:
     old "8.0"
     new "8.0"
 
+# TODO: Translation updated at 2026-12-17 15:31
+
+translate spanish strings:
+
+    # game/gallery.rpy:32
+    old "%s by %s"
+    new ""
+
+    # game/gallery.rpy:54
+    old "'Fountain'"
+    new ""
+
+    # game/gallery.rpy:55
+    old "'Window'"
+    new ""
+
+    # game/gallery.rpy:56
+    old "'Escape'"
+    new ""
+
+    # game/gallery.rpy:57
+    old "'Sewing'"
+    new ""
+
+    # game/gallery.rpy:58
+    old "'Dinner'"
+    new ""
+
+    # game/gallery.rpy:59
+    old "'Teaset'"
+    new ""
+
+    # game/gallery.rpy:60
+    old "'Tears'"
+    new ""
+
+    # game/gallery.rpy:61
+    old "'Sofa'"
+    new ""
+
+    # game/gallery.rpy:62
+    old "'Break-in'"
+    new ""
+
+    # game/gallery.rpy:63
+    old "'Natsuki'"
+    new ""
+
+    # game/gallery.rpy:64
+    old "'Funeral'"
+    new ""
+
+    # game/gallery.rpy:65
+    old "'Phone'"
+    new ""
+
+    # game/gallery.rpy:195
+    old "Page %d"
+    new ""
+
+    # game/gallery.rpy:291
+    old "{clock} Slideshow Delay: %.1f seconds"
+    new ""
+

@@ -1112,13 +1112,13 @@ translate spanish game_script_act3_4f8b2667:
 translate spanish game_script_act3_6449f3a1:
 
     # n e1b me rhip "And...{w=0.7}{nw}{done}we talked."
-    n e1b me rhip "Y...{w=0.7}{nw}{done}hemos hablado."
+    n e1b me rhip "Y... {w=0.7}{nw}{done}hemos hablado."
 
 # game/game_script_act3.rpy:2871
 translate spanish game_script_act3_578b640c:
 
     # n cross b1b e1a mg "And...{fast}we talked."
-    n cross b1b e1a mg "Y...{fast}hemos hablado."
+    n cross b1b e1a mg "Y... {fast}hemos hablado."
 
 # game/game_script_act3.rpy:2874
 translate spanish game_script_act3_66a76315:

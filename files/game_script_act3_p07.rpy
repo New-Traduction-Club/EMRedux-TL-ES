@@ -1904,7 +1904,7 @@ translate spanish temp_label_4b9d5482:
 translate spanish temp_label_46e9cfc4:
 
     # mc "But no, she always knows best, doesn’t she?!"
-    mc "¡¿Pero no, ella siempre tiene la razón, verdad?!"
+    mc "Pero no. Ella siempre tiene la razón, ¡¿verdad?!"
 
 # game/game_script_act3.rpy:5758
 translate spanish temp_label_76525bb7:

@@ -350,7 +350,7 @@ translate spanish game_script_act3_cd51d609:
 translate spanish game_script_act3_2c16e9a4:
 
     # mc "Jesus."
-    mc "Joder."
+    mc "Madre mía."
 
 # game/game_script_act3.rpy:3325
 translate spanish game_script_act3_2f4efef5:

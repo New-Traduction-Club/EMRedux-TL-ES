@@ -8,7 +8,7 @@ translate spanish temp_label_efccfaf5_2:
 translate spanish temp_label_07bdde05:
 
     # "....."
-    "....."
+    "..."
 
 # game/game_script_act3.rpy:5816
 translate spanish temp_label_0e947f27:

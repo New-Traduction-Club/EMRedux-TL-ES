@@ -1670,7 +1670,7 @@ translate spanish temp_label_a20cefa7_2:
 translate spanish temp_label_9d469299:
 
     # "Fuck."
-    "Joder."
+    "Mierda."
 
 # game/game_script_act3.rpy:4855
 translate spanish temp_label_d5bc34a3:

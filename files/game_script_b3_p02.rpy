@@ -122,7 +122,7 @@ translate spanish game_script_b3_0073d23c:
 translate spanish game_script_b3_71932040:
 
     # "And hell, I could do with a little breathing room."
-    "Y a mí, joder, también me vendría bien estar un rato a solas."
+    "Y a mí también me vendría bien estar un rato a solas."
 
 # game/game_script_b3.rpy:773
 translate spanish game_script_b3_3656a527:

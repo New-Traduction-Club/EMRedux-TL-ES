@@ -562,13 +562,13 @@ translate spanish game_script_chuckending_a20cefa7_2:
 translate spanish game_script_chuckending_5f9b772e:
 
     # "...."
-    "...."
+    "..."
 
 # game/game_script_chuck.rpy:148
 translate spanish game_script_chuckending_07bdde05:
 
     # "....."
-    "....."
+    "..."
 
 # game/game_script_chuck.rpy:149
 translate spanish game_script_chuckending_0d07e906:

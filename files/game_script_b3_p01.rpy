@@ -796,7 +796,7 @@ translate spanish game_script_b3_42fc09b4:
 translate spanish game_script_b3_4cff1c5f:
 
     # n "Fucking hell, of course you did it to 'protect' me."
-    n "Joder, claro, lo hiciste para 'protegerme'."
+    n "Coño, claro, lo hiciste para 'protegerme'."
 
 # game/game_script_b3.rpy:309
 translate spanish game_script_b3_7a49714a:

@@ -14,7 +14,7 @@ translate spanish temp_label_49079a11:
 translate spanish temp_label_6245017d:
 
     # n "Holy shit, you still haven't cleaned anything up?!"
-    n "¡¿Todavía no has recogido nada, joder?!"
+    n "¡¿Todavía no has recogido nada, coño?!"
 
 # game/game_script_act3.rpy:6446
 translate spanish temp_label_af81973e:
@@ -1004,7 +1004,7 @@ translate spanish temp_label_06c73b37:
 translate spanish temp_label_049c3d50:
 
     # "Holy shit..."
-    "Joder..."
+    "Mierda..."
 
 # game/game_script_act3.rpy:6994
 translate spanish temp_label_ab330d2b:
@@ -1250,7 +1250,7 @@ translate spanish temp_label_7616b9c3:
 translate spanish temp_label_db92e3b9:
 
     # n cross e1h b1e mi "Because I find it un-fucking-reasonable that I have to explain all this to you!"
-    n cross e1h b1e mi "¡Porque lo que no es nada razonable, joder, es que tenga que explicarte todo esto!"
+    n cross e1h b1e mi "¡Porque lo que no es nada razonable, coño, es que tenga que explicarte todo esto!"
 
 # game/game_script_act3.rpy:7086
 translate spanish temp_label_2485f494_1:
@@ -1484,7 +1484,7 @@ translate spanish temp_label_ff21fd48:
 translate spanish temp_label_e2610be7:
 
     # "God dammit."
-    "Joder."
+    "Maldita sea."
 
 # game/game_script_act3.rpy:7149
 translate spanish temp_label_d9dff5e8:

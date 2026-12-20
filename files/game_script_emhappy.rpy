@@ -94,7 +94,7 @@ translate spanish happyending_7b679cc9:
 translate spanish happyending_742164b7:
 
     # n_lucky "...."
-    n_lucky "...."
+    n_lucky "..."
 
 # game/game_script_emhappy.rpy:46
 translate spanish happyending_38758a62:

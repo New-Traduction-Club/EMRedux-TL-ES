@@ -530,7 +530,7 @@ translate spanish temp_label_e22e735d:
 translate spanish temp_label_1328d7c8:
 
     # mc "Jesus Christ, he’s gone!"
-    mc "¡Joder, que ya no está!"
+    mc "¡No me jodas, que ya no está!"
 
 # game/game_script_act3.rpy:5252
 translate spanish temp_label_5635fe69:
@@ -662,7 +662,7 @@ translate spanish temp_label_3c56c4fb:
 translate spanish temp_label_3afdd85f:
 
     # n "My heart is breaking in fucking half and still..."
-    n "Se me está partiendo el corazón en dos, joder, y aun así..."
+    n "Se me está partiendo el corazón en dos y aun así..."
 
 # game/game_script_act3.rpy:5315
 translate spanish temp_label_bb2cf764:
@@ -1838,13 +1838,13 @@ translate spanish temp_label_7198f62e:
 translate spanish temp_label_d2e3c4c2:
 
     # m e2a rhip "Maybe w-where Sayori wen-{w=0.1}-{w=0.1}-{w=0.1}-{w=0.1}-{nw}"
-    m e2a rhip "Quizá d-donde fue Sayori...{w=0.1}...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
+    m e2a rhip "Quizá d-donde fue Sayori...{w=0.1}{w=0.1}{w=0.1}{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5738
 translate spanish temp_label_39c3c378:
 
     # mc "{b}Oh, don’t you fucking go there.{/b}"
-    mc "Ah, ni se te ocurra ir por ahí, joder."
+    mc "Ah, ni se te ocurra ir por ahí, ¿me oyes?"
 
 # game/game_script_act3.rpy:5739
 translate spanish temp_label_c1fec242:
@@ -1910,19 +1910,19 @@ translate spanish temp_label_46e9cfc4:
 translate spanish temp_label_76525bb7:
 
     # m e4e mg "[player], who’s-{w=0.1}-{w=0.1}-{w=0.1}{nw}"
-    m e4e mg "[player], ¿quién...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
+    m e4e mg "[player], ¿quién...{w=0.1}{w=0.1}{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5760
 translate spanish temp_label_e5d1b4c7:
 
     # mc "Clearly fucking not, because h-h-he--he fucking-..."
-    mc "Pues claro que no, joder, porque e-él... él..."
+    mc "Pues claro que no, cojones, porque e-él... él..."
 
 # game/game_script_act3.rpy:5767
 translate spanish temp_label_28697548:
 
     # mc "She {i}knew{/i}!! She fucking {b}{i}knew{/i}{/b}!!!"
-    mc "¡¡Lo sabía!! ¡¡¡Lo sabía de sobra, joder!!!"
+    mc "¡¡Lo sabía!! ¡¡¡Lo sabía de sobra!!!"
 
 # game/game_script_act3.rpy:5768
 translate spanish temp_label_9f6824ea:
@@ -1946,7 +1946,7 @@ translate spanish temp_label_7c0f997e:
 translate spanish temp_label_5def76b9:
 
     # mc "Gasoline on the fucking carpet-- he nearly burnt the fucking place down!!"
-    mc "¡¡Gasolina por toda la puta alfombra... casi quema la casa entera, joder!!"
+    mc "¡¡Gasolina por toda la puta alfombra... casi quema la casa entera!!"
 
 # game/game_script_act3.rpy:5781
 translate spanish temp_label_afaf446e:
@@ -1964,7 +1964,7 @@ translate spanish temp_label_b63804f8:
 translate spanish temp_label_8c3cf0cf:
 
     # mc "I-I mean, Jesus Christ! What was I supposed to do?!"
-    mc "¡Joder! ¡¿Qué se suponía que tenía que hacer?!"
+    mc "¡Coño! ¡¿Qué se suponía que tenía que hacer?!"
 
 # game/game_script_act3.rpy:5784
 translate spanish temp_label_679edc87:
@@ -1976,7 +1976,7 @@ translate spanish temp_label_679edc87:
 translate spanish temp_label_1ff1abef:
 
     # s mg "[player_f]-{w=0.1}-{w=0.1}-{w=0.1}{nw}"
-    s mg "[player_f]...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
+    s mg "[player_f]...{w=0.1}{w=0.1}{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5809
 translate spanish temp_label_9b4b1841:

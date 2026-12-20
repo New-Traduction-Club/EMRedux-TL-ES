@@ -562,13 +562,13 @@ translate spanish game_script_act4_a20cefa7_2:
 translate spanish game_script_act4_5f9b772e:
 
     # "...."
-    "...."
+    "..."
 
 # game/game_script_act4.rpy:157
 translate spanish game_script_act4_07bdde05:
 
     # "....."
-    "....."
+    "..."
 
 # game/game_script_act4.rpy:158
 translate spanish game_script_act4_0d07e906:
@@ -1258,7 +1258,7 @@ translate spanish game_script_act4_94ebcab3:
 translate spanish game_script_act4_110283bc:
 
     # mc "Hell, I was the one who dragged her into the whole thing."
-    mc "Joder, si fui yo quien la metió en todo esto."
+    mc "Coño, si fui yo quien la metió en todo esto."
 
 # game/game_script_act4.rpy:388
 translate spanish game_script_act4_7c9b7e22:
@@ -1300,7 +1300,7 @@ translate spanish game_script_act4_1400bd29:
 translate spanish game_script_act4_504da4ee:
 
     # mc "The person I loved the most...{w}hell, not even just loved - her life was {i}in my hands{/i}."
-    mc "La persona que más quería...{w} joder, no solo la quería: su vida estaba en mis manos."
+    mc "La persona que más quería...{w} no solo la quería: su vida estaba en mis manos."
 
 # game/game_script_act4.rpy:399
 translate spanish game_script_act4_396e3d09:

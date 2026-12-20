@@ -422,7 +422,7 @@ translate spanish temp_label_66b1ad20:
 translate spanish temp_label_c0f413ca:
 
     # n mh "...Thanks."
-    n mh "Ah... gracias."
+    n mh "Eh... gracias."
 
 # game/game_script_act3.rpy:6788
 translate spanish temp_label_23ebc659:

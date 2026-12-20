@@ -1838,7 +1838,7 @@ translate spanish temp_label_7198f62e:
 translate spanish temp_label_d2e3c4c2:
 
     # m e2a rhip "Maybe w-where Sayori wen-{w=0.1}-{w=0.1}-{w=0.1}-{w=0.1}-{nw}"
-    m e2a rhip "Quizá d-donde fue Sayori...{w=0.1}{w=0.1}{w=0.1}{w=0.1}{nw}"
+    m e2a rhip "Quizá d-donde fue Sayori...{w=0.1}...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5738
 translate spanish temp_label_39c3c378:
@@ -1910,7 +1910,7 @@ translate spanish temp_label_46e9cfc4:
 translate spanish temp_label_76525bb7:
 
     # m e4e mg "[player], who’s-{w=0.1}-{w=0.1}-{w=0.1}{nw}"
-    m e4e mg "[player], ¿quién...{w=0.1}{w=0.1}{w=0.1}{nw}"
+    m e4e mg "[player], ¿quién...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5760
 translate spanish temp_label_e5d1b4c7:
@@ -1976,7 +1976,7 @@ translate spanish temp_label_679edc87:
 translate spanish temp_label_1ff1abef:
 
     # s mg "[player_f]-{w=0.1}-{w=0.1}-{w=0.1}{nw}"
-    s mg "[player_f]...{w=0.1}{w=0.1}{w=0.1}{nw}"
+    s mg "[player_f]...{w=0.1}...{w=0.1}...{w=0.1}{nw}"
 
 # game/game_script_act3.rpy:5809
 translate spanish temp_label_9b4b1841:

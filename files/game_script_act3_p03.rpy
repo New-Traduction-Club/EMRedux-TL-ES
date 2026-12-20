@@ -1400,7 +1400,7 @@ translate spanish game_script_act3_4a7666e2:
 translate spanish game_script_act3_dd8ff703:
 
     # n ml "H-he didn’t see you, did he?!"
-    n ml "¡¿N-No os vio, verdad?!"
+    n ml "N-No os vio, ¡¿verdad?!"
 
 # game/game_script_act3.rpy:2245
 translate spanish game_script_act3_7dcaabfd:

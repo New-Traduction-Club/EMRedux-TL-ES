@@ -616,7 +616,7 @@ translate spanish game_script_b3_c399c041:
 translate spanish game_script_b3_2b30f0e4:
 
     # n "H-he didn’t see you, did he?!"
-    n "¡¿N-No os vio, verdad?!"
+    n "N-No os vio, ¡¿verdad?!"
 
 # game/game_script_b3.rpy:242
 translate spanish game_script_b3_7dcaabfd:

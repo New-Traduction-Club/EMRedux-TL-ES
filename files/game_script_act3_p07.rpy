@@ -1892,7 +1892,7 @@ translate spanish temp_label_61c1a4a9:
 translate spanish temp_label_5038b307:
 
     # mc "Because that’ll work out somehow, right?! Right?!!"
-    mc "¡¿Porque eso iba a salir bien, verdad?! ¡¿Verdad?!"
+    mc "Porque eso iba a salir bien, ¡¿verdad?! ¡¿Verdad?!"
 
 # game/game_script_act3.rpy:5756
 translate spanish temp_label_4b9d5482:
@@ -1952,7 +1952,7 @@ translate spanish temp_label_5def76b9:
 translate spanish temp_label_afaf446e:
 
     # mc "But no, I call the cops and I’m the bad guy, right?!"
-    mc "¡¿Pero no, llamo a la policía y el malo soy yo, verdad?!"
+    mc "Pero no. Llamo a la policía y el malo soy yo, ¡¿verdad?!"
 
 # game/game_script_act3.rpy:5782
 translate spanish temp_label_b63804f8:

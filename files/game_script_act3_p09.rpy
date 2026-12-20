@@ -404,7 +404,7 @@ translate spanish temp_label_a2f6235d:
 translate spanish temp_label_c2f28058:
 
     # n mg "Cool."
-    n mg "Bien."
+    n mg "Guay."
 
 # game/game_script_act3.rpy:6775
 translate spanish temp_label_356e852a:

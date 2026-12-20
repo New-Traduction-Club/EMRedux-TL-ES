@@ -922,7 +922,7 @@ translate spanish game_script_act4_06398373:
 translate spanish game_script_act4_2f9508af:
 
     # s "...[player]."
-    s "... [player]."
+    s "[player]... [player]."
 
 # game/game_script_act4.rpy:280
 translate spanish game_script_act4_4a78d8b8:
@@ -1090,7 +1090,7 @@ translate spanish game_script_act4_5e37cff7:
 translate spanish game_script_act4_6b005b21:
 
     # s "...y’know."
-    s "... ya sabes."
+    s "ya... ya sabes."
 
 # game/game_script_act4.rpy:337
 translate spanish game_script_act4_1d125623:

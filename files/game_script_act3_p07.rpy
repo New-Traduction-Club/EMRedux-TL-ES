@@ -938,13 +938,13 @@ translate spanish temp_label_30bc5491:
 translate spanish temp_label_84fbffe2:
 
     # n "...{w}{nw}"
-    n "...{w}{nw}"
+    n "Me...{w}{nw}"
 
 # game/game_script_act3.rpy:5400
 translate spanish temp_label_8ff4e297:
 
     # extend "I’m going to Sayori’s."
-    extend " Me voy a casa de Sayori."
+    extend " me voy a casa de Sayori."
 
 # game/game_script_act3.rpy:5402
 translate spanish temp_label_c67f99c5:

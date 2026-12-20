@@ -1136,7 +1136,7 @@ translate spanish temp_label_65df3e02:
 translate spanish temp_label_2963b9bb:
 
     # m_phone "...{cps=8}You don't know.{/cps}"
-    m_phone "... {cps=8}No lo sabes.{/cps}"
+    m_phone "No... {cps=8}no lo sabes.{/cps}"
 
 # game/game_script_act3.rpy:6202
 translate spanish temp_label_68fff63b:

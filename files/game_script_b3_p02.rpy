@@ -1100,7 +1100,7 @@ translate spanish test_e325fa40:
 translate spanish test_e1554201:
 
     # s "..."
-    s "..."
+    s "Vale...{w}{nw}"
 
 # game/game_script_b3.rpy:1136
 translate spanish test_b301a83e:

@@ -422,7 +422,7 @@ translate spanish temp_label_66b1ad20:
 translate spanish temp_label_c0f413ca:
 
     # n mh "...Thanks."
-    n mh "... Gracias."
+    n mh "Gracias... gracias."
 
 # game/game_script_act3.rpy:6788
 translate spanish temp_label_23ebc659:
@@ -446,7 +446,7 @@ translate spanish temp_label_bb483705:
 translate spanish temp_label_0b2cbb6d:
 
     # "...with a burning hatred."
-    "... con un odio ardiente."
+    "Con un odio ardiente."
 
 # game/game_script_act3.rpy:6792
 translate spanish temp_label_fcdc5049:

@@ -322,13 +322,13 @@ translate spanish game_script_act3_11441ecd:
 translate spanish game_script_act3_84fbffe2:
 
     # n "...{w}{nw}"
-    n "...{w} {nw}"
+    n "No...{w}{nw}"
 
 # game/game_script_act3.rpy:149
 translate spanish game_script_act3_0ad083b1:
 
     # extend "No."
-    extend "No."
+    extend " no."
 
 # game/game_script_act3.rpy:152
 translate spanish game_script_act3_e5193e53:

@@ -1648,7 +1648,7 @@ translate spanish game_script_b4_953e3e62:
 translate spanish game_script_b4_a772feee:
 
     # "That grunt of disbelief, however small, really hurt me."
-    "Ese «mmm» de incredulidad, por pequeño que fuera, me dolió de verdad."
+    "Ese 'mmm' de incredulidad, por pequeño que fuera, me dolió de verdad."
 
 # game/game_script_b4.rpy:535
 translate spanish game_script_b4_0adca088:

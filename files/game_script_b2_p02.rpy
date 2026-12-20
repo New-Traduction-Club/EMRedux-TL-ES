@@ -260,7 +260,7 @@ translate spanish game_script_b2_902482de:
 translate spanish game_script_b2_ac85ae70:
 
     # "'We think you're too stupid to know that we give a crap about you, sincerely, your best friends'."
-    "«Creemos que eres demasiado tonta para saber que nos importas, y mucho, atentamente, tus mejores amigos»."
+    "'Creemos que eres demasiado tonta para saber que nos importas, y mucho, atentamente, tus mejores amigos'."
 
 # game/game_script_b2.rpy:762
 translate spanish game_script_b2_094597e4:
@@ -488,7 +488,7 @@ translate spanish game_script_b2_ed95b6a2:
 translate spanish game_script_b2_b9e80b05:
 
     # "I can't get the appropriate words out, so I resort to shooting [player] a ‘what-the-hell-are-you-doing’ look."
-    "Como no me salen las palabras adecuadas, me limito a lanzarle a [player] una mirada de «¿qué demonios estás haciendo?»."
+    "Como no me salen las palabras adecuadas, me limito a lanzarle a [player] una mirada de '¿qué demonios estás haciendo?'."
 
 # game/game_script_b2.rpy:839
 translate spanish game_script_b2_7a557618:
@@ -602,7 +602,7 @@ translate spanish game_script_b2_9e1b78ec:
 translate spanish game_script_b2_a4f4353a:
 
     # "I almost make a playful {i}ooooOOOooo{/i} sound, she's playing it up so hard."
-    "Casi suelto un «uuuUUUuuu» de broma, de lo mucho que lo está exagerando."
+    "Casi suelto un 'uuuUUUuuu' de broma, de lo mucho que lo está exagerando."
 
 # game/game_script_b2.rpy:876
 translate spanish game_script_b2_dee4df1c:
@@ -1448,7 +1448,7 @@ translate spanish game_script_b2_b95907e8:
 translate spanish game_script_b2_83cd95db:
 
     # "Like the flip of a switch, Monika goes straight into ‘Club President’ mode."
-    "Como si le hubiesen dado a un interruptor, Monika entra de lleno en modo «presidenta del club»."
+    "Como si le hubiesen dado a un interruptor, Monika entra de lleno en modo 'presidenta del club'."
 
 # game/game_script_b2.rpy:1180
 translate spanish game_script_b2_10f49f10:

@@ -64,9 +64,9 @@ Era una luz cálida, acogedora,
 que me invitaba a descubrir más.
 
 Al principio dije que no.
-«¿Para qué perder el tiempo?
+'¿Para qué perder el tiempo?
 ¿Para qué, si con esto
-me basta por ahora?»
+me basta por ahora?'
 
 Pero la luz calentaba el suelo
 y me entró envidia:

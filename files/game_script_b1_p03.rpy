@@ -404,7 +404,7 @@ translate spanish game_script_b1_04b33cb9:
 translate spanish game_script_b1_527b7851:
 
     # "{i}Things are changing really fast{/i}."
-    "«Las cosas están cambiando muy rápido»."
+    "'Las cosas están cambiando muy rápido'."
 
 # game/game_script_b1.rpy:1503
 translate spanish game_script_b1_2955b10a:

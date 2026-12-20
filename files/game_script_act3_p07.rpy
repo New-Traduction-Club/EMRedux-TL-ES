@@ -260,7 +260,7 @@ translate spanish temp_label_48c3f5f4:
 translate spanish temp_label_abd7b980:
 
     # "{i}'We’re gonna have to ask for an official statement from both of you, and this ’Natsuki’.'{/i}"
-    "'Tendremos que pedir una declaración oficial a ambos, y también a esta «Natsuki»'."
+    "'Tendremos que pedir una declaración oficial a ambos, y también a esta \"Natsuki\"'."
 
 # game/game_script_act3.rpy:5146
 translate spanish temp_label_1c060b28:

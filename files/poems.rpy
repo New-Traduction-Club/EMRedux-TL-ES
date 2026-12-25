@@ -1,24 +1,7 @@
 # Traducción multilínea de poemas y notas
-# Los objetos Poem del mod no tienen add_translation: se les pone el
-# título y el texto en español directamente al activar el idioma.
-translate spanish python:
-    def _poema_es(_nombre, title=None, text=None):
-        try:
-            _obj = globals().get(_nombre)
-            if _obj is None:
-                return
-            if "_poemas_originales" not in globals():
-                globals()["_poemas_originales"] = {}
-            if _nombre not in _poemas_originales:
-                _poemas_originales[_nombre] = (getattr(_obj, "title", None), getattr(_obj, "text", None))
-            if title is not None:
-                _obj.title = title
-            if text is not None:
-                _obj.text = text
-        except Exception:
-            pass
-
-    _poema_es("poem_nlist",
+init 10 python:
+    poem_nlist.add_translation(
+        "spanish",
         text = """\
 Beicon
 Huevos
@@ -28,7 +11,8 @@ Nata montada
 ¿Chocolate?"""
     )
 
-    _poema_es("poem_sayonote",
+    poem_sayonote.add_translation(
+        "spanish",
         title = "Querida Sayori,",
         text = """\
 ¡¡¡Bienvenida de nuevo al club de literatura!!!
@@ -40,7 +24,8 @@ Un abrazo,
 Monika,  {font=mod_assets/gui/font/yuri.ttf}{size=+12}Yuri,{/size}{/font}"""
     )
 
-    _poema_es("poem_theshimmer",
+    poem_theshimmer.add_translation(
+        "spanish",
         title = "El brillo",
         text = """\
 Nunca tuve un motivo
@@ -106,7 +91,8 @@ que me estaba perdiendo
 Todo este tiempo"""
     )
 
-    _poema_es("poem_dollhouse",
+    poem_dollhouse.add_translation(
+        "spanish",
         title = "Casita de muñecas",
         text = """\
 Recuerdo mis juguetes
@@ -138,7 +124,8 @@ Tras sonrisas de plástico,
 ¿alguien notaría la diferencia?"""
     )
 
-    _poema_es("poem_leavingnote",
+    poem_leavingnote.add_translation(
+        "spanish",
         text = """\
 {size=-8}[player], siento haber salido corriendo.
 
@@ -158,7 +145,8 @@ Te quiero de verdad, pero no puedo quedarme aquí.{/size}
 """
     )
 
-    _poema_es("poem_breakinnote",
+    poem_breakinnote.add_translation(
+        "spanish",
         text = """\
 {size=+10}
 NO VAYAS A MI CASA
@@ -167,7 +155,8 @@ VE DIRECTO AL AUTOCAR
 """
     )
 
-    _poema_es("poem_breakupnote",
+    poem_breakupnote.add_translation(
+        "spanish",
         title = "{size=-8}[player]{/size}",
         text = """{size=-8}Ya sabes lo mal que se me da decirte las cosas a la cara, así que así están las cosas. Voy a ir al grano.
 
@@ -183,7 +172,8 @@ Por favor, pide ayuda.{/size}
 """
     )
 
-    _poema_es("poem_exitmusic",
+    poem_exitmusic.add_translation(
+        "spanish",
         title = "Exit Music",
         text = """\
 
@@ -204,7 +194,8 @@ porque tuviste que irte.
 Y ahora que ya no estás"""
     )
 
-    _poema_es("poem_suicidenote",
+    poem_suicidenote.add_translation(
+        "spanish",
         title = "{s}No puedo hacer{/s} {s}No puedo{/s} {s}Esta es la{/s}",
         text = """\
 ojala te hubiera preguntado si creias en dios porque ahora mismo ojala creyera yo.
@@ -222,7 +213,8 @@ Lo siento [player]
 """
     )
 
-    _poema_es("poem_sayonote_lsp",
+    poem_sayonote_lsp.add_translation(
+        "spanish",
         title = "Querida Sayori,",
         text = """\
 ¡¡¡Bienvenida de nuevo al club de literatura!!!
@@ -234,25 +226,17 @@ Un abrazo,
 Monika,  {font=mod_assets/gui/font/yuri.ttf}{size=+12}Yuri,{/size}{/font}  {font=gui/font/Halogen.ttf}{size=-8}[persistent.playername],{/size}{/font}  {font=gui/font/n1.ttf}{size=-16}Natsuki{/size}{/font}"""
     )
 
-    _poema_es("poem_inlimbo2",
+    poem_inlimbo2.add_translation(
+        "spanish",
         text = """\
     Las cosas pueden cambiar.
     """
     )
 
-    _poema_es("poem_inlimbo3",
+    poem_inlimbo3.add_translation(
+        "spanish",
         text = """\
     {s}Las cosas pueden cambiar.{/s}
     No pueden.
     """
     )
-
-translate None python:
-    try:
-        for _nombre, (_titulo, _texto) in list(globals().get("_poemas_originales", {}).items()):
-            _obj = globals().get(_nombre)
-            if _obj is not None:
-                _obj.title = _titulo
-                _obj.text = _texto
-    except Exception:
-        pass

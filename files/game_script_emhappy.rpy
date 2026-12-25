@@ -133,11 +133,11 @@ translate spanish happyending_2c2ce6b4:
     lucky "{a=https://wretchedteam.com/projects/pink-eyes/}Mostrar menos{/a}"
 
 
-# Traducción multilínea del texto final de Lucky.
-# taktoo es un namespace del mod y no tiene add_translation: se busca
-# el post original entre sus variables y se sustituye por el español.
-translate spanish python:
-    _lucky_es = """
+# Traducción multilínea del texto final de Lucky (pendiente de traducir; texto original en inglés)
+init 10 python:
+    taktoo.add_translation(
+        "spanish",
+        """
 vale este post es solo mi opinon osea es lo k pienso vale........
 
 este mod es malo xq los personages son malos monkas esta total mente mal no ase nada de mala yuri es demasiao lista y aburria seria mas grasioso si se bolbiera loca jaja
@@ -156,38 +156,7 @@ PD el mod es tan aburrio y sin orijinalida solo usa musica de verguensa de esos 
 
 edito: ortografia...
 """
-    try:
-        _texto = basestring
-    except NameError:
-        _texto = str
-    try:
-        for _k in list(vars(taktoo).keys()):
-            try:
-                _v = getattr(taktoo, _k)
-                if isinstance(_v, _texto) and ("oppinoin" in _v or "exit moosic" in _v):
-                    if "_lucky_original" not in globals():
-                        globals()["_lucky_original"] = (_k, _v)
-                    setattr(taktoo, _k, _lucky_es)
-                elif isinstance(_v, (list, tuple)):
-                    for _i, _x in enumerate(_v):
-                        if isinstance(_x, _texto) and "oppinoin" in _x:
-                            if "_lucky_original" not in globals():
-                                globals()["_lucky_original"] = (_k, _v)
-                            _nuevo = list(_v)
-                            _nuevo[_i] = _lucky_es
-                            setattr(taktoo, _k, type(_v)(_nuevo) if isinstance(_v, tuple) else _nuevo)
-            except Exception:
-                pass
-    except Exception:
-        pass
-
-translate None python:
-    try:
-        _k, _v = globals().get("_lucky_original", (None, None))
-        if _k is not None:
-            setattr(taktoo, _k, _v)
-    except Exception:
-        pass
+    )
 # TODO: Translation updated at 2026-12-17 15:31
 
 translate spanish strings:
